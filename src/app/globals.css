@@ -128,3 +128,101 @@
     @apply font-sans;
   }
 }
+/* ---- headway.co clone ---- */
+@font-face {
+  font-family: "Honey Regular";
+  src: url("/sites/headway/fonts/VCHoney-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PostGrotesk";
+  src: url("/sites/headway/fonts/PostGrotesk-Book.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PostGrotesk";
+  src: url("/sites/headway/fonts/PostGrotesk-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PostGrotesk";
+  src: url("/sites/headway/fonts/PostGrotesk-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-honey: "Honey Regular", serif;
+  --font-grotesk: PostGrotesk, -apple-system, sans-serif;
+  --color-hw-text: #353535;
+  --color-hw-muted: #717171;
+  --color-hw-green: #0b663d;
+  --color-hw-green-dark: #084428;
+  --color-hw-logo: #13aa65;
+  --color-hw-accent-bg: #e7f7f0;
+  --color-hw-hero: #f0f9f5;
+  --color-hw-subtle: #f8f8f8;
+  --color-hw-card-border: #ebebeb;
+  --color-hw-btn-border: #dadce0;
+  --color-hw-input-border: #949494;
+  --color-hw-dark: #212326;
+  --shadow-hw-raised: 0px 2px 16px #0000001f;
+  --breakpoint-tablet: 768px;
+  --breakpoint-desktop: 1044px;
+}
+
+.hw-scroller {
+  scrollbar-width: none;
+}
+.hw-scroller::-webkit-scrollbar {
+  display: none;
+}
+
+/* Best Senior Living Homes — open-source fonts loaded by next/font in layout.tsx */
+@theme inline {
+  --font-display: var(--font-figtree), -apple-system, sans-serif;
+  --font-body: var(--font-figtree), -apple-system, sans-serif;
+}
+
+@theme {
+  --color-bs-text: #353535;
+  --color-bs-muted: #717171;
+  --color-bs-green: #0b663d;
+  --color-bs-green-dark: #084428;
+  --color-bs-logo: #13aa65;
+  --color-bs-accent-bg: #e7f7f0;
+  --color-bs-hero: #f0f9f5;
+  --color-bs-subtle: #f8f8f8;
+  --color-bs-card-border: #ebebeb;
+  --color-bs-btn-border: #dadce0;
+  --color-bs-input-border: #949494;
+  --color-bs-dark: #212326;
+  --color-bs-cream: #fff6e9;
+  --color-bs-paper: #fffff7;
+  --color-bs-sky: #e8f3ff;
+  --color-bs-navy: #0a3866;
+  --color-bs-mint: #d0eee0;
+  --color-bs-blush: #feeeec;
+  --shadow-bs-raised: 0px 2px 16px #0000001f;
+}
+
+.bs-scroller {
+  scrollbar-width: none;
+}
+.bs-scroller::-webkit-scrollbar {
+  display: none;
+}
+
+/* Figtree headings render semibold, like recovery.com buttons and labels. */
+@layer base {
+  .font-display {
+    font-weight: 600;
+  }
+}

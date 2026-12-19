@@ -1,0 +1,54 @@
+#!/usr/bin/env bash
+# Downloads the free-license Unsplash photos used by the Best Senior Living Homes site.
+# Unsplash License: free for commercial use, no attribution required (https://unsplash.com/license).
+# Unsplash+ (paid) photos are deliberately not used.
+# Each line: <output name> <width> <height> <unsplash photo id>
+# Sizes are 2x the slot size so photos stay sharp on retina screens.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+OUT=public/sites/best-senior-living/photos
+mkdir -p "$OUT"
+
+while read -r name w h id; do
+  [ -z "${name:-}" ] && continue
+  url="https://images.unsplash.com/photo-${id}?w=${w}&h=${h}&fit=crop&crop=entropy&q=78&fm=jpg"
+  curl -fsSL "$url" -o "$OUT/${name}.jpg"
+  echo "ok  ${name}.jpg  (${w}x${h})"
+done <<'EOF'
+hero 912 800 1762955913084-96ea3f986468
+stats 720 720 1773227054236-5b7dcf5f12df
+savings 944 836 1658632302217-984d432b4d38
+how-it-works 944 768 1559234938-b60fff04894d
+fit 280 224 1508963493744-76fce69379c0
+directory-hero 944 512 1764173039543-f9f197744e1b
+faq 480 400 1513159446162-54eb8bdaa79b
+inhome-hero 880 700 1773227055624-07b515ba87c5
+inhome-media 1118 674 1762955911431-4c44c7c3f408
+inhome-cost 1104 700 1626457610369-14df89c09fdc
+inhome-lookfor 1056 822 1765896387387-0538bc9f997e
+inhome-credential 658 384 1773234005378-ceebf3c877b9
+inhome-step-1 1136 362 1543333995-a78aea2eee50
+inhome-step-2 1136 362 1575467678930-c7acd65d6470
+inhome-step-3 1136 362 1567505599350-70d90e03a41b
+inhome-cta 668 736 1593100126453-19b562a800c1
+resources-hero 1408 794 1773227059780-5e865ce7fb13
+card-1 700 364 1761839257513-a921710a4291
+card-2 700 364 1542622475-904e18612fa1
+card-3 700 364 1554331292-735256644d5f
+card-4 700 364 1496938461470-aaa34930e2d7
+card-5 700 364 1647913097114-5975d965a1ff
+card-6 700 364 1758384076201-a043c8535830
+topic-1 576 324 1702648156180-25d8be9c9527
+topic-2 576 324 1616286608358-0e1b143f7d2f
+topic-3 576 324 1625602111860-b168a33e9c63
+topic-4 576 324 1761506389592-eef3c63a24cc
+topic-5 576 324 1786462886392-f15ac395fc99
+topic-6 576 324 1742696405936-fe5ef4f37b4b
+community-1 320 320 1759355787118-18d16b4ea30d
+community-2 320 320 1768179123387-b9bba0913bfa
+community-3 320 320 1646083329688-4b004d8be9da
+community-4 320 320 1795521890507-d9394172bf57
+community-5 320 320 1696237583261-029171ee31fa
+community-6 320 320 1723558470653-76e6f0a52e24
+community-7 320 320 1669830866557-ea2d7bc6064c
+EOF

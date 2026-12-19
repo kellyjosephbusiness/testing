@@ -1,0 +1,1951 @@
+[
+ {
+  "id": "ca-rcfe-198320500",
+  "name": "Aday LLC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "1801 W 43rd St",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90062",
+  "phone": "(971) 381-9188",
+  "search_credits": 2,
+  "candidates": []
+ },
+ {
+  "id": "ca-rcfe-191800633",
+  "name": "St John of God Residence",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 40,
+  "address": "2468 So. St. Andrews Place",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90018",
+  "phone": "(323) 731-0641",
+  "search_credits": 2,
+  "candidates": [
+   {
+    "url": "https://stjog.org/contact-us/",
+    "title": "Contact Us",
+    "snippet": "Email. contactus@stjog.org ; Phone. (323) 734-0233. Office ; Business Address. 2468 S St Andrews Place Los Angeles CA 90018 ; Business Hours. M-F 8-5 Pacific.",
+    "signals": [
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-198603723",
+  "name": "Beverly Hills Senior Care",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 45,
+  "address": "1015 S Orange Grove Ave",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90019",
+  "phone": "(323) 933-8271",
+  "search_credits": 2,
+  "candidates": [
+   {
+    "url": "https://www.retirementcommunityliving.com/directory.php?p=community%2Fbeverly-hills-loving-care-los-angeles-ca-197603601",
+    "title": "Beverly Hills Loving Care \u2014 Los Angeles, CA",
+    "snippet": "Beverly Hills Loving Care is listed as assisted living in Los Angeles, CA. SENIOR CENTER Phone: (310) 652-3555 Care and housing context",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.whereassistedliving.com/assisted-living/california/beverly-hills/",
+    "title": "2 Best Assisted Living Facilities in Beverly Hills, CA (2026)",
+    "snippet": "Browse assisted living facilities in Beverly Hills, California with transparent pricing, state inspection reports, and direct contact information.",
+    "signals": [
+     "full name in title/url"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-197610943",
+  "name": "Shalom Gardens II by Sch",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "745 N Harper AVE",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90046",
+  "phone": "(415) 671-9782",
+  "search_credits": 2,
+  "candidates": [
+   {
+    "url": "https://www.andrewmanning.com/properties/listing/542-n-serrano-ave-los-angeles-ca--SR26082785/",
+    "title": "Listing not found - andrewmanning.com",
+    "snippet": "Are you looking for this listing? 542 N Serrano Ave. Los Angeles, CA 90004. 5 bed | 4 bath | 2388 sqft. $1,395,000. Courtesy of Pinnacle Estate Properties, Inc ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.seniorresource.com/home_care/california/los-angeles/",
+    "title": "Home Care in Los Angeles, CA | SeniorResource",
+    "snippet": "Find Home Care services near you in Los Angeles, California with our directory. Home care for seniors is any service or support that provides independence ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.bpublic.com/california/retirement-homes",
+    "title": "Find & Compare Retirement Homes Professionals in California",
+    "snippet": "Search our California Retirement Homes database and connect with the best Retirement Homes Professionals and other Professional Professionals in California.",
+    "signals": []
+   },
+   {
+    "url": "https://www.jpar.com/properties/?similarMls=25&similarMlsId=26845469",
+    "title": "Property Search",
+    "snippet": "Property Search \u00b7 Property Facts \u00b7 Property Amenities \u00b7 $824,999 \u00b7 $807,400 \u00b7 $899,000 \u00b7 $789,000 \u00b7 $900,000 \u00b7 $769,000.",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-198202296",
+  "name": "Eleanor's Residential Home",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "4926 Shenandoah Ave",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90056",
+  "phone": "(310) 216-9422",
+  "search_credits": 2,
+  "candidates": []
+ },
+ {
+  "id": "ca-rcfe-197601334",
+  "name": "Ayres Residential Care Home",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "10940 Ayres Ave.",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90064",
+  "phone": "(310) 475-6484",
+  "search_credits": 2,
+  "candidates": [
+   {
+    "url": "https://livingassistedguide.com/property/ayes-residential-care-homes-cheviot-hills/",
+    "title": "Ayes Residential Care Homes Cheviot Hills",
+    "snippet": "This style property is located in Los Angeles is currently and has been listed on Senior Care Home Directory.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.carexroads.com/california/residential-care-facility",
+    "title": "Residential Care Facility in California \u2013 Compare Providers",
+    "snippet": "Compare Residential Care Facility providers in California. Review services, coverage areas and public profile information, then contact ...",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-198204800",
+  "name": "My Mother's Place",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "11827 Rose Avenue",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90066",
+  "phone": "(310) 707-7768",
+  "search_credits": 2,
+  "candidates": []
+ },
+ {
+  "id": "ca-rcfe-198320668",
+  "name": "Serenity Gardens",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "1828 W 47th St",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90062",
+  "phone": "(323) 812-0788",
+  "search_credits": 2,
+  "candidates": [
+   {
+    "url": "https://npidb.org/organizations/respite_care_facility/respite-care_385h00000x/1598387888.aspx",
+    "title": "SERENITY RESPITE & SUPPORTIVE CARE INC.",
+    "snippet": "SERENITY RESPITE & SUPPORTIVE CARE INC. 9350 WILSHIRE BLVD SUITE 203. C/O OPUS OFFICES BEVERLY HILLS, CA 90212. Phone: 310-807-1348",
+    "signals": [
+     "partial name in title/url (50%)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-198320688",
+  "name": "Ataraxis #1",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "5644 S. Garth Ave",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90056",
+  "phone": "(323) 792-4144",
+  "search_credits": 2,
+  "candidates": [
+   {
+    "url": "https://ataraxis.info/",
+    "title": "ataraxis.info",
+    "snippet": "ataraxis.info is parked free, courtesy of GoDaddy.com. Get This Domain. Related Search Topics. Copyright \u00a9 1999-2026 GoDaddy, LLC. All rights reserved.",
+    "signals": [
+     "full name in title/url",
+     "name token in domain: ataraxis"
+    ]
+   },
+   {
+    "url": "https://www.truepeoplesearch.com/find/person/p6999460rlr0064llu4l",
+    "title": "Sargis Mkrtchyan, Age 59 in Glendale, CA, (818) 968-6999",
+    "snippet": "Sargis Mkrtchyan, 59 years old, living in Glendale, CA with the phone number (818) 968-6999. 5,548 Sq Ft | Built 1959 Los Angeles County (818) 968-6999 - ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.usphonebook.com/ara-torosyan/UyETMzgzMxYjNwQzMzQTO4YDN40yR",
+    "title": "Ara Torosyan in Glendale, CA Age 50",
+    "snippet": "Ara Torosyan Age 50 lives in Glendale, CA. According to public records, they have also resided at locations such as 144 N Glendale AVE, Ste 333, Glendale, ...",
+    "signals": []
+   },
+   {
+    "url": "https://www.fastpeoplesearch.com/address/7901-rhodes-ave_north-hollywood-ca-91605",
+    "title": "7901 Rhodes AVE North Hollywood CA 91605",
+    "snippet": "7901 Rhodes Ave, North Hollywood, Ca 91605 is a residential property. Our records show the most recent resident to be Matevos Kyubelyan.",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-197608291",
+  "name": "Belmont Village Westwood",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 240,
+  "address": "10475 Wilshire Blvd",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90024",
+  "phone": "(310) 475-7501",
+  "search_credits": 2,
+  "candidates": [
+   {
+    "url": "https://simplifyandmove.com/senior-relocations/belmont-village-westwood/",
+    "title": "Belmont Village Westwood - Simplify and Move LA, LLC",
+    "snippet": "The Preserve of Belmont Village Westwood. Simplify + Move LA is a Los Angeles home organizing and senior relocation service that helps families downsize and ...",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.assistedlivingcenter.com/facilities/ca/los-angeles/belmont-village-hollywood-hills-90068/",
+    "title": "Belmont Village Senior Living Hollywood Hills",
+    "snippet": "Belmont Village Senior Living Hollywood Hills offers senior living & care in Los Angeles, CA. Compare pricing, 32 reviews, amenities & multiple care levels ...",
+    "signals": [
+     "partial name in title/url (67%)",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://assistedlivingmapper.com/claim/CA_197608467",
+    "title": "Claim This Listing",
+    "snippet": "Belmont Village Hollywood. 2051 N Highland Ave. Los Angeles, CA 90068. (323) 874-7711. What you'll get with a claimed listing: \u2713Verified Owner badge on your ...",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-197610432",
+  "name": "Hollywood Royale Garden Assisted Living",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 120,
+  "address": "6054 Franklin Ave",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90028",
+  "phone": "(323) 466-2411",
+  "search_credits": 2,
+  "candidates": [
+   {
+    "url": "https://www.hrgalla.com/",
+    "title": "Luxury Senior Living Hollywood - Hollywood Royale Garden ...",
+    "snippet": "+1 323-466-2411Mon-Fri, 9am-6pm \u2026 6054 Franklin Ave Los Angeles, CA 90028. Hours Monday - Friday: 9:00 AM - 5:00 PM Saturday: 10:00 AM - 4:00 PM Sunday:",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-198320503",
+  "name": "Beit Shalom Group II",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "1211 S Point View St",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90035",
+  "phone": "(213) 222-7598",
+  "search_credits": 2,
+  "candidates": [
+   {
+    "url": "https://app.bcharitable.org/charities/1163108",
+    "title": "Congregation N Vay Shalom",
+    "snippet": "Congregation N Vay Shalom. Location 355 N Ridgewood Pl Los Angeles, CA 90004. B Charitable, LLC",
+    "signals": [
+     "partial name in title/url (50%)",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.zoominfo.com/pic/beit-tshuvah/13209938",
+    "title": "Beit T'Shuvah: Employee Directory",
+    "snippet": "Beit T'Shuvah corporate office is located in 8831 Venice Blvd, Los Angeles, California, 90034, United States and has 11-50 employees. beit t'shuvah. beit ...",
+    "signals": [
+     "partial name in title/url (50%)",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.taxexemptworld.com/organizations/los-angeles-county-ca-california.asp?spg=85",
+    "title": "Nonprofits in Los Angeles County, CA - Page 85 of 208",
+    "snippet": "Page 85 of the A-Z list of 93523 nonprofits in Los Angeles County, California, starting with HORTON & MATHIS INC.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.lajhealth.org/search/p17",
+    "title": "Search",
+    "snippet": "Los Angeles Jewish Health provides comprehensive senior healthcare in the Greater Los Angeles area. We offer complete care services",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-198320725",
+  "name": "Sepulveda the",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "6251 West Memory Lane",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90045",
+  "phone": "(310) 383-1877",
+  "search_credits": 1.95,
+  "candidates": [
+   {
+    "url": "https://seniorliving.watch/facility/CA-198320725",
+    "title": "Sepulveda The in Los Angeles, CA Inspection Reports",
+    "snippet": "Sepulveda The is a Residential Care Facility for the Elderly. The Sepulveda The Assisted Living 6251 West Memory Lane, Los Angeles, CA 90045 (310) 383-1877",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.compass.com/homedetails/6259-W-Memory-Ln-Los-Angeles-CA-90045/1J4FAF_pid/",
+    "title": "6259 W Memory Ln, Los Angeles, CA 90045",
+    "snippet": "6259 W Memory Ln, Los Angeles, CA 90045 is a single family home not currently listed. This is a 0-bed, 0-bath property. 6251 West Memory Lane, Los Angeles, CA. ...",
+    "signals": [
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-198320578",
+  "name": "Maes Hands",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 4,
+  "address": "1054 W. 81st Place",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90044",
+  "phone": "(323) 797-7854",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://www.sereno.com/SB26256039/1054-w-81st-place-los-angeles-california-90044-crmls",
+    "title": "1054 W 81st Place, Los Angeles, CA 90044 | MLS# SB26256039",
+    "snippet": "Built in 1929, this $660000 single family property located at 1054 W 81st Place, Los Angeles, CA 90044 has 2 Beds, 1 Bath and 1158 sqft.",
+    "signals": [
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.realty.com/homedetails/1054-w-81st-place-los-angeles-ca-90044",
+    "title": "1054 W 81st Place, Los Angeles, CA 90044",
+    "snippet": "This beautifully remodeled 2-bedroom, 1-bath home is the perfect opportunity for first-time buyers who want modern style without the stress of ...",
+    "signals": [
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.weichert.com/139785759/",
+    "title": "1054 W 81st Place Los Angeles CA for sale: MLS #SB26256039",
+    "snippet": "This beautifully remodeled 2-bedroom, 1-bath home is the perfect opportunity for first-time buyers who want modern style without the stress of renovations. Step ...",
+    "signals": [
+     "address match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-197609103",
+  "name": "Hollywood Hills Senior Living",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 120,
+  "address": "1745 N Gramercy Place",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90028",
+  "phone": "(323) 467-3121",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://myelderlyhome.com/our-community/",
+    "title": "Senior Living Community in North Hollywood",
+    "snippet": "My Elderly Home is a top senior living community in North Hollywood, CA, offering personalized care and daily support for older adults.",
+    "signals": [
+     "partial name in title/url (50%)"
+    ]
+   },
+   {
+    "url": "https://www.publichousing.com/details/ca_los-angeles_hollywoodland-i-public-housing",
+    "title": "HollywoodLand I - Public Housing Los Angeles, CA - 90038",
+    "snippet": "(323) 465-8957 \u00b7 Website. Office Hours. Monday 8:00 AM - 5:00 PM; Tuesday 8:00 AM - 5:00 PM; Wednesday closed; Thursday 8:00 AM - 5:00 PM; Friday 8:00 AM ...",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-198603120",
+  "name": "Forever Young Again",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 4,
+  "address": "4317 W Country Club Blvd",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90019",
+  "phone": "(310) 779-4496",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://assistedlivingmagazine.com/assisted-living/forever-young-again/",
+    "title": "Forever Young Again | Assisted Living in Los Angeles, CA | 23 Photos",
+    "snippet": "Forever Young Again in Los Angeles, CA offers assisted living and has state inspection records with 5 inspections on record and 1 violation.",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.elderlifefinancial.com/elderlife-communities/california/los-angeles/forever-young/",
+    "title": "Forever Young - ElderLife Financial",
+    "snippet": "Forever Young, an assisted living facility located in Los Angeles, California. starts at a monthly rate of $2,400 to $8,760. 1 (844) 302-3730",
+    "signals": [
+     "partial name in title/url (67%)",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-191801803",
+  "name": "Garden Crest",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 44,
+  "address": "889 Lucile Ave",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90026",
+  "phone": "(323) 663-8281",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://www.ltcnews.com/care/nursing-homes/us/ca/los-angeles",
+    "title": "Nursing Homes in Los Angeles, CA | Find Care Near You",
+    "snippet": "Explore Nursing Home providers in Los Angeles, CA. View average costs, compare amenities and locations, and save providers to contact when the time is ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.seniorresource.com/home_care/california/los-angeles/",
+    "title": "Home Care in Los Angeles, CA | SeniorResource",
+    "snippet": "Find Home Care services near you in Los Angeles, California with our directory. Home care for seniors is any service or support that provides independence ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.agingchoices.com/browse/providers/ca/Los%20Angeles%20County/90062",
+    "title": "Providers in 90062",
+    "snippet": "AgingChoices is the place where aging adults and their loved ones come to learn, discover and engage about lifestyle support options. Need More Information?",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-197607898",
+  "name": "Coastal House, INC.",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "2527 S. Bundy Drive",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90064",
+  "phone": "(310) 770-2029",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://www.carexroads.com/united-states/n-tustin/in-home-care/coastal-home-care",
+    "title": "Coastal Home Care",
+    "snippet": "Coastal Home Care in N Tustin, California. call 1-833-637-7317. Provider support 888-270-8878. Self-signup plans start at $97 a year.",
+    "signals": [
+     "full name in title/url"
+    ]
+   },
+   {
+    "url": "https://www.seniorresource.com/home_care/california/los-angeles/",
+    "title": "Home Care in Los Angeles, CA | SeniorResource",
+    "snippet": "Home care may include personal care assistance, companionship, and even skilled nursing, often through agencies or privately contracted and licensed caregivers.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.homecarepathway.com/agencies/46175ec8-723e-4584-bdd6-1b78cc07a88f",
+    "title": "Health Is Wealth Home Care Services, INC. - HomeCarePathway",
+    "snippet": "Health Is Wealth Home Care Services, INC. Unclaimed listing. Home HealthMedicare Certified. Los Angeles, CA 90068. Call -. Is this your agency?",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "http://assistedlivinghomesincalifornia.com/",
+    "title": "http://assistedlivinghomesincalifornia.com/",
+    "snippet": "No information is available for this page.",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-198603922",
+  "name": "Global Breakthrough Mission",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 3,
+  "address": "3786 Crawford ST",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90011",
+  "phone": "(323) 238-7088",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://gazibohglobal.org/intro-1",
+    "title": "INTRO - Gaziboh Global Center Inc",
+    "snippet": "Our Healing Campaign promote's the proper balance of physical, mental and social well-being. Acupressure: Use of finger and hand pressure over specific points ...",
+    "signals": [
+     "name token in domain: global"
+    ]
+   },
+   {
+    "url": "https://action.cbtu.org/northern_california_chapter",
+    "title": "https://action.cbtu.org/northern_california_chapter",
+    "snippet": "No information is available for this page.",
+    "signals": []
+   },
+   {
+    "url": "https://www.developmentaid.org/organizations/view/326373/california-resilience-challenge",
+    "title": "DevelopmentAid",
+    "snippet": "Innovative membership organization offering services to the international sector. Instant access to high quality CV's, procurement notices shortlist and ...",
+    "signals": []
+   },
+   {
+    "url": "https://longbeach.resources.uniteus.io/program/9f3c2963-0730-4e92-8dd1-2fe2076daf36/873d22a5-e9be-4818-8777-b2e6303a99a4?backToResults=true&locale=en",
+    "title": "Getting ready...",
+    "snippet": "Get help finding housing assistance, food, and other free or reduced-cost resources in your community. With Unite Us, your search for support is only one ...",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-198320164",
+  "name": "Papa Joe's Hands",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 4,
+  "address": "216 E. 137th. St.",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90061",
+  "phone": "(310) 562-7694",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://nursinghomes.io/care/papa-joe-s-hands--ca-rcfe-198320164",
+    "title": "PAPA JOE'S HANDS \u2014 Assisted Living in LOS ANGELES, CA",
+    "snippet": "Research PAPA JOE'S HANDS, a source-listed assisted living provider in LOS ANGELES, CA. View ... PAPA JOE'S HANDS. 216 E. 137TH. ST., LOS ANGELES, CA 90061. (310) ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-197608567",
+  "name": "Charnock Residential Home",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 4,
+  "address": "11172 Charnock Road",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90034",
+  "phone": "(310) 439-2849",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://www.seniorresource.com/home_care/california/los-angeles/",
+    "title": "Home Care in Los Angeles, CA | SeniorResource",
+    "snippet": "Find Home Care services near you in Los Angeles, California with our directory. Home care for seniors is any service or support that provides independence ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://longbeach.resources.uniteus.io/browse-resources/assisted-living--los-angeles-county-ca?locale=en&inputValue=assisted-living&services=03714cdb-af24-499e-afd3-e981927ee34d&addressDisplayTerm=Los%20Angeles%20County",
+    "title": "Getting ready...",
+    "snippet": "Get help finding housing assistance, food, and other free or reduced-cost resources in your community.",
+    "signals": []
+   },
+   {
+    "url": "https://www.foundationforseniorservices.org/content.aspx?page_id=156&club_id=992077&member_id=5629580&fs=154",
+    "title": "Second Home | Senior Living & Caregiver Referrals",
+    "snippet": "PHONE: 1 855 836-0807. Senior Living & Caregiver Referrals (877) 263-2272 \u2026 care@agingadvising.com. Phone: 1 855-836-0807 Email: Info@TheFSS.org",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-198603266",
+  "name": "Silverado Senior Living-Beverly Place",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 256,
+  "address": "330 N. Hayworth Ave",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90048",
+  "phone": "(949) 240-7200",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://www.ecdol.org/assisted-living/california/los-angeles/",
+    "title": "Explore 11 Accredited Assisted Living Options in Los Angeles, California",
+    "snippet": "Explore accredited assisted living communities in Los Angeles, California. Compare services, amenities, and monthly costs to make informed ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://carehomecare.com/assisted-living/los-angeles/",
+    "title": "Assisted Living in Los Angeles, CA",
+    "snippet": "Compare assisted living in Los Angeles, including board and care homes, costs and memory care. Explore six Raya's Paradise residences.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.memorycareassistedliving.org/memory-care/california/beverly-hills.html",
+    "title": "21 Memory Care Facilities in BEVERLY HILLS, CA",
+    "snippet": "CA. (888) 595-9951. Here are 21 memory care facilities in BEVERLY HILLS, California. memory care in BEVERLY HILLS is $557 per month \u2026 a maximum of 127 seniors. ...",
+    "signals": []
+   },
+   {
+    "url": "https://www.seniorcare.com/assisted-living/ca/beverly-hills/",
+    "title": "Beverly Hills, CA Assisted Living Facilities",
+    "snippet": "Free help comparing assisted living communities in Beverly Hills, CA. See reviews, costs, services, and more. Memory Care Incontinence Care Meals",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-198320566",
+  "name": "Concrete Rose Support & Care Home LLC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "3910 West 28th Street",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90018",
+  "phone": "(562) 341-8300",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://www.seniorresource.com/home_care/california/los-angeles/",
+    "title": "Home Care in Los Angeles, CA | SeniorResource",
+    "snippet": "Find Home Care services near you in Los Angeles, California with our directory. Home care for seniors is any service or support that provides independence ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.homecarepathway.com/agencies/9905b04c-cd42-46f4-bfcd-ca7ea7280f2b",
+    "title": "Beverly Hills Home Health Care, INC. - HomeCarePathway",
+    "snippet": "Beverly Hills Home Health Care, INC. HealthMedicare Certified Los Angeles, CA 90048. Medicare Quality Rating 3.5/ 5 Based on how well patients improved on key",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.carexroads.com/california/residential-care-facility",
+    "title": "Residential Care Facility in California \u2013 Compare Providers",
+    "snippet": "Compare Residential Care Facility providers in California. Free Help Families: call 1-833-637-7317. Provider support 888-270-8878",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-197610872",
+  "name": "Golden Days Inn",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "1407 N Normandie AVE",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90027",
+  "phone": "(323) 705-4442",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://elderwise.com/assisted-living/ca/los-angeles/90026",
+    "title": "Assisted Living in Los Angeles, CA 90026 - Elderwise",
+    "snippet": "Elderwise is a senior living advisory for families choosing assisted living, board & care, memory care, or independent living for a parent, a spouse, or ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://aldoraliving.com/facility/59050",
+    "title": "Adult Day Care Program in Los Angeles, CA | Aldora",
+    "snippet": "National Adult Day Health Care Center is an adult day care program in Los Angeles, CA. See what it costs and similar places nearby, free on Aldora.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.seniorresource.com/home_care/california/los-angeles/",
+    "title": "Home Care in Los Angeles, CA | SeniorResource",
+    "snippet": "Find Home Care services near you in Los Angeles, California with our directory. Home care for seniors is any service or support that provides independence ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://800seniors.com/",
+    "title": "800 Seniors is under construction",
+    "snippet": "Sorry, we're doing some work on the site ... Thank you for being patient. We are doing some work on the site and will be back shortly.",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-198320687",
+  "name": "Point View Gardens",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "1933 Point View St",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90034",
+  "phone": "(818) 390-0799",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://www.eldercarecosts.com/community/point-view-gardens-los-angeles-ca/",
+    "title": "Point View Gardens, Los Angeles CA: Costs & Inspections",
+    "snippet": "Point View Gardens is an assisted living community in Los Angeles, California. Its capacity is 6 beds, the same as the Los Angeles County median for assisted living communities.",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.seniorlivingfacilities.com/senior-living/point-view-gardens/",
+    "title": "Point View Gardens \u2013 Senior Living in Los Angeles, California",
+    "snippet": "Point View Gardens is an assisted living facility in Los Angeles, California. See address, phone, photos, amenities and compare nearby senior living communities",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://beitshalomgroup.com/point-view-gardens/",
+    "title": "Point View Gardens \u2013 Beit Shalom Group LLC",
+    "snippet": "At Point View Gardens we make our residents feel right at home by offering many amenities and services. We strive to accommodate every need so our residents will be free to enjoy their well-deserved retirement years.",
+    "signals": [
+     "full name in title/url"
+    ]
+   },
+   {
+    "url": "https://www.searchforcare.com/locations/point-view-gardens/",
+    "title": "Point View Gardens | Search For Care",
+    "snippet": "Learn more about Point View Gardens.",
+    "signals": [
+     "full name in title/url"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-198320242",
+  "name": "Ivy Park at Culver City",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 150,
+  "address": "4061 Grand View Blvd.",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90066",
+  "phone": "(949) 744-5200",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://www.bayareaboardandcare.com/listings/ivy-park-at-glen-cove",
+    "title": "Ivy Park at Glen Cove - Board & Care Home in Vallejo, Solano County",
+    "snippet": "Ivy Park at Glen Cove is a CDSS-licensed board and care home (RCFE) in Vallejo, CA. Up to 155 residents. Specializes in awake night staff. Private pay.",
+    "signals": [
+     "partial name in title/url (50%)"
+    ]
+   },
+   {
+    "url": "https://elderwise.com/assisted-living/ca/los-angeles/grandview",
+    "title": "The Grandview \u2014 Los Angeles, CA | Elderwise",
+    "snippet": "Assisted living community in Los Angeles, CA, 215 beds: The Grandview. It is located in Los Angeles County. The facility holds a current California license ( ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://simivalleychambercacoc.wliinc1.com/Senior-Living",
+    "title": "Senior Living",
+    "snippet": "Located in a quiet Simi Valley neighborhood, Regal Residence is our second six-bed care home, built upon the same foundation of warmth, dignity, ...",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-197609314",
+  "name": "Beit Shalom Group LLC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "1620 S Sherbourne Drive",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90035",
+  "phone": "(213) 222-7598",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://nursinghomes.io/care/beit-shalom-group-llc--ca-rcfe-197609314",
+    "title": "BEIT SHALOM GROUP LLC \u2014 Assisted Living in LOS ANGELES, CA",
+    "snippet": "BEIT SHALOM GROUP LLC. 1620 S SHERBOURNE DRIVE, LOS ANGELES, CA 90035. (213) 222-7598 Get help with this provider Apply for work Official source. Source ...",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-197608200",
+  "name": "Alta Vista Gardens",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 70,
+  "address": "829 North Alta Vista Blvd.",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90046",
+  "phone": "(323) 937-1940",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://elderwise.com/assisted-living/ca/los-angeles/90026",
+    "title": "Assisted Living in Los Angeles, CA 90026 - Elderwise",
+    "snippet": "licensed assisted living community in Los Angeles, CA, 44 beds. Assisted Living. Pricing on request. All assisted living in Los Angeles \u2192. Other ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.seniorresource.com/home_care/california/los-angeles/",
+    "title": "Home Care in Los Angeles, CA | SeniorResource",
+    "snippet": "Find Home Care services near you in Los Angeles, California with our directory. Home care for seniors is any service or support that provides independence ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.liveyourretirement.com/homes/ca/los-angeles",
+    "title": "Los Angeles Retirement Homes",
+    "snippet": "Find Los Angeles retirement homes. We have located 387 senior home facilities in Los Angeles, California and 140 nearby.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.assistedlivingnearmom.com/los-angeles",
+    "title": "Los Angeles Assisted Living Facilities",
+    "snippet": "Search our Los Angeles Assisted Living database and connect with top rated Assisted Living Facilities in Los Angeles.",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-197608255",
+  "name": "San Antonio Residential Facility",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "3013 S. Victoria Avenue",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90016",
+  "phone": "(323) 733-2835",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://www.fastpeoplesearch.com/818-896-0130",
+    "title": "(818)896-0130 | Victoria Flores in San Antonio, TX | Free Reverse Phone ...",
+    "snippet": "The current owner of the phone number 818-896-0130 is Victoria Flores. 73 \u2022 San Antonio, TX. Relatives: Victoria Flores \u2022 Alfredo",
+    "signals": [
+     "full name in title/url"
+    ]
+   },
+   {
+    "url": "https://npidb.org/organizations/agencies/hospice-care-community-based_251g00000x/1942963418.aspx",
+    "title": "SERENE AND UNITED HOSPICE INC",
+    "snippet": "SERENE AND UNITED HOSPICE INC in LOS ANGELES, CA. 4855 SANTA MONICA BLVD STE 113 LOS ANGELES, CA 90029-2654 Phone: 323-696-5555",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.servrealestate.com/idx/moreinfo/e025/SR26158308",
+    "title": "Request More Information - - Listing ID SR26158308",
+    "snippet": "All Your California Real Estate Needs! Address 800-427-0445. Los Angeles, California 90066 - 5 bd, 4. Phone: 951-552-5252. Phone: 800-427-0445 Cell: 951-552- ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://otrucking.com/carrier/armen-sarkisian-dot-2890950/",
+    "title": "Armen Sarkisian \u2013 USDOT 2890950 | Palmdale, CA",
+    "snippet": "Armen Sarkisian is an active motor carrier based in Palmdale, CA, registered with FMCSA under USDOT 2890950. Phone: (818) 822-7134.",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-197602348",
+  "name": "St. Anne's Golden Years Home",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "5153 Eaglerock Boulvard",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90041",
+  "phone": "(323) 550-1170",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://elderwise.com/assisted-living/ca/los-angeles/90026",
+    "title": "Assisted Living in Los Angeles, CA 90026 - Elderwise",
+    "snippet": "Elderwise is a senior living advisory for families choosing assisted living, board & care, memory care, or independent living for a parent, a spouse, or ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.seniorresource.com/home_care/california/los-angeles/",
+    "title": "Home Care in Los Angeles, CA | SeniorResource",
+    "snippet": "Find Home Care services near you in Los Angeles, California with our directory. include personal care assistance, companionship, and even skilled nursing,",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.seniorslosangeles.com/senior-housing/nursing-homes/",
+    "title": "Nursing Homes - Seniors Los Angeles/Assisted Living Resourced",
+    "snippet": "Nursing Homes \u2013 Seniors Los Angeles/Assisted Living Resourced Skip to content New Listings Near You! Free Quote Get A Free Quote Contact Us",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.liveyourretirement.com/homes/ca/los-angeles",
+    "title": "Los Angeles Retirement Homes",
+    "snippet": "Find Los Angeles retirement homes. We have located 387 senior home facilities in Los Angeles, California and 140 nearby.",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-198320556",
+  "name": "Harmonious Life",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "7811 S Halldale Avenue",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90047",
+  "phone": "(323) 455-0363",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://www.merchantcircle.com/ca-los-angeles/health-and-beauty/care-providers",
+    "title": "10 Best Care Providers in Los Angeles, CA",
+    "snippet": "The best Care Providers businesses in Los Angeles CA. Merchant Circle helps you find company's phone number, address, directions, photos, reviews, and more.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://members.spiritualpeople.com/business_listing?category_id=9&lat=&sub_category_id=14",
+    "title": "Mindfulness > Sound Baths - Spiritual People",
+    "snippet": "Holistic Wellness & Apothecary 222 Main Street, Los Angeles, CA 90291, CA, US \u2026 questions can be answered.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.holisticdir.com/california/los-angeles/holistic-center",
+    "title": "Find Holistic Health Centers in Los Angeles, California",
+    "snippet": "Search our Los Angeles, California Holistic Health database. Call: (877) 711-1968 Call: (323) 535-6774",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-198603220",
+  "name": "City View La, LLC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 166,
+  "address": "515 N la Brea Ave",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90036",
+  "phone": "(323) 938-3128",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://beingpatient.com/directory/ca/los-angeles-county",
+    "title": "Dementia and Senior Care in Los Angeles County, CA",
+    "snippet": "6040 licensed providers in Los Angeles County, CA, Dementia and senior care in Los Angeles County, CA (818) 244-7219. View Convalescent Center (310) 538-2323",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.seniorresource.com/home_care/california/los-angeles/",
+    "title": "Home Care in Los Angeles, CA | SeniorResource",
+    "snippet": "Find Home Care services near you in Los Angeles, California with our directory. Home care may include personal care assistance, companionship, and even skilled ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://communities.aplaceforseniors.org/california/los-angeles",
+    "title": "Senior Living Communities in Los Angeles",
+    "snippet": "Explore top-rated senior living communities in Los Angeles. Compare amenities, pricing, and more.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.assistedlivingmapper.com/claim/CA_198320494",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities across multiple states. Filter by city, county, service type, capacity, and more. Los Angeles, CA 90043 (213) 946 ...",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-198320420",
+  "name": "Hayworth Terrace",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 111,
+  "address": "325 N Hayworth Ave",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90048",
+  "phone": "(323) 655-3101",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://www.carechanges.com/living-communities/hayworth-terrace_los-angeles_california/",
+    "title": "Hayworth Terrace in California | Assisted Living",
+    "snippet": "325 N Hayworth Ave, Los Angeles, CA, 90048. Hayworth Terrace, nestled in the vibrant city of Los Angeles, CA, offers a harmonious blend of assisted living ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://senioridy.com/senior-communities/california/los-angeles/assisted-living/hayworth-terrace/",
+    "title": "Hayworth Terrace | Senioridy Senior Living Directory",
+    "snippet": "Hayworth Terrace is a senior living community in Los Angeles, California offering assisted living ... Hayworth Terrace. 325 N Hayworth Ave, Los Angeles, ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.elderlifefinancial.com/elderlife-communities/california/los-angeles/hayworth-terrace/",
+    "title": "Hayworth Terrace - ElderLife Financial",
+    "snippet": "The cost of assisted living at Hayworth Terrace starts at a monthly rate of $2,371 to $8,912. There may be some additional services that could increase the cost ...",
+    "signals": [
+     "full name in title/url"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-198320197",
+  "name": "Plaza at Westwood, the",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 136,
+  "address": "2228 Westwood Blvd",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90064",
+  "phone": "(323) 217-7877",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://www.elderlifefinancial.com/elderlife-communities/california/los-angeles/the-plaza-at-westwood-senior-living",
+    "title": "The Plaza At Westwood Senior Living",
+    "snippet": "Plaza Retirement, an assisted living facility in Los Angeles, CA. 2228 Westwood Blvd, Los Angeles , California \u30fb 1 (844) 302-3730 \u30fb a monthly rate of $2,945 ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.theplazawestwood.com/",
+    "title": "The Plaza At Westwood",
+    "snippet": "A luxurious senior living community in the heart of Westwood, an iconic neighborhood in West Los Angeles. \u00b7 The Plaza at Westwood is a premier senior living ...",
+    "signals": [
+     "full name in title/url",
+     "name token in domain: plaza,westwood",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-198320726",
+  "name": "Promenade the",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "6259 West Memory Lane",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90045",
+  "phone": "(310) 383-1877",
+  "search_credits": 1.9,
+  "candidates": []
+ },
+ {
+  "id": "ca-rcfe-198603244",
+  "name": "Jacobs Home INC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 3,
+  "address": "1629 W 84th Pl",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90047",
+  "phone": "(323) 531-2050",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://assistedlivingcarehub.com/los-angeles",
+    "title": "Find Los Angeles Assisted Living News, Reviews, and Information",
+    "snippet": "Los Angeles, California, 90012. View Listing \u00b7 Write a Review \u00b7 Send Message. Show Phone Number. Call: 555-555-5555 \u00b7 Sample Member Inc. verified.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://saferhomeprosusa.com/los-angeles/home-services",
+    "title": "Find local business Professionals in Los Angeles - Safer Home Pros",
+    "snippet": "Search our Los Angeles local business database and connect with the best Home Services and other local business Professionals in Los Angeles.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.carexroads.com/united-states/portland/assisted-living/independent-living-project",
+    "title": "Independent Living Project | Assisted Living",
+    "snippet": "Carexroads is a trusted care navigation and referral visibility platform connecting families, healthcare professionals, and senior care providers. Website. How ...",
+    "signals": []
+   },
+   {
+    "url": "https://www.homecarepathway.com/agencies/4a70da01-b580-40ba-b2b6-55b36837a24b",
+    "title": "Dynamic Home Care - HomeCarePathway",
+    "snippet": "Dynamic Home Care. Unclaimed listing. Home HealthMedicare Certified. Sherman Oaks, CA 91423. Call (818) 981-4446. Is this your agency? Claim this listing to ...",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-197606832",
+  "name": "Jazmin Home for the Elderly",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "4425 Verdugo Road",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90065",
+  "phone": "(323) 799-1113",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://assistedlivingcarehub.com/los-angeles",
+    "title": "Find Los Angeles Assisted Living News, Reviews, and Information",
+    "snippet": "Search our Los Angeles Assisted Living database and connect with top rated Caregivers in Los Angeles. Call: 555-555-5555",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "http://assistedlivinghomesincalifornia.com/",
+    "title": "http://assistedlivinghomesincalifornia.com/",
+    "snippet": "No information is available for this page.",
+    "signals": []
+   },
+   {
+    "url": "https://assistedlivingmapper.com/claim/CA_306006333",
+    "title": "Claim This Listing",
+    "snippet": "Search and compare assisted living facilities across multiple states. Filter by city, county, service type, capacity, and more. (714) 749-9353",
+    "signals": []
+   },
+   {
+    "url": "https://www.carexroads.com/california/residential-care-facility",
+    "title": "Residential Care Facility in California \u2013 Compare Providers",
+    "snippet": "Compare Residential Care Facility providers in California. located in Northern California s Tri-Valley, Launch listings start at $97 a year;",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-198320513",
+  "name": "Castle Heights Assisted Living",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "3354 Cardiff Ave",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90034",
+  "phone": "(424) 289-4241",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://www.rithma.ai/marketing/families/rcfe-198320513",
+    "title": "CASTLE HEIGHTS ASSISTED LIVING - assisted living (RCFE) in ...",
+    "snippet": "CASTLE HEIGHTS ASSISTED LIVING is located at 3354 CARDIFF AVE, Los Angeles, CA 90034 (Los Angeles County). Business phone on file: (424) 289-4241. Confirm ...",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://nursinghomes.io/care/castle-heights-assisted-living--ca-rcfe-198320513",
+    "title": "CASTLE HEIGHTS ASSISTED LIVING \u2014 Assisted Living in LOS ...",
+    "snippet": "Assisted Living. CASTLE HEIGHTS ASSISTED LIVING. 3354 CARDIFF AVE, LOS ANGELES, CA 90034. (424) 289-4241 Get help with this provider Apply for work Official ...",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://assistedlivingmapper.com/california/los-angeles/castle-heights-assisted-living",
+    "title": "Castle Heights Assisted Living | Residential Care Elderly in Los ...",
+    "snippet": "Location. 3354 Cardiff Ave. Los Angeles, CA 90034. Los Angeles County. Get Directions. Contact. Phone(424) 289-4241. Capacity. Total Licensed Capacity6. License ...",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://themapofcare.com/assisted-living/california/los-angeles/castle-heights-assisted-living",
+    "title": "Castle Heights Assisted Living | Assisted Living | Los Angeles, CA",
+    "snippet": "Castle Heights Assisted Living is an Assisted Living community located at 3354 Cardiff Ave in Los Angeles, CA 90034. It is licensed by the State of California ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-197608888",
+  "name": "West Pico Terrace Assisted Living Center LP",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 136,
+  "address": "6050 W Pico Blvd",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90035",
+  "phone": "(323) 653-5565",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://www.westpicoterracealf.com/",
+    "title": "Welcome to West Pico Terrace Assisted Living Center",
+    "snippet": "West Pico Terrace Assisted Living Center 6050 West Pico Boulevard Los Angeles, California, 90035 323.653.5565 AssistantAdministrator@cvterracenc.com",
+    "signals": [
+     "full name in title/url",
+     "name token in domain: west,pico,terrace",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.westpicoterrace.com/",
+    "title": "Welcome to West Pico Terrace Healthcare & Wellness Centre",
+    "snippet": "Located in the Pico and Fairfax neighborhood in Los Angeles, California, the center is only a 10-minute drive from Cedars-Sinai Medical Center and conveniently ...",
+    "signals": [
+     "full name in title/url",
+     "name token in domain: west,pico,terrace",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://healthy.kaiserpermanente.org/southern-california/facilities/west-pico-terrace-healthcare-and-wellness-centre-lp-462268",
+    "title": "West Pico Terrace Healthcare and Wellness Centre, LP",
+    "snippet": "6070 W Pico Blvd Los Angeles, CA 90035 Directions Hours 7 days Open 24 hours Phone Numbers Information 323-653-3980 Service at a glance This ...",
+    "signals": [
+     "full name in title/url",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-197601283",
+  "name": "Better Living and Care",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "734 North la Jolla Avenue",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90046",
+  "phone": "(323) 651-2733",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://aldoraliving.com/facility/58900",
+    "title": "Center for Better Life \u2014 Adult Day Care Program in Los Angeles, CA",
+    "snippet": "Center for Better Life is an adult day care program in Los Angeles, CA. See what it costs and similar places nearby, free on Aldora.",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://nursinghomes.io/care/better-life-home-health-agency-inc--hh-757672",
+    "title": "BETTER LIFE HOME HEALTH AGENCY, INC. - NursingHomes.io",
+    "snippet": "Research BETTER LIFE HOME HEALTH AGENCY, INC., a source-listed home care provider in NORTH HOLLYWOOD, CA. View location, contact and official source ...",
+    "signals": [
+     "full name in title/url"
+    ]
+   },
+   {
+    "url": "https://betterlivingcare.com/",
+    "title": "BetterLivingCare.com is for sale - Premium Domain",
+    "snippet": "BetterLivingCare.com - a great premium domain available for sale. Need help? (888) 694-6735 Email \u2026 lives through healthcare services or products.",
+    "signals": [
+     "name token in domain: better"
+    ]
+   },
+   {
+    "url": "https://www.beelocal.io/assistedliving/los-angeles-county/ca",
+    "title": "Favorite Local Assisted Living in Los Angeles County - Beelocal",
+    "snippet": "Favorite Local Assisted Living in. Los Angeles County ; North Lake Villas \u00b7 North Lake Villas \u00b7 2851 Lake Ave Altadena, CA 91001 ; Burbank Housing \u00b7 Burbank Housing.",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-197608568",
+  "name": "Adl Best Care 2",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 5,
+  "address": "5431 Monroe Street",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90038",
+  "phone": "(323) 461-5602",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://locah.org/location/90039/",
+    "title": "90039",
+    "snippet": "Collaborating for Care Transitions. Los Angeles County Nursing Homes SKYLINE HEALTHCARE CENTER - LA. LOS ANGELES, CA 90039",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-197603725",
+  "name": "St. Richard Pampuri",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 70,
+  "address": "2458 S. St. Andrews Place",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90018",
+  "phone": "(323) 731-0641",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://www.nursinghomedatabase.com/snf/055253",
+    "title": "St. John of God Retirement, LOS ANGELES CA",
+    "snippet": "Address: 2468 SOUTH ST ANDREWS PLACE, LOS ANGELES CA 90018 Phone: 323-731-0641 Certified Beds: 156 Residents: 132.1 Occupancy: 84.7% Fines: $ ...",
+    "signals": [
+     "phone match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.homecarepathway.com/agencies/311241dc-e97c-4ec5-9d27-9ef25e5a4892",
+    "title": "Progressive 2000 Hhc - HomeCarePathway",
+    "snippet": "Search home health, hospice, and personal care agencies. Los Angeles, CA 90046 Call (323) 655-2011. Call Now Contact This Agency (323) 655-2011 Directory",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://agingathomesupport.com/find-care/nursing-home/056194",
+    "title": "Los Angeles Post Acute - Nursing homes",
+    "snippet": "Los Angeles Post Acute in Los Angeles, CA: Medicare 1-star overall rating, short-stay rehab results, staffing and inspections, ...",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-198320491",
+  "name": "Ocean Pearl Senior Living",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "2590 S Westgate Ave.",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90064",
+  "phone": "(424) 392-3482",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://www.ltcnews.com/care/listing/28243",
+    "title": "CareNetLA",
+    "snippet": "+1 310-393-1282. CareNetLA is a premier long-term care provider located in the heart of Los Angeles, CA. Senior Care provides in-home senior care, long-term ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.seniorresource.com/home_care/california/los-angeles/",
+    "title": "Home Care in Los Angeles, CA | SeniorResource",
+    "snippet": "Home care may include personal care assistance, companionship, and even skilled nursing, often through agencies or privately contracted and licensed caregivers.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://assistedlivingmapper.com/claim/CA_198603220",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities across multiple states. Los Angeles, CA 90036 (323) 938-2131 \u2026 amenities, and pricing. Senior Housing Facility",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.wherewillmomlive.com/los-angeles?page=3",
+    "title": "Los Angeles Senior Living Options",
+    "snippet": "Health Center operates as a skilled nursing and rehabilitation facility in Los Angeles, California. Call: +1310-390-9506. Call: +1888-503- ...",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-198603156",
+  "name": "Wright Place III",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 4,
+  "address": "3915 1/2 S Harvard Blvd",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90062",
+  "phone": "(323) 595-7917",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://nursinghomes.io/care/wright-place-iii--ca-rcfe-198603156",
+    "title": "WRIGHT PLACE III \u2014 Assisted Living in LOS ANGELES, CA",
+    "snippet": "WRIGHT PLACE III. 3915 1/2 S HARVARD BLVD, LOS ANGELES, CA 90062. (323) 595-7917 Get help with this provider Apply for work Official source. Source updated ...",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.seniorplaces.org/california/los-angeles/wright-place-iii",
+    "title": "Wright Place III | Assisted Living in Los Angeles, CA | Senior Places",
+    "snippet": "Wright Place III is a small assisted living community in Los Angeles with four licensed beds. The home provides personalized care in an intimate residential ...",
+    "signals": [
+     "full name in title/url",
+     "name token in domain: place",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-197603385",
+  "name": "Commonwealth Royale Guest Home",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 99,
+  "address": "150 S. Commonwealth Ave",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90004",
+  "phone": "(213) 382-6381",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://www.seniorresource.com/home_care/california/los-angeles/",
+    "title": "Home Care in Los Angeles, CA | SeniorResource",
+    "snippet": "Home care may include personal care assistance, companionship, and even skilled nursing, often through agencies or privately contracted and licensed caregivers.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.hrgalla.com/blogs/best-assisted-living-in-los-angeles-hollywood-royale",
+    "title": "Experience the Best Assisted Living in Los Angeles at Hollywood Royale",
+    "snippet": "Hollywood Royale Garden Assisted Living offers a supportive environment focused on comfort, dignity and personalized care. Located in Los ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://socalseniorcare.com/facility/079201485",
+    "title": "Penny'S Guest Home \u2014 Concord Senior Care",
+    "snippet": "Penny'S Guest Home is a licensed Residential Care Facility for the Elderly (RCFE) in Concord, CA. Capacity: 6. Status: LICENSED.",
+    "signals": []
+   },
+   {
+    "url": "https://www.searchforcare.com/locations/?category=assisted-living",
+    "title": "Assisted Living",
+    "snippet": "A Homecare is an Assisted Living community. Estimated costs for this community start at $3,846, of $5,250. Starting from$3,375 Get help",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-198204402",
+  "name": "Blessed Sacrament Sisters of Charity, INC.",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "248 South Mariposa Avenue",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90004",
+  "phone": "(213) 389-7760",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://themapofcare.com/assisted-living/california/los-angeles/blessed-sacrament-sisters-of-charity-inc",
+    "title": "Blessed Sacrament Sisters Of Charity, Inc. | Assisted Living | Los Angeles, CA",
+    "snippet": "Address: 248 South Mariposa Avenue, Los Angeles, CA, 90004 Licensed Beds: 6 Phone Number (213) 389-7760 \u2026 is an Assisted Living community (213) ...",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.grantwatch.com/organization-profile/1752109/blessed-sacrament-sisters-of-charity-inc/",
+    "title": "Blessed Sacrament Sisters of Charity INC - Nonprofit 990, Grants, Revenue",
+    "snippet": "Blessed Sacrament Sisters of Charity INC EIN & IRS Details. Address: 248 S MARIPOSA AVE LOS ANGELES, CA 90004. Phone: 2133897760. EIN. 91-2056185. Earliest ...",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.charitynavigator.org/ein/912056185",
+    "title": "Rating for BLESSED SACRAMENT SISTERS OF CHARITY INC",
+    "snippet": "BLESSED SACRAMENT SISTERS OF CHARITY INC is a Religious Organization that has earned a 2/4 Star rating on Charity Navigator. 248 S MARIPOSA AVE, LOS ANGELES CA ...",
+    "signals": [
+     "full name in title/url",
+     "name token in domain: charity",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-191601495",
+  "name": "W.L.A. Homes",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "11373 Charnock Rd.",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90066",
+  "phone": "(310) 915-9196",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://www.yourhomesalesperson.com/search/california/los-angeles/na/11373-chalon-road-bid-137-26994963",
+    "title": "11373 Chalon Rd, Los Angeles, CA 90049 - Pinnacle Estate Properties",
+    "snippet": "Beautifully renovated 4+5+office, Bel Air home with gorgeous city and canyon views. Formal entry leads to an open floor plan with lots of light and sliders ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.realestate.com.au/international/us/11373-chalon-rd-los-angeles-ca-110121012863/?lang=id",
+    "title": "11373 Chalon Rd, Los Angeles, CA 90049",
+    "snippet": "Beautifully renovated 4+5+office, Bel Air home with gorgeous city and canyon views. Formal entry leads to an open floor plan with lots of ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.mylahomevalues.com/search/california/los-angeles/na/11373-chalon-rd-bid-340-26994963",
+    "title": "11373 Chalon Rd, Los Angeles, CA 90049",
+    "snippet": "Beautifully renovated 4+5+office, Bel Air home with gorgeous city and canyon views. Formal entry leads to an open floor plan with lots of light and sliders ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://dannycassese.com/listing-detail/1191812401/11373-Chalon-RD-Los-Angeles-CA",
+    "title": "Homes for sale - 11373 Chalon RD, Los Angeles, CA 90049 \u2013 MLS#26994963",
+    "snippet": "11373 Chalon RD, Los Angeles, CA 90049 with 4 beds, 5.0 baths, 3273 sqft, and listed for $9800. See all 21 photos $9,800 \u2026 +1(661) 373-4560. Built 1962 Lot ...",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-198320353",
+  "name": "Harvard Hope House",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "4239 S. Harvard Blvd",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90062",
+  "phone": "(323) 812-0788",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://www.seniorresource.com/home_care/california/los-angeles/",
+    "title": "Home Care in Los Angeles, CA | SeniorResource",
+    "snippet": "Home care may include personal care assistance, companionship, and even skilled nursing, often through agencies or privately contracted and licensed caregivers.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://locah.org/location/90029/",
+    "title": "90029 - LOCAH",
+    "snippet": "Collaborating for Care Transitions. California Los Angeles County Nursing Homes. HEALTHCARE CENTER. LOS ANGELES, CA 90029. VIRGIL REHABILITATION & SKILLED ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.homecarepathway.com/agencies/0dbbec20-a63a-4a51-90ed-ffedb71b44bc",
+    "title": "Mission Home Health Services, INC - HomeCarePathway",
+    "snippet": "Mission Home Health Services, INC. Unclaimed listing. Home HealthMedicare Certified. Los Angeles, CA 90020. Call (213) 387-4663. Is this your agency? Claim this ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://losangeles.vivinavi.com/eng/tg/index/6/R024/",
+    "title": "Retirement home / Vivinavi Los Angeles / Town Guide",
+    "snippet": "Retirement home/Nursing home (951) 203-1907 [Business Closed] Open now4:09 left before closing time (310) 221-1406 (310) 348-2995 (503) 659-7019",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-197604374",
+  "name": "Ayres Residential Care Home",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "10862 Wellworth Ave",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90024",
+  "phone": "(310) 475-6484",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://www.assistedlivingnearmom.com/los-angeles",
+    "title": "Los Angeles Assisted Living Facilities",
+    "snippet": "Call: +1310-422-5364 Ayres Residential Care Homes, West LA \u2026 located in Los Angeles, California, offers exceptional assisted living services ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://livingassistedguide.com/location/los-angeles/",
+    "title": "Los Angeles Archives - Senior Care Home Directory",
+    "snippet": "Contact Us: 760 223-7789 Toll Free: 888 382-5085. A comprehensive California Guide for Independent Living, Assisted Living, Memory Care and Residential Care ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.carexroads.com/california/residential-care-facility",
+    "title": "Residential Care Facility in California \u2013 Compare Providers",
+    "snippet": "Compare Residential Care Facility providers in California. Provider support 888-270-8878. Launch listings start at $97 a year;",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ca-rcfe-197609494",
+  "name": "Raya's Paradise, INC.",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 11,
+  "address": "846-848 N. Sierra Bonita Av",
+  "city": "Los Angeles",
+  "state": "CA",
+  "zip": "90046",
+  "phone": "(323) 851-7515",
+  "search_credits": 1.9,
+  "candidates": [
+   {
+    "url": "https://carehomecare.com/rayas-paradise/",
+    "title": "Raya's Paradise",
+    "snippet": "Raya's Paradise - CARE HOMECARE | 24 Hour In-Home Care Services | Los Angeles, CA. Call Today! (323) 851-1422. Hollywood, CA 90046 Telephone: (323) 851-1422 ...",
+    "signals": [
+     "full name in title/url",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://rocketreach.co/rayas-paradise-inc-profile_b443aa7bfdea1722",
+    "title": "Raya's Paradise, Inc. Information",
+    "snippet": "Raya's Paradise, Inc. is a Hospitals and Health Care, Hospitals & Clinics, and Healthcare company located in West Hollywood, California with $6.5 million in ...",
+    "signals": [
+     "full name in title/url"
+    ]
+   },
+   {
+    "url": "https://socalseniorcare.com/senior-care/paradise",
+    "title": "Senior Care in Paradise, CA",
+    "snippet": "Find licensed senior care facilities in Paradise, CA \u2014 residential care homes, assisted living, and memory care communities.",
+    "signals": [
+     "partial name in title/url (50%)"
+    ]
+   },
+   {
+    "url": "https://www.carexroads.com/california/residential-care-facility",
+    "title": "Residential Care Facility in California \u2013 Compare Providers",
+    "snippet": "Compare Residential Care Facility providers in California. Review services, coverage areas and public profile information, then contact ...",
+    "signals": []
+   }
+  ]
+ }
+]

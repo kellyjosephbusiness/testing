@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="576" height="324" viewBox="0 0 576 324">
+  <rect width="576" height="324" fill="#eef3e6"/>
+  <g fill="none" stroke="#4b6b2a" stroke-width="5.040000000000001" stroke-linejoin="round" stroke-linecap="round" opacity=".55">
+    <path d="M242.64 140.3712 L288 107.71199999999999 L333.36 140.3712"/>
+    <path d="M255.3408 133.83936 V180.288 H320.6592 V133.83936"/>
+    <path d="M277.1136 180.288 V155.61216 H298.8864 V180.288"/>
+  </g>
+  <text x="288" y="223.632" text-anchor="middle" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="18" fill="#4b6b2a" opacity=".75">Topic image</text>
+</svg>

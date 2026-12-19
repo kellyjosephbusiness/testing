@@ -1,0 +1,2061 @@
+[
+ {
+  "id": "ny-acf-14853",
+  "name": "Inspir Carnegie Hill",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 158,
+  "address": "1802 2nd Avenue",
+  "city": "New York",
+  "state": "NY",
+  "zip": "10128",
+  "phone": "(646) 978-9040",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.seniorlivingguide.com/communities/inspir-carnegie-hill-1802-second-avenue-new-york-ny-10128/",
+    "title": "NYC Luxury Upper East Side Senior Living | Insp\u012br Carnegie Hill",
+    "snippet": "ELEVATED. 1802 Second Avenue, New York, NY 10128 $$$$ STARTING AT $7,000 and up per month* Inspir Carnegie Hill's Independent Living community.",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.inspirseniorliving.com/",
+    "title": "Inspir Senior Living",
+    "snippet": "Upper EasT Side, NYC. Award-Winning Senior Living on the Upper East Side. 1802 Second Avenue New York, NY 10128 ... Insp\u012br Carnegie Hill, sets the bar for ...",
+    "signals": [
+     "name token in domain: inspir",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.whereyoulivematters.org/find-a-community/inspir-carnegie-hill/",
+    "title": "Insp\u012br Carnegie Hill | New York, NY",
+    "snippet": "1802 2nd Ave, New York, NY 10128. Insp\u012br Carnegie Hill is located at 1802 2nd Ave in New York, NY. Assisted Living, Independent Living, Memory ...",
+    "signals": [
+     "full name in title/url",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-15127",
+  "name": "The Kensington",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 130,
+  "address": "100 Maple Avenue",
+  "city": "White Plains",
+  "state": "NY",
+  "zip": "10601",
+  "phone": "(914) 390-0080",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://thekensingtonwhiteplains.com/nursing-jobs-white-plains/",
+    "title": "Why Nurses Choose The Kensington: Clinical Excellence in a Family- ...",
+    "snippet": "Why Nurses Choose The Kensington White Plains: Clinical Excellence in a Family-Centered Setting ... 100 Maple Avenue, White Plains, NY 10601 \u00b7 (914) 390-0080.",
+    "signals": [
+     "full name in title/url",
+     "name token in domain: kensington",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://jm.maptons.com/p/13768473385",
+    "title": "The Kensington White Plains, 100 Maple Ave, location on the map",
+    "snippet": "The Kensington White Plains, 100 Maple Ave, United States, assisted living facility, retirement community, +1 914-390-0080 telephone assisted living facility. ...",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://longislandsbest.com/listings/nursing-homes/kensington",
+    "title": "Nursing Homes Listings - Long Islands Best",
+    "snippet": "Our directory features the top-rated nursing homes in Kensington. best nursing homes on all of Long Island. (516) 377-8200 star. White Plains Rd, Bronx, NY",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14855",
+  "name": "NY Found-Sr Citizens EHP#3",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 42,
+  "address": "1850 2nd Ave",
+  "city": "New York",
+  "state": "NY",
+  "zip": "10128",
+  "phone": "(212) 369-5523",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.fastpeoplesearch.com/john-hourigan_id_G-5382542789407024291",
+    "title": "John Hourigan(37) New York, NY | Public Records Profile",
+    "snippet": "John Hourigan is 37 yrs old and lives on E 86th ST in New York, NY. Currently John lives at the address 240 E 86th ST, Unit 5N, New York NY 10028.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.truepeoplesearch.com/find/person/px6n48rulrr40920lu8u0",
+    "title": "Ervan Schultz, Age 62 in Kerhonkson, NY, (520) 906-0848",
+    "snippet": "Ervan Schultz, 62 years old, living in Kerhonkson, NY with the phone number (520) 906-0848. #2R New York, NY 10003. Ervan can be reached at (520) 906-0848, ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.searchpeoplefree.com/address/ny/brooklyn/85th-st/2302/e3",
+    "title": "People living at 2302 85th St #E3, Brooklyn, NY 11214",
+    "snippet": "Search for people living in 2302 85th St #e3 in Brooklyn, New York, get started for free and find contact information, address and phone for anyone.",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14973",
+  "name": "New Broadview Home for Adults",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 200,
+  "address": "70 Father Capodanno Boulevard",
+  "city": "Staten Island",
+  "state": "NY",
+  "zip": "10305",
+  "phone": "(718) 273-8900",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.thewgroup.com/new_broadview_manor.html",
+    "title": "New Broadview Manor",
+    "snippet": "The W at New Broadview is a beautiful 200 bed Assisted Living facility located on Staten Island. We are just steps away from the beach.",
+    "signals": [
+     "partial name in title/url (67%)",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.elderlifefinancial.com/elderlife-communities/new-york/staten-island/new-broadview-manor",
+    "title": "New Broadview Manor - ElderLife Financial",
+    "snippet": "The cost of assisted living at New Broadview Manor starts at a monthly rate of $2,406 to $2,406. There may be some additional services that could increase the ...",
+    "signals": [
+     "partial name in title/url (67%)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14617",
+  "name": "Claremont Village ALP",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 70,
+  "address": "1160 Teller Ave",
+  "city": "Bronx",
+  "state": "NY",
+  "zip": "10456",
+  "phone": "(718) 293-1500",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.assistedlivingnearmom.com/new-york",
+    "title": "New York Assisted Living Facilities",
+    "snippet": "Assisted Living Center provides comprehensive care for seniors in the Bronx, New York. Call: +1855-951-2273",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://capacitytrack.com/county/new-york/bronx",
+    "title": "Care Openings in Bronx County, New York",
+    "snippet": "27 licensed locations across 2 care types in Bronx County, New York. Browse Mental Health Residential, Assisted Living. Compare capacity and send inquiries ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.seniorresource.com/assisted_living/new-york/new-york-1/",
+    "title": "Assisted Living in NY | SeniorResource",
+    "snippet": "An assisted living community that offers personal care assistance and skilled nursing in Queens, New York.",
+    "signals": []
+   },
+   {
+    "url": "https://nyc.resources.uniteus.io/browse-resources/assisted-living--new-york-ny?locale=en&inputValue=assisted-living&services=03714cdb-af24-499e-afd3-e981927ee34d&addressDisplayTerm=New%20York",
+    "title": "Getting ready...",
+    "snippet": "Get help finding housing assistance, food, and other free or reduced-cost resources in your community.",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14854",
+  "name": "NY Found-Sr Citizens EHP#2 Brown Gardens",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 47,
+  "address": "225 East 93rd Street",
+  "city": "New York",
+  "state": "NY",
+  "zip": "10128",
+  "phone": "(212) 369-5523",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.seniorcare.com/assisted-living/ny/new-york/ny-found-sr-citizens-ehp-2-brown-gardens/34770/",
+    "title": "NY Found-Sr Citizens EHP#2 Brown Gardens",
+    "snippet": "225 East 93rd Street New York, NY 10128 Phone: (212) 369-5523. Capacity 47 Facility Type Adult Care Facility: A family-type home for adults, a shelter for ...",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://thecareratings.com/all-states/new-york/new-york/ny-found-sr-citizens-ehp2-brown-gardens/",
+    "title": "NY Found-Sr Citizens EHP#2 Brown Gardens in New York, NY",
+    "snippet": "Phone: (212) 369-5523 ; Address: 225 East 93rd Street, New York, NY 10128 ; Hours: Contact for business hours information.",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.1degree.org/opp/get-affordable-senior-housing-new-york-foundation-for-senior-new-york-ny",
+    "title": "Get affordable senior housing - New York Foundation for Senior Citizens ...",
+    "snippet": "Call 212-369-5523 Call to apply for affordable senior housing. Brown and William Brown Gardens 2570.5 miles away 225 East 93rd Street New York, NY 10128 Get ...",
+    "signals": [
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.nyfsc.org/housing-services/affordable-housing/",
+    "title": "Affordable Housing - New York Foundation for Senior ...",
+    "snippet": "East 93rd Street in Manhattan. Not accepting applications at this time. Brown and William Brown/Yorkville Gardens 225 East 93rd Street New York, NY 10128 P: ( ...",
+    "signals": [
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-15771",
+  "name": "Central Townhouse",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 14,
+  "address": "11-38 Foam Place",
+  "city": "Far Rockaway",
+  "state": "NY",
+  "zip": "11691",
+  "phone": "(718) 471-7723",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://seniorliving.watch/facility/NY-12582961",
+    "title": "Central Townhouse in Far Rockaway, NY Inspection Reports",
+    "snippet": "11-38 Foam Place, Far Rockaway, NY 11691 (718) 471-7723. Central Townhouse is a New York Adult Care Facility classified as an Enriched Housing Program located ...",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://senioridy.com/senior-communities/new-york/far-rockaway/assisted-living/central-townhouse/",
+    "title": "Central Townhouse | Senioridy Senior Living Directory",
+    "snippet": "Central Townhouse 11-38 Foam Place, Far Rockaway, New York 11691. Senior Care Levels Available Here: Assisted Living Learn More Memory Care \u2026 staff on site 24 ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://beingpatient.com/directory/ny/far-rockaway/assisted-living",
+    "title": "Assisted Living in Far Rockaway, NY",
+    "snippet": "1Central Townhouse. 0.6 mi. Assisted living \u00b7 Far Rockaway. 11-38 Foam Place. License current; Dementia-care license. (718) 471-7723. 2Central Assisted Living.",
+    "signals": [
+     "phone match",
+     "address match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://seniorsplaces.com/community/central-townhouse-far-rockaway-ny",
+    "title": "Central Townhouse, Assisted Living & Memory Care in Far Rockaway, NY",
+    "snippet": "Central Townhouse is a licensed assisted living and memory care community in Far Rockaway, New York with 14 licensed units. 11-38 Foam Place, Far Rockaway, NY ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14955",
+  "name": "Castle Senior Living at Forest Hills",
+  "care_types": [
+   "Assisted living",
+   "Memory care",
+   "Respite care"
+  ],
+  "capacity": 20,
+  "address": "10825 Horace Harding Expy",
+  "city": "Corona",
+  "state": "NY",
+  "zip": "11368",
+  "phone": "(718) 760-4600",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://tn.kompass.com/c/castle-senior-living-at-forest/usc3159463/",
+    "title": "Castle Senior Living At Forest - \u00e0 Corona, Etats-Unis - Kompass",
+    "snippet": "Castle Senior Living At Forest (Services logistiques,Corona) Corona NY 11368- Facilities Support Management Services (8744)",
+    "signals": [
+     "partial name in title/url (67%)",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://agingjaa.org/old_website/Facilities/Queens/Senior%20Housing/Castle%20Senior%20Living%20at%20Forest%20Hills.pdf",
+    "title": "\u65bd\u8a2d\u540d Castle Senior Living at Forrest Hills",
+    "snippet": "\u3053\u306e\u65bd\u8a2d\u306f\u4ee5\u524d\u306f\u30db\u30c6\u30eb\u3067\u3042\u308a\u3001\u81ea\u7acb/\u30a2\u30b7\u30b9\u30c6\u30a3\u30c3\u30c9\u30ea\u30d3\u30f3\u30b0\u65bd\u8a2d\u3068\u3057\u3066\u6539\u88c5\u3055\u308c\u305f\u3002\u6708\u984d\u306f$2,900. (\u5c0f\u3055\u306a\u500b\u5ba4)\u304b\u3089$4,000(1\u30d9\u30c3\u30c9\u30eb\u30fc\u30e0)\u3068\u306a\u3063\u3066\u3044\u308b\u3002",
+    "signals": [
+     "partial name in title/url (67%)"
+    ]
+   },
+   {
+    "url": "https://beingpatient.com/directory/ny/corona",
+    "title": "Dementia and Senior Care in Corona, NY",
+    "snippet": "3Castle Senior Living at Forest Hills In-home care Office in Corona (646) 619-6524. Care near Corona Forest Hills (22)",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14961",
+  "name": "Atria Forest Hills",
+  "care_types": [
+   "Assisted living",
+   "Respite care"
+  ],
+  "capacity": 90,
+  "address": "112-50 72nd Avenue",
+  "city": "Forest Hills",
+  "state": "NY",
+  "zip": "11375",
+  "phone": "(718) 261-5300",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.agingwithcare.com/assisted-living/new-york/forest-hills/",
+    "title": "4 Best Assisted Living Facilities in Forest Hills, NY - Aging With Care",
+    "snippet": "Atria Forest Hills is an assisted living facility located in Forest Hills, New York.",
+    "signals": [
+     "partial name in title/url (67%)",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.atriaseniorliving.com/error",
+    "title": "Page Not Found Error",
+    "snippet": "That page isn't on the map ... Let's get where you want to go. For expert advice on senior health, finances and care, visit The Caregiver's Guide.",
+    "signals": [
+     "name token in domain: atria"
+    ]
+   },
+   {
+    "url": "https://tra.communityos.org/resources-readonly/render/id/498",
+    "title": "Atria Senior Living",
+    "snippet": "Assisted Living, Independent Living, and Memory Care Communities. Administrator. Name. Title or Position. Agency Details. Hours of Operation.",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14742",
+  "name": "Oceanview Manor Home for Adults",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 200,
+  "address": "3010 West 33rd Street",
+  "city": "Brooklyn",
+  "state": "NY",
+  "zip": "11224",
+  "phone": "(718) 996-1500",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://longislandsbest.com/listings/assisted-living/bath-beach",
+    "title": "Assisted Living Listings - Long Islands Best",
+    "snippet": "2900 Bragg Street, Brooklyn, NY 11235, US. (718) 891-8400. star rating 1 star rating 2 star rating 3 star rating 4 star rating 5. 5 Reviews. 2 Reviews \u00b7 View ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "http://www.livingbrooklyn.com/",
+    "title": "is available on GoDaddy Auctions.",
+    "snippet": "livingbrooklyn.com is available on GoDaddy Auctions. Get This Domain. Related Search Topics. Assisted Living Brooklyn \u00b7 Watermark Assisted Living Brooklyn ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://shvnrc.com/coverage/service-areas/brooklyn/",
+    "title": "Brooklyn Services",
+    "snippet": "How we make residents feel at home. View all \u00b7 Beauty Parlor and Barber ShopOn ... Brooklyn, NY 11235. Tel718.891.4400 \u00b7 Corporate Compliance \u00b7 Privacy Policy ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://beingpatient.com/directory/ny/brooklyn",
+    "title": "Dementia and Senior Care in Brooklyn, NY",
+    "snippet": "Also known as Nurturing Angels Homecare, Inc. License current; Comes to you. (718) 450-9898. 38Oxford Nursing Home.",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-15246",
+  "name": "Sunrise at East 56th",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 182,
+  "address": "139 E 56th St",
+  "city": "New York",
+  "state": "NY",
+  "zip": "10022",
+  "phone": "(212) 479-1200",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.seniorlivingguide.com/communities/sunrise-at-east-56th-139-east-56th-st-new-york-ny-10022/",
+    "title": "NYC Luxury Assisted Living | Sunrise at East 56th",
+    "snippet": "Nestled in the heart of Manhattan, Sunrise at East 56th is a luxury community designed to bring meaning and purpose to each day. Enjoy best-in-class dining, ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match"
+    ]
+   },
+   {
+    "url": "https://www.hines.com/properties/sunrise-at-e.-56th-new-york",
+    "title": "Sunrise at E. 56th",
+    "snippet": "Address. 139 E 56th Street, New York, NY ; Location. Located on the northeast corner of Lexington Avenue and 56th Street in midtown Manhattan ; Architect. SLCE ...",
+    "signals": [
+     "partial name in title/url (67%)",
+     "address match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.sunriseseniorliving.com/communities/ny/sunrise-at-east-56",
+    "title": "Senior Living in Upper East Side | Sunrise at East 56th",
+    "snippet": "The best of NYC is just steps away at Sunrise at East 56th. From world-class museums and iconic cultural institutions to parks, shopping, and dining, ...",
+    "signals": [
+     "full name in title/url",
+     "name token in domain: sunrise"
+    ]
+   },
+   {
+    "url": "https://www.whereyoulivematters.org/find-a-community/sunrise-at-east-56th-street/",
+    "title": "Sunrise at East 56th Street | New York, NY",
+    "snippet": "Sunrise at East 56th Street offers the following healthcare services: Bathing & Showering Assistance, Dressing & Grooming Assistance, Incontinence Care, ...",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14960",
+  "name": "Castle Senior Living at Forest Hills",
+  "care_types": [
+   "Assisted living",
+   "Respite care"
+  ],
+  "capacity": 177,
+  "address": "108-25 Horace Harding Expressway",
+  "city": "Forest Hills",
+  "state": "NY",
+  "zip": "11368",
+  "phone": "(718) 760-4600",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://castleseniorlivingny.com/thanksgiving/",
+    "title": "Thanksgiving - Castle Senior Living Forest Hills, NY",
+    "snippet": "108-25 Horace Harding Expwy Corona, NY 11368 (718) 760-4600. Castle Senior Living at Forest Hills is a welcoming assisted living community ...",
+    "signals": [
+     "full name in title/url",
+     "name token in domain: castle",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.ltcnews.com/care/listing/65",
+    "title": "Castle Senior Living",
+    "snippet": "(718) 760-4600. Living, a premier long-term care community located in the heart of New York. 108-25 Horace Harding Expy Get Directions Mon: Open 24 Hours Tues: ...",
+    "signals": [
+     "phone match",
+     "address match"
+    ]
+   },
+   {
+    "url": "https://www.flickr.com/photos/149809613@N08/",
+    "title": "Castle Senior Living At Forest Hills",
+    "snippet": "Explore Castle Senior Living At Forest Hills's 2 photos on Flickr!",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://tn.kompass.com/c/castle-senior-living-at-forest/usc3159463/",
+    "title": "Castle Senior Living At Forest - \u00e0 Corona, Etats-Unis - Kompass",
+    "snippet": "Castle Senior Living At Forest (Services logistiques,Corona) Corona NY 11368- Facilities Support Management Services (8744)",
+    "signals": [
+     "partial name in title/url (67%)",
+     "zip match"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-15137",
+  "name": "Willow Towers EHP",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 150,
+  "address": "355 Pelham Road",
+  "city": "New Rochelle",
+  "state": "NY",
+  "zip": "10805",
+  "phone": "(914) 636-6565",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.nyshfa-nyscal.org/find-care-new-york/willow-towers-assisted-living/",
+    "title": "Willow Towers Assisted Living",
+    "snippet": "355 Pelham Rd New Rochelle, New York 10805-2248. 914-636-6565 914-636-1890 (fax) www.willowtowers.com. Facility Type. Assisted Living Facility. events",
+    "signals": [
+     "partial name in title/url (67%)",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://jewishcareguide.com/willow-towers-assisted-living/183",
+    "title": "Willow Towers Assisted Living",
+    "snippet": "Willow Towers Assisted Living. The Beverly and Alfred J. Green Pavilion 355 Pelham Road New Rochelle, NY 10805. Tel: 914-636-6565. Email: gferri@willowtowers.",
+    "signals": [
+     "partial name in title/url (67%)",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.elderlifefinancial.com/elderlife-communities/new-york/new-rochelle/willow-towers-assisted-living",
+    "title": "Willow Towers Assisted Living",
+    "snippet": "355 Pelham Road, New Rochelle , New York \u30fb senior living advisors at 1 (844) 302-3730 \u30fb $5,475 /month \u30fb at a monthly rate of $5,475 to $18,950. (844) 302- ...",
+    "signals": [
+     "partial name in title/url (67%)",
+     "address match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-15143",
+  "name": "Maplewood Commons",
+  "care_types": [
+   "Assisted living",
+   "Respite care"
+  ],
+  "capacity": 80,
+  "address": "1015 Saw Mill River Road",
+  "city": "Ardsley",
+  "state": "NY",
+  "zip": "10502",
+  "phone": "(914) 400-1103",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://search.evergreenpremier.com/idx/moreinfo/a475/11964233",
+    "title": "Request More Information - - Listing ID 11964233 - IDX Property Services",
+    "snippet": "Address: 45 Soundview Road Huntington, NY 11743. United States Phone: 631-427-8888. Data services provided by IDX Broker. {\"type\":\"moreinfo\",\"idxID\":\"a475 ...",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-15269",
+  "name": "The Bristal at York Avenue",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 132,
+  "address": "1622-1632 York Ave",
+  "city": "New York",
+  "state": "NY",
+  "zip": "10028",
+  "phone": "(646) 370-6446",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://clients.apartool.com/public/unit/56597",
+    "title": "Apartment with 3 Bedrooms",
+    "snippet": "Apartment with 3 Bedrooms New york ,United States. Apartment tv fridge oven dishwasher office area wardrobe microwave",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.whereassistedliving.com/facility/8c9eeb87-c180-42e1-b099-78ef0b8a71cf/",
+    "title": "The Bristal at Lynbrook - Assisted Living in NY",
+    "snippet": "The Bristal at Lynbrook in Lynbrook, NY \u2014 contact for pricing. See inspection records, care levels, and direct contact info.",
+    "signals": []
+   },
+   {
+    "url": "https://nyc.resources.uniteus.io/program/d07fc7a5-7ee7-4e0d-86fb-9530f2c11c7b/05ea7289-6f51-4764-bff7-aa896e088db9?backToResults=true&locale=en",
+    "title": "Getting ready... - MOCJE by Unite Us",
+    "snippet": "Get help finding housing assistance, food, and other free or reduced-cost resources in your community. With Unite Us, your search for support",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-15129",
+  "name": "Five Star Premier Residences of Yonkers",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 40,
+  "address": "537 Riverdale Avenue",
+  "city": "Yonkers",
+  "state": "NY",
+  "zip": "10705",
+  "phone": "(914) 709-1234",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.whereyoulivematters.org/find-a-community/five-star-premier-residences-of-yonkers/",
+    "title": "Five Star Premier Residences of Yonkers",
+    "snippet": "is located at 537 Riverdale Ave in Yonkers, NY. following senior living options: Independent Living, Assisted Living, and Memory Care.",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://cielseniorliving.com/hudson/",
+    "title": "Ciel on the Hudson | Senior Living in Yonkers, NY",
+    "snippet": "537 Riverdale Ave Yonkers, NY 10705 (914) 423-7200 \u2026 call (914) 326-2983 to see the community in person.",
+    "signals": [
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14613",
+  "name": "St. Vincent de Paul Assisted Living Program",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 59,
+  "address": "900 Interval Avenue",
+  "city": "Bronx",
+  "state": "NY",
+  "zip": "10459",
+  "phone": "(917) 645-9200",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.archcare.org/san-vicente-de-paul/",
+    "title": "San Vicente de Pa\u00fal Nursing Home and Short Term Rehabilitation",
+    "snippet": "900 Intervale Avenue Bronx, NY 10459 \u2026 provided loving care for families. Assisted Living Program offers housing for people with disabilities",
+    "signals": [
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.npaonline.org/detail-pages/organizations/archcare-senior-life-at-san-vicente-de-pa%C3%BAl-bronx-location-26315",
+    "title": "ArchCare Senior Life at San Vicente de Pa\u00fal (Bronx Location)",
+    "snippet": "ArchCare Senior Life at San Vicente de Pa\u00fal (Bronx Location). 900 Intervale Ave. Bronx NY 10459-4240. (855) 951-8873. TTY Phone: 711. Visit Website. At PACE ...",
+    "signals": [
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://senioridy.com/senior-communities/new-york/bronx/skilled-nursing-home/st-vincent-depaul-residence/",
+    "title": "St Vincent Depaul Residence | Senioridy Senior Living Directory",
+    "snippet": "St Vincent Depaul Residence 900 Intervale Avenue, Bronx, New York 10459 Call Now: 718-589-6965. Here: Skilled Nursing Home. A Skilled Nursing Facility \u2026 24 ...",
+    "signals": [
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14962",
+  "name": "Atria Kew Gardens",
+  "care_types": [
+   "Assisted living",
+   "Memory care",
+   "Respite care"
+  ],
+  "capacity": 175,
+  "address": "11701 84th Ave",
+  "city": "Richmond Hill",
+  "state": "NY",
+  "zip": "11418",
+  "phone": "(718) 441-0300",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.agingwithcare.com/assisted-living/new-york/kew-gardens/",
+    "title": "2 Best Assisted Living Facilities in Kew Gardens, NY - Aging With Care",
+    "snippet": "Atria Kew Gardens is an assisted living facility located in Kew Gardens, New York.",
+    "signals": [
+     "partial name in title/url (67%)"
+    ]
+   },
+   {
+    "url": "https://www.yellowpages.net/places/aged-care/Ny/10.html",
+    "title": "Top 25 Aged Care suppliers in Ny",
+    "snippet": "Atria Kew Gardens. Richmond Hill ; Sutton Gardens Assisted Living..Affordable Dementia Care. Flushing ; Atria Forest Hills. Forest Hills ; Avondale Group. New York ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.seniorresource.com/assisted_living/new-york/new-york-1/",
+    "title": "Assisted Living in NY | SeniorResource",
+    "snippet": "What it is: An assisted living community that offers personal care assistance and skilled nursing in Queens, New York. Features ... Elm York Assisted Living ...",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-15332",
+  "name": "Bay Vista Assisted Living",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 40,
+  "address": "375 East Bay Drive",
+  "city": "Long Beach",
+  "state": "NY",
+  "zip": "11561",
+  "phone": "(516) 897-1200",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.whereassistedliving.com/facility/246a1c0c-c1de-4c94-820f-ef82b9cf73d5",
+    "title": "Bay Vista Assisted Living \u2014 Assisted Living in Long Beach, NY",
+    "snippet": "Bay Vista Assisted Living in Long Beach, NY \u2014 contact for pricing. See inspection records, care levels, and direct contact info.",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://families.care/us/providers/bay-vista-assisted-living-long-beach-2e2d03",
+    "title": "Bay Vista Assisted Living - Nursing Home in Long Beach, NY",
+    "snippet": "Learn about Bay Vista Assisted Living, a Nursing Home provider in Long Beach, NY. View services, ratings, and contact details on families.care.",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14745",
+  "name": "Brooklyn Adult Care Center",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 210,
+  "address": "2830 Pitkin Ave",
+  "city": "Brooklyn",
+  "state": "NY",
+  "zip": "11208",
+  "phone": "(718) 235-0900",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://eldercareiq.org/elder-care-ace-homes-inc-brooklyn-park",
+    "title": "404",
+    "snippet": "Page Not Found 404",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.adultdaycarecenters.org/cities/adult-daycare-brooklyn/better-living-adult-center-brooklyn",
+    "title": "Better Living Adult Center \u2013 Adult Day Care in Brooklyn, NY",
+    "snippet": "Better Living Adult Center. St, Brooklyn, NY 11223 \u2026 7:30 a.m. to 3 p.m., and Saturday and Sunday, 8 a.m. to 2 p.m. Call (718) 837-8988",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-15635",
+  "name": "Berkemeier Living Center",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 64,
+  "address": "1 Wartburg Pl",
+  "city": "Mount Vernon",
+  "state": "NY",
+  "zip": "10552",
+  "phone": "(914) 699-0800",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.retirementcommunityliving.com/directory.php?p=support-provider%2Fhome-health%2Fpreferred-certified-ny-337458",
+    "title": "PREFERRED CERTIFIED Home health profile",
+    "snippet": "PREFERRED CERTIFIED, a Medicare-listed home health agency in MOUNT VERNON, NY. This is a support-provider record, not a retirement community or long-term ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://healthyalliance.resources.uniteus.io/browse-resources/assisted-living--st.-lawrence-county-ny?locale=en&inputValue=assisted-living&services=03714cdb-af24-499e-afd3-e981927ee34d&addressDisplayTerm=St.%20Lawrence%20County",
+    "title": "Getting ready...",
+    "snippet": "Get help finding housing assistance, food, and other free or reduced-cost resources in your community. With Unite Us, your search for support is only one click",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14812",
+  "name": "Island Assisted Living",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 200,
+  "address": "820 Front St",
+  "city": "Hempstead",
+  "state": "NY",
+  "zip": "11550",
+  "phone": "(516) 564-1100",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://longislandsbest.com/listings/nursing-homes/alder-island",
+    "title": "Nursing Homes Listings - Long Islands Best",
+    "snippet": "Our directory features the top-rated nursing homes in Alder-island. nursing homes on all of Long Island. (516) 377-8200. Hempstead, NY 11550, USA (516) 539- ...",
+    "signals": [
+     "full name in title/url",
+     "name token in domain: island",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.americanaddictionfoundation.com/directory/listing/south-shore-associationindependent-living-inc-island-park-residence",
+    "title": "South Shore Association/Independent - Living Inc Island Park ...",
+    "snippet": "516-855-1800516-855-1800. Island Park Residence is a leading detox and inpatient drug and alcohol rehab center located in Hempstead, NY.",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://storiicare.com/cities/hempstead",
+    "title": "Adult Day Care in Hempstead, NY",
+    "snippet": "Find adult day care in Hempstead, New York. 516-743-9000View (516) 590-0022View (516) 489-7733View",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-15133",
+  "name": "Woodview Court",
+  "care_types": [
+   "Assisted living",
+   "Memory care",
+   "Respite care"
+  ],
+  "capacity": 40,
+  "address": "1015 Saw Mill River Road",
+  "city": "Ardsley",
+  "state": "NY",
+  "zip": "10502",
+  "phone": "(914) 400-1103",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.spokeo.com/NY/Ardsley/5-Mill-River-Ln",
+    "title": "Who Lives at 5 Mill River Ln, Ardsley, NY 10502",
+    "snippet": "Find people by address using reverse address lookup for 5 Mill River Ln, Ardsley, NY 10502. Find contact info for current and past residents, property value ...",
+    "signals": [
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.whitepages.com/address/15-Swanston-Ln/Ardsley-NY/AmKdPgRvmeK",
+    "title": "Who Lives at 15 Swanston Ln, Ardsley, NY 10502 and Owns ...",
+    "snippet": "15 Swanston Ln, Ardsley, NY 10502, a Single Family Home property. Saw Mill River Rd Ardsley, NY 10502 Last Sold: $250K in 1994 Est. Value: $1.52M \u2026 owned by ...",
+    "signals": [
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.peoplesearchnow.com/address/5-mill-river-ln-apt-105_ardsley-ny",
+    "title": "5 Mill River Ln apt 105, Ardsley, NY",
+    "snippet": "Discover detailed information about the property at 5 Mill River Ln apt 105, Ardsley, NY. 67 Current Location: Windham, NY",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.fastpeoplesearch.com/address/3015-oneida-st_sauquoit-ny-13456",
+    "title": "3015 Oneida St, Sauquoit, NY 13456",
+    "snippet": "3015 Oneida St, Sauquoit, NY 13456 is a single family property built in 1964. The building is 1,675 sqft. The lot size is 18,400 sqft.",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14845",
+  "name": "Atria Park of Great Neck",
+  "care_types": [
+   "Assisted living",
+   "Memory care",
+   "Respite care"
+  ],
+  "capacity": 162,
+  "address": "51 Great Neck Road",
+  "city": "Great Neck",
+  "state": "NY",
+  "zip": "11021",
+  "phone": "(516) 829-4100",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.atriaseniorliving.com/retirement-communities/atria-park-of-great-neck-great-neck-ny/apartments",
+    "title": "Senior Apartments Great Neck, NY | Atria Park of Great Neck",
+    "snippet": "51 Great Neck Rd, Great Neck, NY 11021 Get In Touch (516) 829-4100 Overview. Available from $6,578 / month",
+    "signals": [
+     "full name in title/url",
+     "name token in domain: atria",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.whereyoulivematters.org/find-a-community/atria-park-of-great-neck/",
+    "title": "Atria Park of Great Neck",
+    "snippet": "Atria Park of Great Neck is located at 51 Great Neck Rd in Great Neck, NY. following senior living options: Assisted Living and Memory Care.",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-15117",
+  "name": "The Eliot at New Rochelle",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 200,
+  "address": "41 Lockwood Ave",
+  "city": "New Rochelle",
+  "state": "NY",
+  "zip": "10801",
+  "phone": "(914) 303-9710",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.eliotalp.com/the-eliot-at-new-rochelle/",
+    "title": "The Eliot at New Rochelle - The Eliot Senior Living",
+    "snippet": "New Rochelle, NY, 10801 Tel: 914.303.9710. Eliot at New Rochelle 41 Lockwood Ave., New Rochelle, NY 10801 Tel: 914.303.9710 Email: info@eliotalp.com Contact Us ...",
+    "signals": [
+     "full name in title/url",
+     "name token in domain: eliot",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.seniorlivingguide.com/communities/the-eliot-at-new-rochelle-41-lockwood-ave-new-rochelle-ny-10801/",
+    "title": "The Eliot at New Rochelle",
+    "snippet": "41 Lockwood Ave, New Rochelle, NY 10801 $$$$ STARTING AT $7,000 and up per month* Rochelle, an Assisted Living community,",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://preview-nysprofiles.ipro.org/home_health/printview/12561436",
+    "title": "NYS Health Profile: The Eliot at New Rochelle, LLC",
+    "snippet": "41 Lockwood Avenue New Rochelle, NY 10801 (914) 576-1202 Counties. Therapy - Occupational Therapy - Physical Therapy - Speech. Certified Home Health Agency",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.elderlifefinancial.com/elderlife-communities/new-york/new-rochelle/the-eliot-at-new-rochelle/",
+    "title": "The Eliot at New Rochelle - ElderLife Financial",
+    "snippet": "41 Lockwood Ave, New Rochelle , New York (844) 302-3730 \u2026 an assisted living facility located in New Rochelle, New York. starts at a monthly rate of $7,806 to ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14623",
+  "name": "Rebekah Rehab Assisted Living Program, Inc.",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 56,
+  "address": "1050 Havemeyer Avenue",
+  "city": "Bronx",
+  "state": "NY",
+  "zip": "10462",
+  "phone": "(718) 863-6200",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.charitynavigator.org/ein/815381708",
+    "title": "Rating for Rebekah Rehab Assisted Living Program Inc.",
+    "snippet": "Rebekah Rehab Assisted Living Program Inc. has earned a 2/4 Star rating on Charity Navigator. 1050 HAVEMEYER AVE, BRONX NY 10462-5310 \u2026 718-863-6200",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://cortico.health/clinics/bronx-ny/rebekah-rehab-assisted-living-program-inc-131648/",
+    "title": "Rebekah Rehab Assisted Living Program, Inc. - Bronx",
+    "snippet": "Rebekah Rehab Assisted Living Program, Inc., 1050 Havemeyer Ave, Bronx. Call 718-863-6200.",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://rebekahhealth.org/",
+    "title": "Rebekah Rehab & Extended Care Center, Bronx New York",
+    "snippet": "Rebekah Nursing Home Living a Better Life Location 1070 Havemeyer Avenue Bronx, NY 10462-5310 (718) 863-6200 info@rebekahhealth.org",
+    "signals": [
+     "partial name in title/url (67%)",
+     "name token in domain: rebekah",
+     "phone match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://assistedlivingmagazine.com/nursing-home/rebekah-rehab-assisted-living-program-inc/",
+    "title": "Rebekah Rehab Assisted Living Program, Inc. | Nursing Home in ...",
+    "snippet": "1050 Havemeyer Avenue, Bronx, NY 10462. Rebekah Rehab Assisted Living Program offers assisted living, independent living, home care, and ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14954",
+  "name": "Central Assisted Living, LLC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 186,
+  "address": "1509 Central Ave",
+  "city": "Far Rockaway",
+  "state": "NY",
+  "zip": "11691",
+  "phone": "(718) 471-7700",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.centralassistedliving.com/contact/",
+    "title": "Contact",
+    "snippet": "Central Assisted Living. Tel. 718-471-7700. Fax. 718-471-7732. 1509 Central Avenue, Far Rockaway, NY 11691.",
+    "signals": [
+     "name token in domain: central",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://beingpatient.com/directory/ny/far-rockaway/assisted-living/central-assisted-living-llc-far-rockaway",
+    "title": "Central Assisted Living - Far Rockaway, NY",
+    "snippet": "Central Assisted Living is an adult home in Far Rockaway, NY. Licensed for 186 residents. See public records and nearby options.",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14972",
+  "name": "Mariners Residence, Inc.",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 200,
+  "address": "2099 Forest Avenue",
+  "city": "Staten Island",
+  "state": "NY",
+  "zip": "10303",
+  "phone": "(718) 720-8800",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://longislandsbest.com/listings/assisted-living/bath-beach",
+    "title": "Assisted Living Listings - Long Islands Best",
+    "snippet": "110 Meisner Ave, Staten Island, NY 10306, USA. (718) 554-8700. star rating 1 star rating 2 star rating 3 star rating 4 star rating 5. 5 Reviews. View Listing.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.wherewillmomlive.com/staten-island",
+    "title": "Staten Island Senior Living Options",
+    "snippet": "We connect users with assisted living communities, home care providers, mobility specialists, elder law attorneys, medical services, and ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://staging.carehomesnearyou.com/listings?category=1",
+    "title": "Filter Listings 1 active",
+    "snippet": "Website Under Development. We're currently building something amazing! Some features may be incomplete or under testing. Thank you for your patience.",
+    "signals": []
+   },
+   {
+    "url": "https://nyc.resources.uniteus.io/program/d07fc7a5-7ee7-4e0d-86fb-9530f2c11c7b/05ea7289-6f51-4764-bff7-aa896e088db9?backToResults=true&locale=en",
+    "title": "Getting ready... - MOCJE by Unite Us",
+    "snippet": "Get help finding housing assistance, food, and other free or reduced-cost resources in your community. With Unite Us, your search for support is only one ...",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14851",
+  "name": "West Side Federation For Senior And Supportive Housing, Inc.",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 79,
+  "address": "109 West 129th Street",
+  "city": "New York",
+  "state": "NY",
+  "zip": "10027",
+  "phone": "(212) 348-8513",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.findhelp.org/west-side-federation-for-senior-and-supportive-housing,-inc.-(wsfssh)--new-york-ny-129th-street-residence/5108281652543488",
+    "title": "129th Street Residence - West Side Federation For Senior and ...",
+    "snippet": "Call 212-348-8513 129th Street is a licensed adult care facility that provides permanent, affordable housing in single or double rooms to 95 formerly homeless ...",
+    "signals": [
+     "full name in title/url",
+     "phone match"
+    ]
+   },
+   {
+    "url": "https://wsfssh.org/our-buildings/",
+    "title": "Our Buildings \u2013 WSFSSH",
+    "snippet": "every older adult finds a safe and supportive place to call home. 129th Street Residence 109 W 129th Street New York, NY 10026. West Side Federation for Senior ...",
+    "signals": [
+     "address match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14956",
+  "name": "Sutton Gardens, LLC",
+  "care_types": [
+   "Assisted living",
+   "Respite care"
+  ],
+  "capacity": 47,
+  "address": "147-02 34th Avenue",
+  "city": "Flushing",
+  "state": "NY",
+  "zip": "11354",
+  "phone": "(718) 461-1923",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://evertonholidays.com/agent/cdcchu07211734/",
+    "title": "cdcchu07211734",
+    "snippet": "Phone: 7083937088 7083937*** Everton Holidays is a villa management company offering unique and characteristic villas. Contact Us evertonholidays@gmail.com\u200b + ...",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-15138",
+  "name": "Kendal on Hudson",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 47,
+  "address": "1010 Kendal Way",
+  "city": "Sleepy Hollow",
+  "state": "NY",
+  "zip": "10591",
+  "phone": "(914) 922-1000",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://kohud.kendal.org/about/contact-us/",
+    "title": "Contact Kendal | We're Here to Assist your Senior Living Journey",
+    "snippet": "Kendal on Hudson 914-922-1000 Email: marketing@kohud.kendal.org Address: 1010 Kendal Way, Sleepy Hollow, NY 10591 \u2026 914-922-1000. ADA LeadingAge Pet Friendly ...",
+    "signals": [
+     "name token in domain: kendal",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14614",
+  "name": "RiverSpring Assisted Living",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 35,
+  "address": "5901 Palisades Avenue",
+  "city": "Bronx",
+  "state": "NY",
+  "zip": "10471",
+  "phone": "(718) 581-1780",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.idealist.org/en/nonprofit/16d08c5053624668ace0ea4c2e7fa0a6-hebrew-home-at-riverspring-health-the-bronx",
+    "title": "Hebrew Home at RiverSpring Health - Organization",
+    "snippet": "Ideal for a range of older adults \u2013 from those needing assistance with the tasks of daily living ... Location. 5901 Palisade Avenue, The Bronx, NY 10471, United ...",
+    "signals": [
+     "full name in title/url",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://retirement-housing-communities.cmac.ws/riverwalk/14241/",
+    "title": "Riverwalk on Palisade Ave in Bronx, NY - 718-581-1298 | CMac.ws",
+    "snippet": "5961 Palisade Ave, Bronx, NY, 10471. (718) 581-1298. Established: 1980. Category: Retirement Communities. Website: riverspringhealth.org. Email: N/A.",
+    "signals": [
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "http://phppd.providence.org/Intel/Facility/View/560707994916022?PlanName=",
+    "title": "Hebrew Home for the Aged at Riverdale",
+    "snippet": "... 5901 Palisade Ave, Bronx, NY 10471. Hebrew Home for the Aged at Riverdale. 5901 Palisade Ave, Bronx, NY 10471. Phone 718-581-1000. Fax Not Available. Staff ...",
+    "signals": [
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.pincusco.com/property/one-rivers-edge/",
+    "title": "One Rivers Edge",
+    "snippet": "RiverSpring Living borrowed $25 million from Stride Bank for 5921 Palisade Avenue and 5931 Palisade Avenue, North Riverdale, Bronx on May 30, 2024. Development:.",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14859",
+  "name": "Alma Rangel Gardens NY Foundation EHP#7",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 47,
+  "address": "55 W 137th St",
+  "city": "New York",
+  "state": "NY",
+  "zip": "10037",
+  "phone": "(917) 507-1108",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://nyc.resources.uniteus.io/program/7dd9a220-467c-4426-8de5-5f3403f2e10e/17e6d108-aefc-4f3f-bdce-b39817dca1dd?backToResults=true&locale=en",
+    "title": "Getting ready...",
+    "snippet": "Get help finding housing assistance, food, and other free or reduced-cost resources in your community.",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14815",
+  "name": "Atria Tanglewood",
+  "care_types": [
+   "Assisted living",
+   "Respite care"
+  ],
+  "capacity": 160,
+  "address": "125 Ocean Avenue",
+  "city": "Lynbrook",
+  "state": "NY",
+  "zip": "11563",
+  "phone": "(516) 596-3400",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.atriaseniorliving.com/error",
+    "title": "Page Not Found Error",
+    "snippet": "That page isn't on the map ... Let's get where you want to go. For expert advice on senior health, finances and care, visit The Caregiver's Guide.",
+    "signals": [
+     "name token in domain: atria"
+    ]
+   },
+   {
+    "url": "https://longislandsbest.com/listings/nursing-homes/bay-terrace",
+    "title": "Best Nursing Homes in Bay Terrace",
+    "snippet": "Atria Park of Great Neck Located in the heart of the village, Atria Great Neck offers a licensed enriched housing community (718) 423-2000 star rating (516) ...",
+    "signals": []
+   },
+   {
+    "url": "https://trustanalytica.org/us/ny/new-york/best-retirement-homes",
+    "title": "Best Retirement Homes in New York",
+    "snippet": "Atria West 86 offers a range of assisted living services with daily programs, meals, and outings like trips to The Met or local parks.",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14953",
+  "name": "Madison York Home for Adults",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 202,
+  "address": "61-80 Woodhaven Boulevard",
+  "city": "Rego Park",
+  "state": "NY",
+  "zip": "11374",
+  "phone": "(718) 446-4300",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.madisonyorkalp.com/",
+    "title": "Assisted Living in Rego Park, Queens | Madison York ALP",
+    "snippet": "61-80 Woodhaven Blvd, Rego Park, NY 11374 Licensed as Madison York Home for Adults. Phone: 718-446-4300 WhatsApp: (347) 598-9814",
+    "signals": [
+     "partial name in title/url (67%)",
+     "name token in domain: madison,york",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://senioridy.com/senior-communities/new-york/rego-park/assisted-living/madison-york-home-for-adults/",
+    "title": "Madison York Home for Adults | Senioridy Senior Living Directory",
+    "snippet": "Madison York Home for Adults 61-80 Woodhaven Boulevard, Rego Park, New York 11374. Levels Available Here: Assisted Living. There will be staff on site 24 hours ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14958",
+  "name": "River View Gardens NY Foundation EHP #8",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 46,
+  "address": "4-12 49th Avenue",
+  "city": "Long Island City",
+  "state": "NY",
+  "zip": "11101",
+  "phone": "(718) 361-8442",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://seniorsplaces.com/community/river-view-gardens-ny-foundation-ehp-8-long-island-city-ny",
+    "title": "River View Gardens NY Foundation EHP 8, Assisted Living in Long Island ...",
+    "snippet": "8 is a licensed assisted living community in Long Island City, New York with 46 licensed units. 4-12 49th Avenue, Long Island City, NY 11101",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://seniorliving.watch/facility/NY-1254913",
+    "title": "River View Gardens Ny Foundation Ehp #8 - Senior Living Watch",
+    "snippet": "River View Gardens Ny Foundation Ehp #8 is a New York Adult Care Facility classified as an Enriched Housing Program located in Long Island City, NY.",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-15425",
+  "name": "Coopers Corner",
+  "care_types": [
+   "Assisted living",
+   "Memory care",
+   "Respite care"
+  ],
+  "capacity": 90,
+  "address": "11 Mill Rd",
+  "city": "New Rochelle",
+  "state": "NY",
+  "zip": "10804",
+  "phone": "(914) 712-6186",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://nursinghomerater.com/search?state=New%20York&city=COOPERSTOWN&medicaid=1",
+    "title": "Best Nursing Homes in New York | NursingHomeRater",
+    "snippet": "Compare Medicare-rated nursing homes in New York. COOPERSTOWN Medicaid Accepted 180 beds. Medicare\u2713 Medicaid\u2713 Private Pay. Browse and compare top-rated skilled ...",
+    "signals": []
+   },
+   {
+    "url": "https://business.guilderlandchamber.com/list/category/independent-senior-living-363",
+    "title": "Independent Senior Living Category",
+    "snippet": "Guilderland Chamber of Commerce | Independent. Senior Living at Guilderland 300 Mill Rose Court Slingerlands NY 12159 (518) 218-0506. Contact Us Information & ...",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-15389",
+  "name": "RiverSpring Residences",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 69,
+  "address": "5901 Palisade Avenue",
+  "city": "New York",
+  "state": "NY",
+  "zip": "10471",
+  "phone": "(718) 581-1100",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://retirementhomes.com/d/us/all//new-york/riverdale/north-riverdale",
+    "title": "List All facilities in Riverdale, New York",
+    "snippet": "List All facilities in Riverdale, New York \u2026 5901 Palisade Ave riverdale, NY 10471",
+    "signals": [
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "http://phppd.providence.org/Intel/Facility/View/560707994916022?PlanName=",
+    "title": "Hebrew Home for the Aged at Riverdale",
+    "snippet": "5901 Palisade Ave, 5901 Palisade Ave, Bronx, NY 10471 Phone 718-581-1000 \u2026 location is not currently accepting new patients. Please call 718-581-1000 for next ...",
+    "signals": [
+     "address match",
+     "zip match"
+    ]
+   },
+   {
+    "url": "https://www.elderlifefinancial.com/elderlife-communities/new-york/bronx/riverdale-nursing-home/",
+    "title": "Riverdale Nursing Home - ElderLife Financial",
+    "snippet": "Riverdale Nursing Home, a nursing homes facility located in Bronx, New York. at a monthly rate of $12,122 to $14,357. (844) 302-3730 \u2026 5901 Palisade Ave., ...",
+    "signals": [
+     "address match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14612",
+  "name": "Bronxwood",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 320,
+  "address": "799 East Gun Hill Road",
+  "city": "Bronx",
+  "state": "NY",
+  "zip": "10467",
+  "phone": "(718) 881-9100",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.thewgroup.com/bronxwood_assisted_living.html",
+    "title": "Bronxwood Assisted Living",
+    "snippet": "Start a better life 799 E Gun Hill Rd Bronx, NY 10467 info@TheWatBronxwood.com (718) 881-9100 Our Process, Always Quick and Easy 1 Screening Our team will walk",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.memorycare.com/communities/new-york/bronx/bronxwood-assisted-living",
+    "title": "Bronxwood Assisted Living",
+    "snippet": "799 East Gun Hill Road, Bronx, NY 10467 \u2026 call our Caring Family Advisors at 1 (844) 393-2607. If you would like to contact the community directly, call (718)",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14948",
+  "name": "New Homestead Home for Adults, Inc.",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 163,
+  "address": "8245 Grenfell St",
+  "city": "Kew Gardens",
+  "state": "NY",
+  "zip": "11415",
+  "phone": "(718) 441-2000",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://cortico.health/clinics/kew-gardens-ny/new-homestead-home-for-adults-inc-148479/",
+    "title": "New Homestead Home For Adults Inc - Kew Gardens",
+    "snippet": "New Homestead Home For Adults Inc is a medical clinic located in Kew Gardens, NY. Local Time. 7:00 PM (EST). Location. 8245 Grenfell Street. Contact New ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://beingpatient.com/directory/ny/kew-gardens/assisted-living/new-homestead-home-for-adults-inc-kew-gardens",
+    "title": "New Homestead Home for Adults \u2013 Assisted Living in Kew Gardens, NY",
+    "snippet": "New Homestead Home for Adults is an assisted living home in Kew Gardens, Queens, on a tree-lined residential street. It serves seniors who need help with daily ...",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.homesteadretirement.com/",
+    "title": "Assisted Living Home in Kew Gardens, New York",
+    "snippet": "The New Homestead is a seasoned assisted living home provider in Kew Gardens, New York. We welcome you to our home! Contact us!",
+    "signals": [
+     "name token in domain: homestead",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14825",
+  "name": "Sunrise of Glen Cove",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 111,
+  "address": "39 Forest Ave",
+  "city": "Glen Cove",
+  "state": "NY",
+  "zip": "11542",
+  "phone": "(516) 656-0575",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://botw.org/assisted-living/new-york/glenmont/",
+    "title": "Top New York Assisted Living Facilities",
+    "snippet": "Best New York Assisted Living Options. Find an assisted living community near Glenmont, New York with reviews and contact informtion.",
+    "signals": []
+   },
+   {
+    "url": "https://nearbyseniorliving.com/new-york/",
+    "title": "Assisted Living in New York | NearbySeniorLiving.com",
+    "snippet": "Sunrise of New Dorp is a senior living community in Staten Island, New York focused on a welcoming environment and steady day-to-day ...",
+    "signals": []
+   },
+   {
+    "url": "https://www.ltcnews.com/care/listing/308",
+    "title": "Sunrise of North Lynbrook",
+    "snippet": "Welcome to Sunrise of North Lynbrook, a premier assisted living community located in the heart of Lynbrook, NY. We are dedicated to providing exceptional care ...",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14942",
+  "name": "Park Inn Home",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 181,
+  "address": "115-02 Ocean Promenade",
+  "city": "Rockaway Park",
+  "state": "NY",
+  "zip": "11694",
+  "phone": "(718) 634-3400",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://nursinghomerater.com/community/park-nursing-home-rockaway-park-ny-335093",
+    "title": "Park Nursing Home - \u2014, NY",
+    "snippet": "Park Nursing Home is a skilled nursing facility located at 128 Beach 115th Street. Home is a For-Profit facility with 196 licensed beds.",
+    "signals": [
+     "partial name in title/url (50%)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14741",
+  "name": "New South Shore Manor",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 74,
+  "address": "1041 East 83rd Street",
+  "city": "Brooklyn",
+  "state": "NY",
+  "zip": "11236",
+  "phone": "(718) 241-7035",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.seniorcare.com/assisted-living/ny/brooklyn/new-south-shore-manor/34685/",
+    "title": "New South Shore Manor Assisted Living in Brooklyn, NY",
+    "snippet": "1041 East 83rd Street Brooklyn, NY 11236 Phone: (718) 241-7035 Fax: (718) 241-7039. Type: Acute Care Hospitals Ownership: Voluntary non-profit - Private Has an ...",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.elderlifefinancial.com/elderlife-communities/new-york/brooklyn/new-south-shore-manor",
+    "title": "New South Shore Manor",
+    "snippet": "Manor 1041 E 83rd St, Brooklyn , New York , (844) 302-3730 \u2026 an assisted living facility located in Brooklyn, New York. starts at a monthly rate of $1,406. ( ...",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-15110",
+  "name": "St. Michael's Home",
+  "care_types": [
+   "Assisted living",
+   "Respite care"
+  ],
+  "capacity": 60,
+  "address": "3 Lehman Terrace",
+  "city": "Yonkers",
+  "state": "NY",
+  "zip": "10705",
+  "phone": "(914) 476-3374",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://bestretirementcommunitiesusa.com/places/category/assisted-living-communities/united-states/new-york/yonkers/?sort_by=post_title_asc",
+    "title": "Assisted Living in Yonkers, New York, United States",
+    "snippet": "Assisted Living in Yonkers, New York, 435 S Broadway Yonkers New York, United States 10705 (914) 226-8500 (914) 395-3500 (914) 787-7400",
+    "signals": [
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://websitedemos.net/elderly-care-02/",
+    "title": "Elderly Home",
+    "snippet": "Compassion is at the Heart of Our Care. \u00b7 Our Services \u00b7 Helping seniors learn hobbies \u00b7 Providing best care for seniors \u00b7 Environment home safety \u00b7 Our mission is ...",
+    "signals": []
+   },
+   {
+    "url": "https://staging.carehomesnearyou.com/listings?category=1",
+    "title": "Filter Listings 1 active",
+    "snippet": "Website Under Development. We're currently building something amazing! Some features may be incomplete or under testing. Thank you for your patience.",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14748",
+  "name": "Harbor View Home for Adults",
+  "care_types": [
+   "Assisted living",
+   "Respite care"
+  ],
+  "capacity": 162,
+  "address": "3900 Shore Parkway",
+  "city": "Brooklyn",
+  "state": "NY",
+  "zip": "11235",
+  "phone": "(718) 769-9700",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://harborview.care/",
+    "title": "https://harborview.care/",
+    "snippet": "No information is available for this page.",
+    "signals": [
+     "name token in domain: harbor,view"
+    ]
+   },
+   {
+    "url": "https://www.guide4seniorliving.com/places/category/skilled-nursing/new-york/port-washington-3/",
+    "title": "Skilled Nursing Archives",
+    "snippet": "Address: 1440 PORT WASHINGTON BLVD PORT WASHINGTON New York 11050. Phone: 5167199400. Contact Information. Contact Us \u00b7 About Us \u00b7 Discover Places.",
+    "signals": []
+   },
+   {
+    "url": "https://shvnrc.com/services/24-7-skilled-bursing-care/",
+    "title": "24/7 Skilled Nursing Care",
+    "snippet": "We realize that patients often recover faster from injury or surgery at home, surrounded by family, and in the comfort of their home. Call 718.891.4400.",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-15113",
+  "name": "Willow Gardens",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 68,
+  "address": "60 Willow Dr",
+  "city": "New Rochelle",
+  "state": "NY",
+  "zip": "10805",
+  "phone": "(914) 336-2338",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://jewishcareguide.com/willow-gardens-memory-care/194",
+    "title": "Willow Gardens Memory Care",
+    "snippet": "Willow Gardens is a new, nonprofit, specially-designed assisted living ... 60 Willow Dr New Rochelle, NY 10805. Tel: 914-632-2804. Email: nobrien ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.uhgc.org/memory-care/care-and-services",
+    "title": "Willow Gardens Memory Care - Care & Services",
+    "snippet": "New Rochelle NY 10805. Tel: 914-632-2804. Westchester County. View Map. Services. All ServicesShort Term Rehab and Skilled NursingAssisted LivingMemory Care.",
+    "signals": [
+     "full name in title/url",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14743",
+  "name": "The Waterford on the Bay",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 200,
+  "address": "2900 Bragg Street",
+  "city": "Brooklyn",
+  "state": "NY",
+  "zip": "11235",
+  "phone": "(718) 891-8400",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "http://www.livingbrooklyn.com/",
+    "title": "is available on GoDaddy Auctions.",
+    "snippet": "livingbrooklyn.com is available on GoDaddy Auctions. Get This Domain. Related Search Topics. Assisted Living Brooklyn \u00b7 Watermark Assisted Living Brooklyn ...",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14850",
+  "name": "Frederic Fleming Residence",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 47,
+  "address": "443-445 West 22nd Street",
+  "city": "New York",
+  "state": "NY",
+  "zip": "10011",
+  "phone": "(212) 242-5277",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.fastpeoplesearch.com/address/145-4th-ave-unit-14f_new-york-ny-10003",
+    "title": "145 4th AVE, Unit 14F New York NY 10003",
+    "snippet": "145 4th Ave Unit 14f, New York, NY 10003 is a apt house 100+ units property built in 1964. The building is 184,645 sqft. The lot size is 20,040 sqft. There ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://clients.apartool.com/public/unit/55825",
+    "title": "Apartment with 5 Bedrooms",
+    "snippet": "Apartment with 5 Bedrooms \u00b7 New york ,United States \u00b7 Accommodation details \u00b7 Amenities ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://search.brooklynrealproperty.com/idx/details/listing/c566/RLS20105273/",
+    "title": "Residential for sale in New York City, New York, RLS20105273",
+    "snippet": "A rare opportunity to own one of West Chelsea's most celebrated residences, this exceptional four-bedroom, four-and-a-half-bath home has been completely ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://abrahamiccenter.org/pf/apartment-details-3/",
+    "title": "Apartment Details (Demo) \u2013 The Abrahamic Center for Cultural ...",
+    "snippet": "Location. NY City, Beechwood Dr. ; Type. Villa Deluxe ; Value. $995,000 all incl. ; Listing ID. PROP \u2013 9113 VD.",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14758",
+  "name": "Brooklyn Boulevard ALP",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 184,
+  "address": "636 Louisiana Avenue",
+  "city": "Brooklyn",
+  "state": "NY",
+  "zip": "11239",
+  "phone": "(718) 557-0777",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.brooklynalp.com/contact",
+    "title": "Contact | Brooklynalp - Brooklyn Boulevard ALP",
+    "snippet": "BROOKLYN BOULEVARD ALP 718-557-0777 Contact For all general inquiries please contact us: Anchor 1 Address 636 Louisiana Ave. Brooklyn, NY 11239 718-557-0777",
+    "signals": [
+     "full name in title/url",
+     "name token in domain: brooklyn,alp",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.seniorlivingguide.com/communities/brooklyn-boulevard-alp-636-louisiana-ave-brooklyn-ny-11239/",
+    "title": "Brooklyn NY Assisted Senior Living | Brooklyn Boulevard ALP",
+    "snippet": "636 Louisiana Ave, Brooklyn, NY 11239 $$$$ STARTING AT $7,000 and up per month* ALP, an assisted living community,",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ny-acf-14811",
+  "name": "The Regency at Glen Cove",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 143,
+  "address": "94 School Street",
+  "city": "Glen Cove",
+  "state": "NY",
+  "zip": "11542",
+  "phone": "(516) 674-3007",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://ne.maptons.com/p/14756945306",
+    "title": "The Regency At Glen Cove Senior Living, carte de localisation",
+    "snippet": "94 School St rue \u00b7 +1 516-674-3007 t\u00e9l\u00e9phone \u00b7 assisted living facility cat\u00e9gorie \u00b7 17:44 Mardi, 13.10.2026 \u00b7 acc\u00e8s pour fauteuils roulants fourni \u00b7 40.8673051 ...",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.memorycarefacilities.net/assisted-living/new-york/glen-cove.html",
+    "title": "Dementia, Alzheimer's & Memory Care Facilities in Glen Cove, NY",
+    "snippet": "The Regency At Glen Cove has a total capacity of 105 seniors with dementia. ... Located at 146 Glen Street, inside 11542 zip code area in Nassau county ...",
+    "signals": [
+     "partial name in title/url (67%)",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.retirementcommunityliving.com/directory.php?p=location%2Fny%2Fglen-cove",
+    "title": "Retirement communities in Glen Cove, NY",
+    "snippet": "Browse 3 retirement community and care-facility profiles in Glen Cove, NY, with public-source details and freshness dates.",
+    "signals": [
+     "partial name in title/url (67%)",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://senioridy.com/location/new-york/glen-cove/",
+    "title": "Location Glen Cove, New York, United States",
+    "snippet": "Find senior living and senior care options in Glen Cove, New York, United States. Assisted Living Memory Care and Dementia Skilled Nursing",
+    "signals": [
+     "partial name in title/url (67%)",
+     "city in snippet"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="364" viewBox="0 0 700 364">
+  <rect width="700" height="364" fill="#feeeec"/>
+  <g fill="none" stroke="#9a3b2e" stroke-width="5.662222222222223" stroke-linejoin="round" stroke-linecap="round" opacity=".55">
+    <path d="M299.03999999999996 159.9232 L350 123.232 L400.96 159.9232"/>
+    <path d="M313.30879999999996 152.58496 V204.76800000000003 H386.6912 V152.58496"/>
+    <path d="M337.7696 204.76800000000003 V177.04576000000003 H362.2304 V204.76800000000003"/>
+  </g>
+  <text x="350" y="250.352" text-anchor="middle" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="18" fill="#9a3b2e" opacity=".75">Article image</text>
+</svg>

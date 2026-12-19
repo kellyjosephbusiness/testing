@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="912" height="800" viewBox="0 0 912 800">
+  <rect width="912" height="800" fill="#eef3e6"/>
+  <g fill="none" stroke="#4b6b2a" stroke-width="12.444444444444446" stroke-linejoin="round" stroke-linecap="round" opacity=".55">
+    <path d="M344 373.04 L456 292.4 L568 373.04"/>
+    <path d="M375.36 356.912 V471.6 H536.64 V356.912"/>
+    <path d="M429.12 471.6 V410.672 H482.88 V471.6"/>
+  </g>
+  <text x="456" y="541.6" text-anchor="middle" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="18" fill="#4b6b2a" opacity=".75">Hero photo · 456×400</text>
+</svg>

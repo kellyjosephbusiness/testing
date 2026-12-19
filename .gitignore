@@ -47,3 +47,9 @@ next-env.d.ts
 
 # Local temp files
 temp/
+.env*
+
+# Listing pipeline intermediates (rebuild with scripts/listings/)
+data/listings/raw/
+data/listings/normalized/
+data/listings/listings.json

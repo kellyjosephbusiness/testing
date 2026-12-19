@@ -1,0 +1,2139 @@
+[
+ {
+  "id": "tx-alf-146117",
+  "name": "Sun Rose Adult Home",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 5,
+  "address": "10908 Willowisp",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77035",
+  "phone": "(713) 729-6617",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.houstonpch.com/categories",
+    "title": "Personal Care Homes by Category",
+    "snippet": "Search the largest Personal Care Homes directory by category on Houston Personal Care Homes. Easily connect with personal care homes in your area.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.newlifestylesdigital.com/i/1532419/14",
+    "title": "Houston - Winter/Spring 2025 - New LifeStyles",
+    "snippet": "New LifeStyles - Houston - Winter/Spring 2025. Houston (281)612-3585. Bed of Roses Assisted Living. Homes Of Cypress Texas 16220 West Rd (832)90",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.seniorresource.com/home_care/texas/houston/",
+    "title": "Home Care in Houston, TX | SeniorResource",
+    "snippet": "Find Home Care services near you in Houston, Texas with our directory. Home care for seniors is any service or support that provides independence and safety ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://houston.assistedlivinglocators.com/sitemap",
+    "title": "Sitemap",
+    "snippet": "Assisted Living Locators Houston. Houston 832-646-9880. Referral fees are paid by the senior living communities, not by the consumer. There is no cost to you ...",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-145316",
+  "name": "Rainbow Gardens Care Home",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 9,
+  "address": "3110 Lebadie",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77026",
+  "phone": "(713) 678-8016",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://rainbowhousecaregroup.org/",
+    "title": "https://rainbowhousecaregroup.org/",
+    "snippet": "No information is available for this page.",
+    "signals": [
+     "name token in domain: rainbow"
+    ]
+   },
+   {
+    "url": "https://f.benlk.com/harvey-senior-homes/location/fpn-455756/",
+    "title": "royal oaks residence and rehabilitation center",
+    "snippet": "ROYAL OAKS RESIDENCE AND. Address: 2939 WOODLAND PARK DR HOUSTON, TX, 77082 Phone: (281) 870-9100 Medicare. This location has no known status.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.assistedlivingmapper.com/claim/TX_106919",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities across multiple states. Filter by city, county, service type, capacity, and more. Free directory with maps and ...",
+    "signals": []
+   },
+   {
+    "url": "https://www.careconnecttoday.com/assisted-living",
+    "title": "Care Options | CareConnect",
+    "snippet": "346-254-5488 Home Care Options. The Assisted Living communities in our network provide home-like care, cooked meals, and trained staff \u2026 cleaning, mobility, ...",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-146817",
+  "name": "Loving Care Assisted Living Home",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 9,
+  "address": "8209 N. Main",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77022",
+  "phone": "(713) 692-1414",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://lovingcare.life/",
+    "title": "Loving Care Adult Living | Southern Dallas County",
+    "snippet": "Compassionate adult living, daytime care, short- and long-term support, and non-medical hospice assistance in Southern Dallas County.",
+    "signals": [
+     "full name in title/url",
+     "name token in domain: loving"
+    ]
+   },
+   {
+    "url": "https://www.carexroads.com/united-states/houston/in-home-care/loving-home/writeareview",
+    "title": "Write a Review for Loving Home",
+    "snippet": "Share a first-hand review of Loving Home. Do not include patient names, diagnoses, medical records or other private health information.",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://npidb.org/organizations/agencies/home-health_251e00000x/1902614555.aspx",
+    "title": "LOVING HOME LLC; NPI #1902614555",
+    "snippet": "LOVING HOME LLC. 15507 SWAN CREEK DR HOUSTON, TX 77095-2015. Phone: 346-308-0966. Fax: Website: Specialty. Taxonomy Code, Specialty Code ...",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://providerwire.com/in-home-supportive-care-agency/texas/houston/a-loving-heart-homecare-agency-llc-1871102087",
+    "title": "A Loving Heart Homecare Agency LLC - In Home Supportive Care ...",
+    "snippet": "A Loving Heart Homecare Agency LLC is a healthcare organization in Houston, Texas with a specialty of In Home Supportive Care Agency.",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-146188",
+  "name": "Paradise Ltc Living II",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 13,
+  "address": "11403 High Star",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77072",
+  "phone": "(281) 879-0614",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.click2houston.com/topic/Long-term_care_facility/",
+    "title": "Long-term_care_facility",
+    "snippet": "Long-term_care_facility.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.wherewillmomlive.com/houston",
+    "title": "Houston Senior Living Options",
+    "snippet": "We connect users with assisted living communities, home care providers, mobility specialists, elder law attorneys, medical services, and ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://web.har.com/idx/seniorliving/dispSearch.cfm?sl_id=69&siteType=AWS&CID=398118",
+    "title": "Houston Senior Living and Houston Senior Housing - Web",
+    "snippet": "Find Houston senior living, Houston senior housing, Houston assisted living, Houston independent living, Houston retirement communities, Houston nursing ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://assistedlivingmapper.com/claim/TX_111279",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities across multiple states. Filter by city, county, service type, capacity, and more. Free directory with maps and ...",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-307833",
+  "name": "Rosemont Personal Care Home, INC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 15,
+  "address": "10931 Mayfield Rd",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77043",
+  "phone": "(346) 530-1394",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.elderlifefinancial.com/elderlife-communities/texas/houston/rosemont-personal-care-home",
+    "title": "Rosemont Personal Care Home",
+    "snippet": "Rosemont Personal Care Home 10931 Mayfield Rd, Houston , Texas , 77043 (844) 302-3730 \u2026 an assisted living facility located in Houston, Texas. starts at a ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://brevy.com/providers/tx/rosemont-personal-care-home-8ff84f",
+    "title": "Rosemont Personal Care Home in Houston, TX | Brevy provider directory",
+    "snippet": "Rosemont Personal Care Home, Social Adult Day Care, in Houston, Texas: (713) 468-7673Harris \u30fb new patients Ages 21-99 \u30fb 10931 Mayfield Rd, Houston, TX 77043 ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-312808",
+  "name": "Reunion Court of Clear Lake",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 100,
+  "address": "14101 Bay Pointe Court",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77062",
+  "phone": "(281) 218-6765",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.ecdol.org/assisted-living/texas/houston/",
+    "title": "Find 22 Trusted Assisted Living Options in Houston, Texas",
+    "snippet": "Find trusted assisted living communities in Houston, Texas. Compare services, amenities, and monthly costs to make informed decisions for ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://web.har.com/idx/seniorliving/dispSearch.cfm?sl_id=69&siteType=AWS&CID=398118",
+    "title": "Houston Senior Living and Houston Senior Housing - Web",
+    "snippet": "Find Houston senior living, Houston senior housing, Houston assisted living, Houston independent living, Houston retirement communities, Houston nursing ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.assistedlivingmapper.com/claim/TX_106525",
+    "title": "Assisted Living Mapper | Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities across multiple states. Filter by city, county, service type, capacity, and more. Free directory with maps and ...",
+    "signals": []
+   },
+   {
+    "url": "https://www.careconnecttoday.com/assisted-living",
+    "title": "Care Options | CareConnect",
+    "snippet": "As some day-to-day activities start to get challenging for seniors, it's time to start considering Assisted Living options. The Assisted Living communities in ...",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-149888",
+  "name": "Brookdale Champions",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 103,
+  "address": "14050 Cutten Rd",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77069",
+  "phone": "(281) 866-9898",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.brookdale.com/en/communities/brookdale-champions.html",
+    "title": "Brookdale Champions | Assisted Living & Memory Care Houston TX",
+    "snippet": "Brookdale Champions. 14050 Cutten Road, Houston, TX 77069 \u00b7 281-866-9898 \u00b7 Fax: 281-866-9933. Our Services. Assisted Living Memory Care. Pricing Floor Plans ...",
+    "signals": [
+     "full name in title/url",
+     "name token in domain: brookdale",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.elderlifefinancial.com/elderlife-communities/texas/houston/brookdale-champions",
+    "title": "Brookdale Champions - ElderLife Financial",
+    "snippet": "Brookdale Champions, an assisted living facility in Houston, TX. ... Brookdale Champions. 14050 Cutten Rd, Houston , Texas , 77069 ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://patriotangels.com/va-assisted-living/texas/houston/brookdale-champions/",
+    "title": "Assisted Living at Brookdale Champions \u2013 Houston, TX",
+    "snippet": "Assisted living in Houston, TX. Qualifying veterans and surviving spouses at Brookdale Champions can put up to $3,983 a month in VA benefits toward care.",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.whereyoulivematters.org/find-a-community/brookdale-champions/",
+    "title": "Brookdale Champions | Houston, TX",
+    "snippet": "Get pricing information, check out customer reviews, and request a tour of Brookdale Champions - a senior living community in Houston, TX.",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-311285",
+  "name": "The Village of River Oaks",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 120,
+  "address": "1015 S. Shepherd Dr.",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77019",
+  "phone": "(713) 952-7600",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.nationalseniorcareregistry.us/united-states/houston/the-village-of-river-oaks/connect",
+    "title": "Contact The Village Of River Oaks, Assisted Living in Houston, Texas",
+    "snippet": "National Senior Care Registry connects families with senior care providers directly \u2014 no referral fees, no pressure, no middlemen. We believe every family ...",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.papercitymag.com/culture/the-village-of-river-oaks-houston-senior-living-luxury/",
+    "title": "Luxury Awaits at The Village of River Oaks \u2014 Houston's Premier Senior ...",
+    "snippet": "In Houston, The Village of River Oaks is elevated, luxury senior living offering activities, prime location, and more.",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://ingeniocare.ai/provider/nursing-homes/assisted-living-facility/houston-tx/river-oaks-senior-living-llc/1104456185",
+    "title": "Ai Enabled Patient-Centric Digital Health Network - Ingenio Care",
+    "snippet": "You need to enable JavaScript to run this app.",
+    "signals": [
+     "partial name in title/url (67%)",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.chron.com/neighborhood/heights/news/article/retirement-community-planned-4879104.php",
+    "title": "Retirement community planned",
+    "snippet": "The 1.82-acre site is at 1015 S. Shepherd, near the intersection of South Shepherd and Allen Parkway. The 182,500-square-foot development ...",
+    "signals": [
+     "address match"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-313201",
+  "name": "The Tradition \u2013 Woodway Assisted Living and Memory Care",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 121,
+  "address": "6336 Woodway Drive",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77057",
+  "phone": "(832) 345-5955",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://realai.com/data/multifamily/houston-tx/the-tradition-woodway-9vk16cj9u5",
+    "title": "The Tradition-Woodway \u00b7 RealAI Multifamily Investment Profile",
+    "snippet": "The Tradition-Woodway. 338-unit high-rise apartment community \u00b7 6336 Woodway Dr, Houston, TX 77057. Market rate; High rise; 338 units; Built 2020; 23 stories.",
+    "signals": [
+     "partial name in title/url (67%)",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.forrent.com/tx/houston/the-tradition-woodway/xyremgq",
+    "title": "The Tradition-Woodway | Houston, TX",
+    "snippet": "The Tradition-Woodway. 6336 Woodway Dr, Houston, TX 77057. Add a Commute. Check Back Soon for Upcoming Availability. Details. Property Information. Built in ...",
+    "signals": [
+     "partial name in title/url (67%)",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.causeiq.com/directory/senior-residential-care-facilities-list/houston-the-woodlands-sugar-land-tx-metro/",
+    "title": "Houston senior residential care facilities",
+    "snippet": "Eagle's Trace: Home that satisfies primary needs; 835 independent living, 28 assisted living, 44 skilled nursing, and 36 memory care units in Houston.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://seniorsplaces.com/community/kingwood-memory-and-assisted-living-houston-tx",
+    "title": "Kingwood Memory and Assisted Living",
+    "snippet": "No information is available for this page.",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-148873",
+  "name": "Saint Francis Health Care Services",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 15,
+  "address": "12127 Huntington Park Dr",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77099",
+  "phone": "(713) 729-3970",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.seniorcare.com/assisted-living/tx/houston/saint-francis-health-care-services/40315/",
+    "title": "Saint Francis Health Care Services Assisted Living in Houston, TX",
+    "snippet": "Branch 1 ; Street, 12127 Huntington Park Dr ; City, Houston ; State, TX ; Zip, 77099 ; Phone, (713) 729-3970.",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-146170",
+  "name": "Dove Community ALF",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 9,
+  "address": "10640 Oak Brook Dr",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77013",
+  "phone": "(281) 974-2181",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.agingwithcare.com/assisted-living/texas/houston/",
+    "title": "79 Assisted Living Facilities in Houston, TX - Aging With Care",
+    "snippet": "Choose from 79 Houston, Texas assisted living facilities. The average cost of assisted living is $4,000 monthly, or $48,000. provide assistance with bathing, ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://aldoraliving.com/facility/38627",
+    "title": "Avid Care Cottages \u2014 Memory Care Community in Houston, TX - Aldora",
+    "snippet": "Avid Care Cottages is a memory care community in Houston, TX, licensed for 10 residents. Find assisted living, memory care and senior living near you.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.assistedlivingmapper.com/claim/TX_106919",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities across multiple states. Houston, TX 77019 (713) 952-7600 \u2026 services, amenities, and pricing. Senior Housing ...",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-308577",
+  "name": "K and R Amazing Personal Care Home Incorporated",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 16,
+  "address": "5103 Langley Road",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77016",
+  "phone": "(713) 259-6470",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.nationalseniorcareregistry.us/united-states/houston/k-and-r-amazing-personal-care-home-incorporated",
+    "title": "K And R Amazing Personal Care Home Incorporated - Assisted Living",
+    "snippet": "K And R Amazing Personal Care Home Incorporated. Phone Number. See Phone Number (713) 259-6470. Location. 5103 LANGLEY ROAD Houston, Texas, 77016. United States.",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://seniorsplaces.com/community/k-and-r-amazing-personal-care-home-incorporated-houston-tx",
+    "title": "K and R Amazing Personal Care Home Incorporated",
+    "snippet": "K and R Amazing Personal Care Home Incorporated is a licensed assisted living community in Houston, Texas with 16 licensed units.",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://senioridy.com/senior-communities/texas/houston/assisted-living/k-and-r-amazing-personal-care-homeorporated/",
+    "title": "Senior Community | K And R Amazing Personal Care Homeorporated",
+    "snippet": "Assisted Living facilities will provide a number of services including help with bathing and dressing, meal preparation, housekeeping and laundry, and ...",
+    "signals": [
+     "partial name in title/url (75%)",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-308330",
+  "name": "The Shores at Clear Lake Senior Living",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 125,
+  "address": "19400 Space Center Blvd",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77058",
+  "phone": "(281) 823-8080",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://gracemanagement.com/communities/the-shores-at-clear-lake/",
+    "title": "Senior Living in Houston, TX | The Shores at Clear Lake",
+    "snippet": "Assisted Living and Memory Care. 19400 Space Center Blvd. Houston, TX 77058. 346-523-3758. Exceptional Senior Living in Houston, Texas. At The Shores at Clear ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.whereyoulivematters.org/find-a-community/the-shores-at-clear-lake-senior-living/",
+    "title": "The Shores at Clear Lake Senior Living | Houston, TX",
+    "snippet": "Our beautiful community in Houston, Texas is located in Nassau Bay, right across from Clear Lake, a vast body of water that opens out to the Gulf of Mexico.",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-148588",
+  "name": "Hands to Lend Assisted Living, LLC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 11,
+  "address": "17346 Chestnut Bluff Dr",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77095",
+  "phone": "(713) 882-1111",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.fastpeoplesearch.com/address/7734-caddo-rd_houston-tx-77016",
+    "title": "7734 Caddo Rd Houston TX 77016",
+    "snippet": "7734 Caddo Rd Houston, TX 77016. 3 bd \u2022 2.5 ba \u2022 1,456 sqft \u2022 Built in 2022 \u2022 Est. Value $239,000. Relatives: Helen Bluiett \u2022 Helen Walker",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://npidb.org/organizations/ambulatory_health_care/occupational-medicine_261qx0100x/1376240119.aspx",
+    "title": "HAND2HAND HEALTH N REHAB UNLIMITED INC",
+    "snippet": "HAND2HAND HEALTH N REHAB UNLIMITED INC in HOUSTON, TX. 5373 W ALABAMA ST STE 204 HOUSTON, TX 77056-5923 Phone: 346-414-6111. Type Occupational ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.truepeoplesearch.com/find/person/pxl29l26lrr6629846ru0",
+    "title": "Grant Gables, Age 61 in Houston, TX, (281) 827-1200",
+    "snippet": "Grant Gables, 61 years old, living in Houston, TX with the phone number (281) 827-1200. phone number is (281) 827-1200, HOA fees are $1689 per month.",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-149659",
+  "name": "Efe Assisted Living Center, INC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 9,
+  "address": "10411 Sagewick Dr",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77089",
+  "phone": "(281) 922-1690",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://brevy.com/providers/tx/efe-assisted-living-center-inc-10a0f6",
+    "title": "Efe Assisted Living Center Inc in Houston, TX | Brevy provider directory",
+    "snippet": "Efe Assisted Living Center Inc, 10411 Sagewick Dr, Houston, TX 77089 (832) 202-4100Harris. Accepting new patients. Accepting new patients Ages 21-99 Access and ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-146362",
+  "name": "Dockal Road Personal Care Home",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 10,
+  "address": "8211 Dockal Rd",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77028",
+  "phone": "(713) 635-4068",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://brevy.com/providers/tx/dockal-road-personal-care-home-515daf",
+    "title": "Dockal Road Personal Care Home in Houston, TX | Brevy provider directory",
+    "snippet": "Dockal Road Personal Care Home, Assisted Living, Assisted Living (Facility), in Houston, 8211 Dockal Rd, Houston, TX 77028 (713) 635-4068Harris county",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.seniorcare.com/assisted-living/tx/houston/dockal-road-personal-care-home/40238/",
+    "title": "Dockal Road Personal Care Home Assisted Living in Houston, TX",
+    "snippet": "Contact Information. 8211 Dockal Rd Houston, TX 77028. Phone: (713) 635-4068. County: Harris County. Detailed Facility Reports | Payment Options | Get ...",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.elderlifefinancial.com/elderlife-communities/texas/houston/dockal-road-personal-care-home",
+    "title": "Dockal Road Personal Care Home",
+    "snippet": "8211 Dockal Rd, Houston , Texas , 77028 \u2026 1 (844) 302-3730. Personal Care Home, an assisted living facility located in Houston, Texas. at a monthly rate of $4, ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-147883",
+  "name": "Faith Personal Home Care #2",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "16251 Barbarossa Dr",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77083",
+  "phone": "(281) 762-3381",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://npidb.org/organizations/agencies/in-home-supportive-care_253z00000x/1063019875.aspx",
+    "title": "FAITH HOME CARE, INC; NPI #1063019875",
+    "snippet": "FAITH HOME CARE, INC in PHARR, TX. The services provided may include personal care services such as hands-on assistance \u2026 e.g., eating, bathing ...",
+    "signals": [
+     "full name in title/url"
+    ]
+   },
+   {
+    "url": "https://www.retirementcommunityliving.com/directory.php?p=support-provider%2Fhome-health%2Ffaith-home-health-infusions-pllc-tx-748107",
+    "title": "faith home health & infusions, pllc - Retirement Community Living",
+    "snippet": "FAITH HOME HEALTH \u2026 a Medicare-listed home health agency in BUNA, TX. address is an agency office. FM 253BUNA, TX 77612. Telephone reported by CMS: 4094205040",
+    "signals": [
+     "full name in title/url"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-146246",
+  "name": "Loving Care Cottages Two Corporation",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 16,
+  "address": "14977 Terrace Oaks Dr",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77068",
+  "phone": "(281) 910-4497",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://lovingcarecottages.com/",
+    "title": "Loving Care Cottages",
+    "snippet": "Loving Care Cottages is a personal care home and residential care home in Houston, TX. ... 14977 Terrace Oaks Dr, Houston, TX 77068. Phone: (281) 910-4497 ...",
+    "signals": [
+     "partial name in title/url (67%)",
+     "name token in domain: loving,cottages",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://texasassistedlivingmap.com/facility/146246",
+    "title": "Loving Care Cottages Two Corporation \u2014 Assisted Living in ...",
+    "snippet": "Loving Care Cottages Two Corporation. 14977 TERRACE OAKS DR, Houston, TX 77068. Active. Capacity. 16. Phone. (281) 910-4497. License Number.",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-146532",
+  "name": "Treasure Tower Assisted Living",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 14,
+  "address": "4346 Alvin St",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77051",
+  "phone": "(832) 606-5524",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://web.har.com/idx/seniorliving/dispSearch.cfm?sl_id=46&siteType=AWS&CID=646384",
+    "title": "Houston Senior Living and Houston Senior Housing - Web - HAR.com",
+    "snippet": "24-hour staff available - (emergency response system),Assistance with ADL's (bathing, dressing, hair, skin care, personal hygiene, cuing),Assistance with ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://f.benlk.com/harvey-senior-homes/location/fpn-675791/",
+    "title": "briarwood nursing & rehabilitation",
+    "snippet": "Location information: Owner: PREFERRED CARE PARTNERS MANAGEMENT GROUP LP; Address: 7633 BELLFORT HOUSTON, TX, 77061. Phone: (713) 644-2101; Medicare Provider ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.newlifestylesdigital.com/i/1532419/14",
+    "title": "Houston - Winter/Spring 2025 - New LifeStyles",
+    "snippet": "ASSISTED LIVING 15 Number on last line indicates capacity. ALVIN Evening ... St (832)766-7608 ASLB 16 Harmony Memory Care 194 Camelot St (832)766-7608 ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.assistedlivingmapper.com/claim/TX_106919",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities across multiple states. Filter by city, county, service type, capacity, and more. Free directory with maps and ...",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-150028",
+  "name": "Sparrow Assisted Living",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 65,
+  "address": "7414 Jensen Dr",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77093",
+  "phone": "(713) 697-4600",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.sparrowadultliving.com/contact",
+    "title": "Contact",
+    "snippet": "Call us today at 713.697.4600! 7414 Jensen Dr. Houston, TX 77093 P: 713-697-4600. Hours: Monday Tuesday Wednesday Thursday Friday Saturday Sunday 8:30am \u2013 6:30 ...",
+    "signals": [
+     "name token in domain: sparrow",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.elderlifefinancial.com/elderlife-communities/texas/houston/sparrow-assisted-living/",
+    "title": "Sparrow Assisted Living - ElderLife Financial",
+    "snippet": "7414 Jensen Dr, Houston , Texas , call our senior living advisors at 1 (844) 302-3730 \u30fb $4,608 /month cost-sign \u30fb at a monthly rate of $4,608. call our ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-149582",
+  "name": "Tender Care Assisted Living",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 10,
+  "address": "7503 Barberton Dr",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77036",
+  "phone": "(832) 742-5287",
+  "search_credits": 1.8,
+  "candidates": []
+ },
+ {
+  "id": "tx-alf-311189",
+  "name": "Heavenly Manor II LLC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 8,
+  "address": "12738 Leitrim Way",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77047",
+  "phone": "(713) 359-8273",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://f.benlk.com/harvey-senior-homes/location/fpn-675233/",
+    "title": "mission care centers-all seasons",
+    "snippet": "Location information: Owner: PREFERRED CARE PARTNERS MANAGEMENT GROUP LP; Address: 6150 S LOOP EAST HOUSTON, TX, 77087. Phone: 713) 643-2628; Medicare Provider ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://zenlycare.com/home-care/texas/houston",
+    "title": "Home Care in Houston, TX | 15 Providers - Zenly Care",
+    "snippet": "Find the best home care in Houston. Compare 15 providers, read reviews, and find the perfect fit. Types Assisted Living Memory Care Independent Living Skilled ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.wherewillmomlive.com/houston?page=4",
+    "title": "Houston Senior Living Options",
+    "snippet": "Houston, Texas, specializes in Social Security disability benefits and VA benefits law. Call: +1713-538-1152. Call: +1713-467-7423 \u2026 ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://web.har.com/idx/seniorliving/dispSearch.cfm?sl_id=69&siteType=AWS&CID=398118",
+    "title": "Houston Senior Living and Houston Senior Housing - Web",
+    "snippet": "Find Houston senior living, Houston senior housing, Houston assisted living, Houston independent living, Houston retirement communities,",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-310745",
+  "name": "Tender Care C Assisted Living",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 9,
+  "address": "9015 Roos Road",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77036",
+  "phone": "(832) 661-8306",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://tendertouchhospicellc.com/",
+    "title": "tendertouchhospicellc.com",
+    "snippet": "Tender Touch Hospice Llc Reviews \u00b7 Tender Touch Hospice Llc Ein ... Tender Touch Hospice Llc Houston \u00b7 Hospice Source Llc \u00b7 Tender Touch Hospice Llc Dallas Tx.",
+    "signals": [
+     "name token in domain: tender",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.boomershub.com/home-care/texas/houston/tender-loving-care-health",
+    "title": "Tender Loving Care Health Home Care - Houston, TX",
+    "snippet": "Tender Loving Care Health in Houston, TX specializes in providing in-home care services that are designed to meet a elderly person personal needs and ...",
+    "signals": [
+     "partial name in title/url (50%)",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://npidb.org/organizations/nursing_and_custodial_care/assisted-living-facility_310400000x/1063285930.aspx",
+    "title": "TENDER HEARTS ASSISTED LIVING; NPI #1063285930",
+    "snippet": "TENDER HEARTS ASSISTED LIVING in CONROE, TX. facility providing supportive services \u2026 77385-9533 Phone: 281-296-8825 Fax: 1063285930 LBN",
+    "signals": [
+     "partial name in title/url (50%)"
+    ]
+   },
+   {
+    "url": "https://www.ltcnews.com/care/listing/80598",
+    "title": "Home Care Select Home Health and Hospice",
+    "snippet": "HomeCare, located in Houston, TX, is a trusted long-term care provider. Call us at (281) 602-8215 to learn more about our in-home care services. Services, ...",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-308622",
+  "name": "Cypress Assisted Living",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 7,
+  "address": "13106 Bexhill Dr",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77065",
+  "phone": "(281) 955-7404",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://beehivehomes.com/locations/cypress/care-options",
+    "title": "Houston - Assisted Living | Memory Loss Care",
+    "snippet": "BeeHive Homes is an assisted living and memory loss care facility focused on the needs of their resident's. BeeHive Homes is 'The next best place to home.'",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.agingwithcare.com/assisted-living/texas/cypress/",
+    "title": "7 Best Assisted Living Facilities in Cypress, TX - Aging With Care",
+    "snippet": "Services: Assisted living homes in Cypress, Texas provide assistance with bathing, dressing, eating, transportation, mobility, and more. Specialized Care: In ...",
+    "signals": [
+     "full name in title/url"
+    ]
+   },
+   {
+    "url": "https://assistinghands.com/49/texas/cypress/blog/category/assisted-living/",
+    "title": "Category: Assisted Living - Cypress",
+    "snippet": "With Veterans Day just around the corner, Assisting Hands Home Care in Cypress is proud to honor our local heroes by helping families navigate VA Aid and ...",
+    "signals": [
+     "full name in title/url"
+    ]
+   },
+   {
+    "url": "https://assistedlivingmapper.com/claim/TX_110502",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities across multiple states. Filter by city, county, service type, capacity, and more. Free directory with maps and ...",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-147440",
+  "name": "Paradise Ltc Living I",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 14,
+  "address": "8223 Bellaire Bvld",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77036",
+  "phone": "(713) 981-1527",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://f.benlk.com/harvey-senior-homes/location/fpn-675233/",
+    "title": "mission care centers-all seasons",
+    "snippet": "Location information: Owner: PREFERRED CARE PARTNERS MANAGEMENT GROUP LP; Address: 6150 S LOOP EAST HOUSTON, TX, 77087. Phone: 713) 643-2628; Medicare Provider ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://web.har.com/idx/seniorliving/dispSearch.cfm?sl_id=69&siteType=AWS&CID=398118",
+    "title": "Houston Senior Living and Houston Senior Housing - Web",
+    "snippet": "Find Houston senior living, Houston senior housing, Houston assisted living, Houston independent living, Houston retirement communities, Houston nursing ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.assistedlivingmapper.com/claim/TX_103716",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities across multiple states. Filter by city, county, service type, capacity, and more. Free directory with maps and ...",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-146508",
+  "name": "Texas Community Compartments #2",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 16,
+  "address": "7025 S Gessner Dr",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77036",
+  "phone": "(713) 271-0872",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.elderlifefinancial.com/elderlife-communities/texas/houston/texas-community-compartments-2-men-only/",
+    "title": "Texas Community Compartments #2 (Men Only)",
+    "snippet": "The cost of assisted living at Texas Community Compartments #2 (Men Only) starts at a monthly rate of $2,000 to $2,400. There may be some additional services ...",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-149702",
+  "name": "Nissi Home of Texas",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 12,
+  "address": "11107 Stroud Dr.",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77072",
+  "phone": "(281) 776-9413",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.elderlifefinancial.com/elderlife-communities/texas/houston/nissi-home-of-tx",
+    "title": "Nissi Home Of Tx - ElderLife Financial",
+    "snippet": "11107 Stroud, Houston , (844) 302-3730 \u2026 an assisted living facility located in Houston, Texas. starts at a monthly rate of $2,800 to $3,700.",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-147270",
+  "name": "Pegasus Landing of Vintage Park",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 101,
+  "address": "19929 Chasewood Park Drive",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77070",
+  "phone": "(281) 320-9000",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.elderlifefinancial.com/elderlife-communities/texas/houston/pegasus-landing-of-vintage-park/",
+    "title": "Pegasus Landing of Vintage Park",
+    "snippet": "19929 Chasewood Park Dr, Houston , Texas , 77070 (844) 302-3730 provider-sign \u30fb an assisted living facility \u30fb starts at a monthly rate of $4,595 to $7,495. ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.pegasusseniorliving.com/pegasus-landing-of-vintage-park/",
+    "title": "Senior Living Near Houston | Pegasus Landing of Vintage Park",
+    "snippet": "Pegasus Landing of Vintage Park offers assisted living and memory care in Houston with personalized support, engaging programs, and compassionate care.",
+    "signals": [
+     "full name in title/url",
+     "name token in domain: pegasus",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.whereyoulivematters.org/find-a-community/pegasus-landing-of-vintage-park/",
+    "title": "Pegasus Landing of Vintage Park | Houston, TX",
+    "snippet": "Pegasus Landing of Vintage Park offers Assisted Living and Memory Care in Houston, Texas, conveniently located near the shops, restaurants, ...",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-145239",
+  "name": "Brookdale the Heights",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 20,
+  "address": "2121 Pinegate Dr",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77008",
+  "phone": "(713) 861-9952",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.brookdale.com/en/communities/brookdale-the-heights.html",
+    "title": "Brookdale The Heights - Assisted Living and Memory Care in Houston ...",
+    "snippet": "Brookdale Wave. Brookdale The Heights. 2121 Pinegate Dr., Houston, TX 77008 \u00b7 713-861-9952 \u00b7 Fax: 713-861-9963. Our Services. Assisted Living Memory Care.",
+    "signals": [
+     "full name in title/url",
+     "name token in domain: brookdale",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://patriotangels.com/ccrc/texas/houston/brookdale-the-heights/",
+    "title": "CCRC at Brookdale The Heights \u2013 Houston, TX",
+    "snippet": "CCRC at Brookdale The Heights ; Address2121 Pinegate Drive, Houston, TX 77008 ; Phone(713) 861-9952 ; 24/7 care staffYes ; CountyHarris.",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.elderlifefinancial.com/elderlife-communities/texas/houston/brookdale-the-heights",
+    "title": "Brookdale The Heights - ElderLife Financial",
+    "snippet": "The cost of assisted living at Brookdale The Heights starts at a monthly rate of $2,983 to $9,800. There may be some additional services that could increase the ...",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.volunteerhou.org/agency/detail/?agency_id=167033",
+    "title": "Brookdale Senior Living The Heights",
+    "snippet": "We are senior living community that provides housing and activities for seniors. Details. (346) 320-6695 ext. 221. mstallings1@brookdale.com.",
+    "signals": [
+     "full name in title/url"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cms-nursing-homes-676111",
+  "name": "FFIII Houston SNF Tenant LLC",
+  "care_types": [
+   "Skilled nursing",
+   "Continuing care (CCRC)"
+  ],
+  "capacity": 92,
+  "address": "8580 Woodway Drive",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77063",
+  "phone": "(713) 979-3100",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://npidb.org/organizations/nursing_and_custodial_care/skilled-nursing-facility_314000000x/1205787256.aspx",
+    "title": "FFIII HOUSTON SNF TENANT LLC; NPI #1205787256",
+    "snippet": "SNF TENANT LLC 8580 WOODWAY DRIVE HOUSTON, TX 77063 Phone: 713-979-3100. Type Skilled Nursing Facility. NPI # 1205787256 LBN",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://themapofcare.com/nursing-homes/texas/houston/the-buckingham",
+    "title": "Ffiii Houston Snf Tenant Llc | Nursing Home",
+    "snippet": "Ffiii Houston Snf Tenant Llc is a Medicare-certified Nursing Home located at 8580 Woodway Drive in Houston, TX 77063. It provides skilled nursing care and has ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.eldervoice.com/nursing-homes/facility/ffiii-houston-snf-tenant-llc",
+    "title": "FFIII Houston SNF Tenant LLC Reviews & 4-Star Rating",
+    "snippet": "8580 Woodway Drive, Houston, TX 77063 \u2026 is a 92-bed nonprofit nursing facility in Houston, Texas. It holds an overall CMS rating of 4 out of 5 ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://senior65care.com/nursing-homes/tx/ffiii-houston-snf-tenant-llc/676111",
+    "title": "Ffiii Houston Snf Tenant LLC | Texas - Senior Care",
+    "snippet": "Assisted Living / Retirement Community which provides Medicare-approved Skilled Nursing Home level care 8580 Woodway Drive Houston, TX 77063 Phone: (713) 979- ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-146224",
+  "name": "Brookdale Memorial Oaks",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 120,
+  "address": "1414 Sandy Springs Rd",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77042",
+  "phone": "(713) 782-3355",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://f.benlk.com/harvey-senior-homes/location/fpn-676236/",
+    "title": "brookdale place willowbrook",
+    "snippet": "Location information: Owner: BARKER, EDITH; Address: 13500 BRETON RIDGE HOUSTON, TX, 77070. Phone: (713) 630-8900; Medicare Provider Number: 676236. All status ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.wherewillmomlive.com/houston",
+    "title": "Houston Senior Living Options",
+    "snippet": "We connect users with assisted living communities, home care providers, mobility specialists, elder law attorneys, medical services, and ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://zenlycare.com/memory-care/texas/houston",
+    "title": "Memory Care in Houston, TX | 15 Communities - Zenly Care",
+    "snippet": "Find the best memory care in Houston. Compare 15 communities, read reviews, and find the perfect fit.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.memorycarelocations.com/texas/houston/",
+    "title": "Memory Care in Houston, TX \u2014 64 Compared (2026)",
+    "snippet": "Brookdale Spring Shadows. Well rated by 10+ customers \u2014 open 24 hours a day, 7 days a week. Residents enjoy a strong sense of independence and engaging ...",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-312496",
+  "name": "Tuscany Living Villa @ Wickersham",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "11019 Wickersham Lane",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77042",
+  "phone": "(832) 581-3765",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://f.benlk.com/harvey-senior-homes/location/fpn-676239/",
+    "title": "villa toscana at cypress woods",
+    "snippet": "Location information: Owner: STONEGATE SENIOR LIVING, LLC; Address: 15015 CYPRESS WOODS MEDICAL DR HOUSTON, TX, 77014. Phone: (281) 586-6088; Medicare Provider ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.ifindapartment.com/property/tuscany-villas",
+    "title": "Tuscany Villas in Houston, TX | Up to $750 Cash Back - iFind Apartment",
+    "snippet": "Tuscany Villas is an apartment community in Westside, built in 1999. It has 42 homes over 2 floors. There is 1 floor plan on file, 2-bedroom homes.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.papercitymag.com/real-estate/houston-memorial-dream-house-10931-wickwild-street-32-millon/",
+    "title": "Houston's Own Mediterranean Estate \u2014 This Spacious Memorial Mansion ...",
+    "snippet": "Located on a desirable ravine lot, the Mediterranean masterpiece at 10931 Wickwild Street is situated in a peaceful and park-like setting.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://elderguide.com/senior-living/villa-toscana-at-cypress-woods-77014/",
+    "title": "Villa Toscana at Cypress Woods: Nursing Home Overview",
+    "snippet": "Villa Toscana at Cypress Woods is an average-sized nursing home in Houston, Texas. With a bottom of the barrel overall grade of F, this facility didn't fare ...",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-146080",
+  "name": "Nixon Assisted Living of Houston",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 10,
+  "address": "6800 Bleker Street",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77016",
+  "phone": "(713) 633-4700",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.boomershub.com/senior-living/texas/houston",
+    "title": "Discover Senior Living Options in Houston, TX",
+    "snippet": "Looking for senior living in Houston, TX? Check which care type is the most suitable for your needs or book completely free consultation with our advisor!",
+    "signals": [
+     "partial name in title/url (50%)",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.seniorresource.com/home_care/texas/houston/",
+    "title": "Home Care in Houston, TX | SeniorResource",
+    "snippet": "Find Home Care services near you in Houston, Texas with our directory. Home care for seniors is any service or support that provides independence and safety ...",
+    "signals": [
+     "partial name in title/url (50%)",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.nationalseniorcareregistry.us/houston?page=44",
+    "title": "Houston Senior Care Providers",
+    "snippet": "Search our Houston Senior Care database and connect with top rated Senior Care Providers in Houston. Listing (388 out of 947)",
+    "signals": [
+     "partial name in title/url (50%)",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://npidb.org/organizations/ambulatory_health_care/adult-day-care_261qa0600x/1023164480.aspx",
+    "title": "NIXON HOME CARE, INC.; NPI #1023164480",
+    "snippet": "NPI Number, 1023164480. LBN Legal business name, NIXON HOME CARE, INC. Authorized official, DEBORA NIXON - (CHIEF EXECUTIVE OFFICE).",
+    "signals": [
+     "partial name in title/url (50%)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-310566",
+  "name": "The Heritage of Meyerland",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 50,
+  "address": "4710 Bellfort Street",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77035",
+  "phone": null,
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://seniorlivingspecialistshouston.com/senior-care-city-resources/bellaire-meyerland-texas-area-2/",
+    "title": "Bellaire & Meyerland Texas Area Senior Insights | SLS Houston",
+    "snippet": "Bellaire and Meyerland are home to a wide range of top-tier skilled nursing facilities, rehabilitation centers, and geriatric psychiatric hospitals \u2013 Seniors in ...",
+    "signals": [
+     "partial name in title/url (50%)",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://zenlycare.com/memory-care/texas/houston",
+    "title": "Memory Care in Houston, TX | 15 Communities - Zenly Care",
+    "snippet": "Find the best memory care in Houston. Compare 15 communities, read reviews, and find the perfect fit.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.ahealthyunderstanding.org/dementia-health-providers/Houston/listings.html",
+    "title": "Dementia Care in Houston, TX",
+    "snippet": "Research the best Alzheimer's nursing homes near Houston, TX, along with information about skilled nursing facilities, Medicare coverage, and more.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.memorycare.com/communities/texas/beasley",
+    "title": "The Best Memory Care Facilities in Beasley, TX",
+    "snippet": "Cypresswood Memory Care in Houston, Texas is a dedicated, memory-care-only community designed specifically to accommodate residents with Alzheimer's disease and ...",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-312021",
+  "name": "Doliver of Tanglewood",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 74,
+  "address": "502 Bering Drive",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77057",
+  "phone": "(713) 782-8000",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://web.har.com/idx/seniorliving/dispSearch.cfm?sl_id=69&siteType=AWS&CID=398118",
+    "title": "Houston Senior Living and Houston Senior Housing - Web",
+    "snippet": "Find Houston senior living, Houston senior housing, Houston assisted living, Houston independent living, Houston retirement communities, Houston nursing ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.har.com/seniorliving/search?cid=wattc",
+    "title": "Senior Living in Texas",
+    "snippet": "Learn about affordable senior living areas in Texas. Get information about care, services, and amenities in different affordable areas.",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-148138",
+  "name": "Marlena's House",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 8,
+  "address": "418 Fellows Rd",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77047",
+  "phone": "(713) 433-8819",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.assistedlivingmapper.com/claim/TX_111668",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities across multiple states. Houston, TX 77082 (713) 474-7460 \u2026 services, amenities, and pricing",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://web.har.com/idx/seniorliving/dispSearch.cfm?sl_id=69&siteType=AWS&CID=398118",
+    "title": "Houston Senior Living and Houston Senior Housing - Web",
+    "snippet": "Find Houston senior living, Houston senior housing, Houston assisted living, Houston independent living, Houston retirement communities,",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.houstonpch.com/categories",
+    "title": "Personal Care Homes by Category",
+    "snippet": "Search the largest Personal Care Homes directory by category on Houston Personal Care Homes. Finding personal care homes is easy with Houston Personal Care ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.seniorresource.com/home_care/texas/houston/",
+    "title": "Home Care in Houston, TX | SeniorResource",
+    "snippet": "Home care may include personal care assistance, companionship, and even skilled nursing, often through agencies or privately contracted and licensed caregivers.",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-311832",
+  "name": "Pegasus Landing of Tanglewood",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 140,
+  "address": "505 Bering Dr.",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77057",
+  "phone": "(713) 532-1718",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.pegasusseniorliving.com/communities/texas/",
+    "title": "Assisted Senior Living Communities in Texas",
+    "snippet": "Search for and find our selected communities in the state of Texas offering senior assisted living and care for older adults with kindness and integrity.",
+    "signals": [
+     "name token in domain: pegasus"
+    ]
+   },
+   {
+    "url": "https://web.har.com/idx/seniorliving/dispSearch.cfm?sl_id=69&siteType=AWS&CID=398118",
+    "title": "Houston Senior Living and Houston Senior Housing - Web",
+    "snippet": "Find Houston senior living, Houston senior housing, Houston assisted living, Houston independent living, Houston retirement communities,",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.boomershub.com/senior-living/texas/houston",
+    "title": "Discover Senior Living Options in Houston, TX",
+    "snippet": "Looking for senior living in Houston, TX? Check which care type is the most suitable for your needs or book completely free consultation with our advisor!",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.har.com/seniorliving/search?cid=HOA",
+    "title": "Senior Living in Texas",
+    "snippet": "Learn about affordable senior living areas in Texas. Get information about care, services, and amenities in different affordable areas.",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-309836",
+  "name": "Margaret's Home Care Services",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "6703 Escondido Dr",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77083",
+  "phone": "(713) 502-3287",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.elderlifefinancial.com/elderlife-communities/texas/houston/margaret-s-home-care-services/",
+    "title": "MARGARET'S HOME CARE SERVICES - ElderLife Financial",
+    "snippet": "6703 ESCONDIDO DR, Houston , Texas. HOME CARE SERVICES, an assisted living facility located in Houston, Texas. starts at a monthly rate of $2,425 to $6,720.",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://senioridy.com/senior-communities/texas/houston/assisted-living/margarets-home-care-services/",
+    "title": "Margaret's Home Care Services | Senioridy Senior Living Directory",
+    "snippet": "Assisted Living facilities will provide a number of services including help with bathing and dressing, meal preparation, housekeeping and laundry, and ...",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-149406",
+  "name": "The Cottage Health Care Services",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 45,
+  "address": "7639 Beechnut Street",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77074",
+  "phone": "(713) 773-1297",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.thecottageassistedlivingfacility.com/",
+    "title": "Part Of The Heart Of Houston",
+    "snippet": "We provide housing, assisted living, and nursing services for those needing professional care and community ... 7639 Beechnut Street Houston, TX 77074. Contact.",
+    "signals": [
+     "name token in domain: cottage",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-312675",
+  "name": "Bedford Residence Assisted Living",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 15,
+  "address": "11718 Bedford St",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77031",
+  "phone": "(281) 498-3301",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://assistedlivinghouston.com/",
+    "title": "assistedlivinghouston.com is for sale \u2014 Get a price in 24 hours | GoDaddy",
+    "snippet": "The domain name. assistedlivinghouston.com. is for sale! Premium. Verified Domain. Contact us now. 1-855-646-1390(Toll Free in the U.S. and Canada).",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.seniorresource.com/home_care/texas/houston/",
+    "title": "Home Care in Houston, TX | SeniorResource",
+    "snippet": "Find Home Care services near you in Houston, Texas with our directory. include personal care assistance, companionship, and even skilled nursing, senior ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://beehivehomes.com/locations/cypress/care-options",
+    "title": "Houston - Assisted Living | Memory Loss Care",
+    "snippet": "BeeHive Homes is an assisted living and memory loss care facility focused on the needs of their resident's. BeeHive Homes is 'The next best place to home.'",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.sevenacres.org/locations/houston/",
+    "title": "Houston",
+    "snippet": "Kosher Assisted Living in Houston: A Guide for Families Moving a ... Assisted Living at The Medallion Jewish Assisted Living Residence.",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-311945",
+  "name": "Avista Home",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 11,
+  "address": "11703 Echo Spring Lane",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77065",
+  "phone": "(281) 653-9694",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://f.benlk.com/harvey-senior-homes/location/fpn-676336/",
+    "title": "continuing care at eagles trace",
+    "snippet": "Address: 14703 EAGLE VISTA DRIVE BLDG 601B HOUSTON, TX, 77077 Phone: (281) 249-7190 Medicare. This location has no known status.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.assistedlivingmapper.com/claim/TX_000409",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities across multiple states. Houston, TX 77063 (713) 783-4100 \u2026 services, amenities, and pricing",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.relocatingtohouston.org/company/241/",
+    "title": "Eagles Trace - Relocating to Houston",
+    "snippet": "Retirement and Active Adult Living Information. Covered Parking. Dining. Gated. Housekeeping. Pet Friendly. Pool. Short Term Stay. Washer/Dryer. 458. Type.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.agingwithcare.com/assisted-living/texas/houston/",
+    "title": "79 Assisted Living Facilities in Houston, TX - Aging With Care",
+    "snippet": "Avista Home is an assisted living facility located in Houston, Texas. ... Brookdale Spring Shadows is an assisted living facility located in Houston, Texas.",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-146499",
+  "name": "The Hummingbird Care Center",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 14,
+  "address": "8014 Beechnut St",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77036",
+  "phone": "(713) 988-1357",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://f.benlk.com/harvey-senior-homes/location/fpn-676066/",
+    "title": "the concierge",
+    "snippet": "Location information: Owner: CONCIERGE CARE LLC; Address: 2310 SOUTH ELDRIDGE PARKWAY HOUSTON, TX, 77077. Phone: (281) 558-3900; Medicare Provider Number ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://ingeniocare.ai/provider/nursing-homes/assisted-living-facility/houston-tx/esc-ngh-lp/1114122751",
+    "title": "Ai Enabled Patient-Centric Digital Health Network - Ingenio Care",
+    "snippet": "You need to enable JavaScript to run this app.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://assistedlivingmapper.com/claim/TX_107256",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities across multiple states. Filter by city, county, service type, capacity, and more. Free directory with maps and ...",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-148529",
+  "name": "Home Sweet Home R C F E",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 12,
+  "address": "12142 7th St",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77072",
+  "phone": "(282) 704-1164",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.seniorcare.com/assisted-living/tx/houston/home-sweet-home-r-c-f-e-/40402/",
+    "title": "Home Sweet Home R.C.F.E. Assisted Living in Houston, TX",
+    "snippet": "12142 7th St Houston, TX 77072 Phone: (281) 704-1164 County: Harris County. Home sweet home is a family owned and operated group of residential care homes since",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.elderlifefinancial.com/elderlife-communities/texas/houston/home-sweet-home/",
+    "title": "Home Sweet Home - ElderLife Financial",
+    "snippet": "12142 Seventh St, Houston , Texas \u2026 1 (844) 302-3730. Home Sweet Home, an assisted living facility located in Houston, Texas. starts at a monthly rate of $2, ...",
+    "signals": [
+     "address match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.har.com/home-sweet-home-residential-care/seniorliving_101",
+    "title": "Home Sweet Home Residential Care, Houston, Texas Senior Living",
+    "snippet": "Nestled in the heart of Houston, Texas, at 12142 Seventh St, Home Sweet Home Residential Care Senior Living is a haven where seniors can enjoy their golden ...",
+    "signals": [
+     "address match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-148831",
+  "name": "All Gods People Assisted Living Home",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 11,
+  "address": "3903 Darlinghurst Dr",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77045",
+  "phone": "(713) 433-3088",
+  "search_credits": 1.8,
+  "candidates": []
+ },
+ {
+  "id": "tx-alf-148836",
+  "name": "St Dominic Village",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 48,
+  "address": "2401 Holcombe Blvd",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77021",
+  "phone": "(713) 741-8700",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.seniorresource.com/assisted_living/texas/houston/",
+    "title": "Assisted Living in Houston, TX | SeniorResource - Senior Resources",
+    "snippet": "Find Assisted Living services near you in Houston, Texas. Assisted living and memory care in Houston. A state-licensed assisted living facility in Houston.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.tnrg.net/property-type/senior-living-communities/",
+    "title": "Senior Living Communities",
+    "snippet": "The-Village-Outside-Front-Entry Senior Living Communities The Village Senior Living. Pkwy N Suite E-320, Houston, TX 77041 713.956.1000 713.856.5100",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.har.com/seniorliving/search?cid=DOMINYJ",
+    "title": "Senior Living in Texas",
+    "snippet": "Learn about affordable senior living areas in Texas. Holcombe Blvd, Houston, TX 77025. Respite/Short-term care \u2026 self-directed lives",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-308438",
+  "name": "Light Heart Memory Care",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 8,
+  "address": "910 Kingsgate Ln",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77058",
+  "phone": "(281) 282-0770",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://houstonmemorycare.com/listing_category/location/page/9/",
+    "title": "Location \u2013 Page 9 - Houston Memory Care",
+    "snippet": "Assisted living and memory care; home-like single-story design; 4.7. Both assisted living and memory care in a home-like single-story setting.",
+    "signals": [
+     "name token in domain: memory",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://seniorsplaces.com/community/kingwood-memory-and-assisted-living-houston-tx",
+    "title": "Kingwood Memory and Assisted Living",
+    "snippet": "No information is available for this page.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://zenlycare.com/memory-care/texas/houston",
+    "title": "Memory Care in Houston, TX | 15 Communities - Zenly Care",
+    "snippet": "Find the best memory care in Houston. Compare 15 communities, read reviews, and find the perfect fit.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.ltcnews.com/care/listing/80462",
+    "title": "Home Health Professionals",
+    "snippet": "Home Health Professionals in Houston, Texas. Call us at (832) 981-3681 to learn more about our in-home care services.",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-308537",
+  "name": "Joyful Homes IV LLC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 13,
+  "address": "9239 McAfee Drive",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77031",
+  "phone": "(713) 541-0503",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://joyfullivinghomecaretx.company.site/",
+    "title": "Not available",
+    "snippet": "The website is not available.",
+    "signals": [
+     "name token in domain: joyful"
+    ]
+   },
+   {
+    "url": "https://www.assistedlivingmapper.com/claim/TX_106919",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities across multiple states. Houston, TX 77019 (713) 952-7600. Start Verification Assisted Living Mapper | Senior ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://my24care.com/senior-living/assisted-living/texas/houston/9131-gianna-ct-77083-facility-39430",
+    "title": "Senior Living Directory - My 24 Care",
+    "snippet": "Find the perfect senior living community with My 24 Care. Browse assisted living, nursing homes, memory care, and more in our comprehensive senior care",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://ingeniocare.ai/provider/nursing-homes/assisted-living-facility/houston-tx/physicians-independent-living-group-home-inc/1114626108",
+    "title": "Ai Enabled Patient-Centric Digital Health Network - Ingenio Care",
+    "snippet": "Ingenio Care - Ai Enabled Patient-Centric Digital Health Network You need to enable JavaScript to run this",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-307618",
+  "name": "Genoa Assisted Living",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 10,
+  "address": "12809 Almeda Genoa Road",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77034",
+  "phone": "(346) 204-5137",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.newlifestylesdigital.com/i/1524517/40",
+    "title": "Houston - Summer/Fall 2024 - New LifeStyles",
+    "snippet": "Non-Medical Home Care providers. Nursing Homes \u2022 Home Health Services \u2022 Hospice Care \u2022 Long-Term Care Hospitals \u2022 Inpatient Rehabs",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://assistedlivinghouston.com/",
+    "title": "assistedlivinghouston.com is for sale \u2014 Get a price in 24 hours | GoDaddy",
+    "snippet": "The domain name. assistedlivinghouston.com. is for sale! Premium. Verified Domain. Contact us now. 1-855-646-1390(Toll Free in the U.S. and Canada).",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://ingeniocare.ai/provider/nursing-homes/assisted-living-facility/houston-tx/physicians-independent-living-group-home-inc/1114626108",
+    "title": "Ai Enabled Patient-Centric Digital Health Network - Ingenio Care",
+    "snippet": "Ingenio Care - Ai Enabled Patient-Centric Digital Health Network",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://genovahealth.com/genova/genova-care-management/",
+    "title": "genova-care-management",
+    "snippet": "Contact (866) 514-4764. Genova Health, LLC by Family Tree In-Home Care | Houston, Texas TX Licensed",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-312561",
+  "name": "Stonecreek of Copperfield",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 109,
+  "address": "15800 Longenbaugh Dr",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77095",
+  "phone": "(281) 247-6240",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.civitasseniorliving.com/stonecreek-of-copperfield/",
+    "title": "Assisted & Senior Living in Houston, TX: StoneCreek of Copperfield",
+    "snippet": "StoneCreek of Copperfield is located at 15800 Longenbaugh Drive in the master-planned Copperfield neighborhood. If you're familiar with Labay Middle School, the ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.whereyoulivematters.org/find-a-community/stonecreek-of-copperfield-senior-living/",
+    "title": "StoneCreek of Copperfield Senior Living | Houston, TX",
+    "snippet": "StoneCreek of Copperfield Senior Living is located at 15800 Longenbaugh Dr in Houston, TX. What types of senior living options does StoneCreek ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tx-alf-308384",
+  "name": "Proveer at Northgate",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 60,
+  "address": "2930 Cypress Grove Meadows Drive",
+  "city": "Houston",
+  "state": "TX",
+  "zip": "77014",
+  "phone": "(281) 315-1450",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.lifespanseniorresources.com/home-health-assistance-companies/Houston/9elder-help.html",
+    "title": "In Home Health Services Houston, TX - LifespanSeniorResources.com",
+    "snippet": "Find the low cost home health aide agencies near Houston, TX, Phone Number (713) 644-7391 1624.72",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://f.benlk.com/harvey-senior-homes/location/fpn-675233/",
+    "title": "mission care centers-all seasons",
+    "snippet": "MISSION CARE CENTERS-ALL. Address: 6150 S LOOP EAST HOUSTON, TX, 77087 Phone: 713) 643-2628 Medicare. This location has no known status.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.goinstacare.com/independent-living-houston",
+    "title": "Find Top Independent Living Houston | Reliable & Affordable",
+    "snippet": "Get the best and most trustworthy independent living care in Houston, TXwith GoInstaCare. We connect you with top caregivers across in Houston, TX, ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://ingeniocare.ai/provider/nursing-homes/assisted-living-facility/houston-tx/esc-ngh-lp/1114122751",
+    "title": "Ai Enabled Patient-Centric Digital Health Network - Ingenio Care",
+    "snippet": "Ingenio Care - Ai Enabled Patient-Centric Digital Health Network You need to enable JavaScript to run this",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ }
+]

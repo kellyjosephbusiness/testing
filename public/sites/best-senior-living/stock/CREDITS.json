@@ -1,0 +1,292 @@
+[
+  {
+    "file": "hero-assisted-living.jpg",
+    "slot": "Hero: assisted living",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/96vNkptUfz0",
+    "photographer": "Age Cymru",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "yes",
+    "alt": "Older adults socializing with a staff member in a bright common room"
+  },
+  {
+    "file": "hero-memory-care.jpg",
+    "slot": "Hero: memory care",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/7BXmH9YzNAI",
+    "photographer": "Land O'Lakes, Inc.",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "yes",
+    "alt": "Two older women admiring pink peonies in a sunny garden"
+  },
+  {
+    "file": "hero-nursing-home.jpg",
+    "slot": "Hero: nursing home / skilled nursing",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/dMhB7w99ju8",
+    "photographer": "Age Cymru",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "yes",
+    "alt": "Nurse in scrubs smiling with an older woman"
+  },
+  {
+    "file": "hero-in-home-care.jpg",
+    "slot": "Hero: in-home care",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/rQJ3xo-0WYE",
+    "photographer": "Centre for Ageing Better",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "yes",
+    "alt": "Woman and older man looking through a photo album on a sofa at home"
+  },
+  {
+    "file": "hero-hospice.jpg",
+    "slot": "Hero: hospice",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/R1H2Y7T7m3I",
+    "photographer": "Junior REIS",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "yes (hands only)",
+    "alt": "Older hand resting gently on another hand by a sunlit window"
+  },
+  {
+    "file": "hero-ccrc.jpg",
+    "slot": "Hero: continuing care / CCRC",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/IzIERuIwJWo",
+    "photographer": "Richard Sagredo",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "yes (from behind)",
+    "alt": "Older couple holding hands on a wooden boardwalk through greenery"
+  },
+  {
+    "file": "hero-respite-care.jpg",
+    "slot": "Hero: respite care",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/iMTRPLdReVo",
+    "photographer": "Age Cymru",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "yes",
+    "alt": "Younger woman visiting and chatting with two older women"
+  },
+  {
+    "file": "hero-independent-living.jpg",
+    "slot": "Hero: independent living",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/VpGeuzRDYAo",
+    "photographer": "Vitaly Gariev",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "yes",
+    "alt": "Older couple dancing in a bright, colorful living room"
+  },
+  {
+    "file": "card-assisted-living-1.jpg",
+    "slot": "Card fallback: assisted living",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/BnDI_MVomAI",
+    "photographer": "Clay Banks",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "no",
+    "alt": "Sunlit sunroom with a small round table, chairs and plants"
+  },
+  {
+    "file": "card-assisted-living-2.jpg",
+    "slot": "Card fallback: assisted living",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/y8j0gmhtS-4",
+    "photographer": "Clay Banks",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "no",
+    "alt": "Open dining and living area with tall windows"
+  },
+  {
+    "file": "card-memory-care-1.jpg",
+    "slot": "Card fallback: memory care",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/IZbRefLQEIM",
+    "photographer": "Wojciech Wyszkowski",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "no",
+    "alt": "Garden bench beside bright pink flowering shrubs"
+  },
+  {
+    "file": "card-memory-care-2.jpg",
+    "slot": "Card fallback: memory care",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/ZYh96OfNur8",
+    "photographer": "Asya",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "no",
+    "alt": "Gravel garden path lined with flowers and a bench"
+  },
+  {
+    "file": "card-nursing-home-1.jpg",
+    "slot": "Card fallback: nursing home",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/ljX2si20Vek",
+    "photographer": "KAUDIA ESTATE",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "no",
+    "alt": "Glass conservatory lounge with wicker armchairs overlooking a garden"
+  },
+  {
+    "file": "card-nursing-home-2.jpg",
+    "slot": "Card fallback: nursing home",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/Rx8f4nwlbd4",
+    "photographer": "Elly-Grace Rinaldis",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "no",
+    "alt": "Warm sunroom lounge with built-in seating and garden views"
+  },
+  {
+    "file": "card-in-home-care-1.jpg",
+    "slot": "Card fallback: in-home care",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/178j8tJrNlc",
+    "photographer": "todd kent",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "no",
+    "alt": "Gray shingled house with a wraparound porch and lawn"
+  },
+  {
+    "file": "card-in-home-care-2.jpg",
+    "slot": "Card fallback: in-home care",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/3wylDrjxH-E",
+    "photographer": "Patrick Perkins",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "no",
+    "alt": "Bright, lived-in living room with sofa, books and plants"
+  },
+  {
+    "file": "card-hospice-1.jpg",
+    "slot": "Card fallback: hospice",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/hult7Vyf3ZQ",
+    "photographer": "Chris Linnett",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "no",
+    "alt": "Small vase of flowers on a sunlit window sill"
+  },
+  {
+    "file": "card-hospice-2.jpg",
+    "slot": "Card fallback: hospice",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/vNecZJJQRLE",
+    "photographer": "Clay Banks",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "no",
+    "alt": "Calm living room with wood stove and windows onto trees"
+  },
+  {
+    "file": "card-ccrc-1.jpg",
+    "slot": "Card fallback: continuing care / CCRC",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/Eyk0U66VpxY",
+    "photographer": "Roger Starnes Sr",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "no",
+    "alt": "Large farmhouse with wraparound porch and flowers on a wide lawn"
+  },
+  {
+    "file": "card-ccrc-2.jpg",
+    "slot": "Card fallback: continuing care / CCRC",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/SBiVq9eWEtQ",
+    "photographer": "Mike Benna",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "no",
+    "alt": "Tree-lined walking path through a sunny park"
+  },
+  {
+    "file": "card-respite-care-1.jpg",
+    "slot": "Card fallback: respite care",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/XcVm8mn7NUM",
+    "photographer": "Francesca Tosolini",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "no",
+    "alt": "Covered front porch with wicker seating and a porch swing"
+  },
+  {
+    "file": "card-respite-care-2.jpg",
+    "slot": "Card fallback: respite care",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/lGWmTzCyEB8",
+    "photographer": "Clay Banks",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "no",
+    "alt": "Dining room with a wooden table and countryside view"
+  },
+  {
+    "file": "card-independent-living-1.jpg",
+    "slot": "Card fallback: independent living",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/4iTQFfuiFzc",
+    "photographer": "Clay Banks",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "no",
+    "alt": "Sunny living room with a large sectional sofa and fireplace"
+  },
+  {
+    "file": "card-independent-living-2.jpg",
+    "slot": "Card fallback: independent living",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/zCvlyeUfALc",
+    "photographer": "Clay Banks",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "no",
+    "alt": "Bright dining room with a round table and large windows"
+  },
+  {
+    "file": "section-family-talk.jpg",
+    "slot": "Section: family meeting / kitchen-table conversation",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/Hsqpg-3yY0g",
+    "photographer": "Jelly Marketing",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "yes",
+    "alt": "Family gathered around a dining table talking with an older man"
+  },
+  {
+    "file": "section-tour-visit.jpg",
+    "slot": "Section: tour visit",
+    "source": "Pexels",
+    "pageUrl": "https://www.pexels.com/photo/a-couple-walking-together-7224925/",
+    "photographer": "cottonbro studio",
+    "license": "Pexels License (free commercial use, no attribution required)",
+    "people": "yes",
+    "alt": "Older couple walking through a bright glass-walled hallway"
+  },
+  {
+    "file": "section-paying-for-care.jpg",
+    "slot": "Section: paying for care",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/hnRs_icKhCI",
+    "photographer": "Vitaly Gariev",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "yes",
+    "alt": "Older couple reviewing paperwork and a phone calculator at home"
+  },
+  {
+    "file": "section-moving-day.jpg",
+    "slot": "Section: moving day",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/1Duek8IiP9w",
+    "photographer": "Vitaly Gariev",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "yes",
+    "alt": "Older couple unpacking a cardboard box"
+  },
+  {
+    "file": "section-advisor-call.jpg",
+    "slot": "Section: advisor on phone/video call",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/RoGw9buwZBg",
+    "photographer": "Vitaly Gariev",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "yes",
+    "alt": "Woman with a headset smiling during a call at her laptop"
+  }
+]

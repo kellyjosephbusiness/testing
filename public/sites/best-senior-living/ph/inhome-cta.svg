@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="668" height="736" viewBox="0 0 668 736">
+  <rect width="668" height="736" fill="#fff6e9"/>
+  <g fill="none" stroke="#8a5a1f" stroke-width="10.391111111111112" stroke-linejoin="round" stroke-linecap="round" opacity=".55">
+    <path d="M240.48 342.5184 L334 275.18399999999997 L427.52 342.5184"/>
+    <path d="M266.6656 329.05152 V424.81600000000003 H401.3344 V329.05152"/>
+    <path d="M311.5552 424.81600000000003 V373.94112 H356.4448 V424.81600000000003"/>
+  </g>
+  <text x="334" y="487.424" text-anchor="middle" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="18" fill="#8a5a1f" opacity=".75">Photo · 334×368</text>
+</svg>

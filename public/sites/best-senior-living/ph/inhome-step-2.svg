@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1136" height="362" viewBox="0 0 1136 362">
+  <rect width="1136" height="362" fill="#e7f7f0"/>
+  <g fill="none" stroke="#0b663d" stroke-width="5.631111111111112" stroke-linejoin="round" stroke-linecap="round" opacity=".55">
+    <path d="M517.3199999999999 158.9456 L568 122.45599999999999 L618.68 158.9456"/>
+    <path d="M531.5103999999999 151.64767999999998 V203.544 H604.4896 V151.64767999999998"/>
+    <path d="M555.8368 203.544 V175.97408000000001 H580.1632 V203.544"/>
+  </g>
+  <text x="568" y="249.016" text-anchor="middle" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="18" fill="#0b663d" opacity=".75">Step illustration</text>
+</svg>

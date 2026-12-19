@@ -1,0 +1,9 @@
+# Only data/listings/site/*.json is read at runtime (src/lib/listings.ts).
+data/listings/raw
+data/listings/normalized
+data/listings/enrichment
+data/listings/listings.json
+docs
+.next
+node_modules
+data/listings/details-extras.json

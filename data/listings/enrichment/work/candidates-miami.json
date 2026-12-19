@@ -1,0 +1,1999 @@
+[
+ {
+  "id": "fl-alf-10129",
+  "name": "Century Assisted Living Facility, INC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 8,
+  "address": "15900 SW 72nd Ter",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33193",
+  "phone": "(786) 597-2287",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://floridacareguide.com/facility/century-assisted-living-facility-inc/",
+    "title": "Century Assisted Living Facility, Inc \u2013 Assisted Living in Miami, FL",
+    "snippet": "Place Title: Century Assisted Living Facility, Inc ; Category: Assisted Living ; Address: 15900 SW 72ND TER Miami Florida 33193-2937. United States ; Phone: (786) ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.seniorcare.com/assisted-living/fl/miami/century-assisted-living-facility/12078/",
+    "title": "Century Assisted Living Facility in Miami, FL",
+    "snippet": "Miami Assisted Living Facilities ... 15900 Sw 72 Terrace. City, Miami. State, FL. Zip, 33193. Phone, (305) 752-3064. Owner, Century Assisted Living Facility Inc.",
+    "signals": [
+     "full name in title/url",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-12889",
+  "name": "Integrity Group Home Corporation",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "15025 Monroe St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33176",
+  "phone": "(786) 205-7753",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://aldoraliving.com/facility/37532",
+    "title": "Residential Home For Adult Care I, Inc. - Aldora",
+    "snippet": "Residential Home For Adult Care I, Inc. is an assisted living community in Miami, FL, licensed for 14 residents. Find assisted living, memory care and senior ...",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-9548",
+  "name": "Marilin Adult Living Facility, INC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "7312 SW 16th St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33155",
+  "phone": "(305) 267-9614",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.bpublic.com/miami/medical-services/retirement-homes",
+    "title": "Medical Services in Miami Specializing in Retirement Homes",
+    "snippet": "Mirabelle Mirabelle offers luxury independent living, assisted living, and memory care in the heart of South Miami. Call: 786-500-5500",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://ourseniors.net/services/united-states/florida/miami/assisted-living/marisol-alf-corp/",
+    "title": "MARISOL ALF CORP MIAMI - Florida",
+    "snippet": "MARISOL ALF CORP Assisted Living in 12456 SW 9TH TER MIAMI Florida. Phone (305) 223-7246 Address 12456 SW 9TH TER, MIAMI, Florida 33184",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://ingeniocare.ai/provider/nursing-homes/assisted-living-facility/miami-fl/life-time-alf-co/1225292022",
+    "title": "Ai Enabled Patient-Centric Digital Health Network - Ingenio Care",
+    "snippet": "Ingenio Care - Ai Enabled Patient-Centric Digital Health Network You need to enable JavaScript to run this app.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.assistedlivingmapper.com/claim/FL_11967369",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities across multiple states. Filter by city, county, service type, capacity, and more. Free directory with maps and ...",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-11101",
+  "name": "Varadero Retirement Home Care, INC.",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "15359 SW 23 Lane",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33185",
+  "phone": "(786) 218-6803",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://provider.ingeniocare.ai/provider/nursing-homes/assisted-living-facility/miami-fl/dadi-corp/1225249360",
+    "title": "Ai Enabled Patient-Centric Digital Health Network - Ingenio Care",
+    "snippet": "Ingenio Care - Ai Enabled Patient-Centric Digital Health Network",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.bpublic.com/florida/miami/medical-services/retirement-homes",
+    "title": "Medical Services in Miami, Florida Specializing in Retirement Homes",
+    "snippet": "Medical Services specializing in Retirement Homes \u2026 offers luxury independent living, assisted living, and memory care in the heart of South Miami. Call: 786- ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://assistedlivingmapper.com/claim/FL_11970090",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities across multiple states. Miami, FL 33177 (786) 299-3761 \u2026 services, amenities, and pricing. Senior Housing Facility",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://aldoraliving.com/facility/35941",
+    "title": "Assisted Living Retirement Home II - Miami - Aldora",
+    "snippet": "Assisted Living Retirement Home II is an assisted living community in Miami, FL, licensed for 14 residents. See its state license, what it costs and similar\u2026",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-11552",
+  "name": "Solutions Home Care Services INC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "11935 SW 181st Terrace",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33177",
+  "phone": "(786) 718-5595",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://npidb.org/organizations/agencies/in-home-supportive-care_253z00000x/1063390375.aspx",
+    "title": "SOLVERA HOME CARE LLC; NPI #1063390375",
+    "snippet": "SOLVERA HOME CARE LLC in MIAMI, FL. Supportive Care Agency provides services in the patient?s home \u2026 1450 NW 117TH ST MIAMI, FL 33167-3224 ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://aldoraliving.com/facility/35440",
+    "title": "Alice's Home Corp \u2014 Assisted Living Home in Miami, FL - Aldora",
+    "snippet": "Alice's Home Corp is an assisted living home in Miami, FL, licensed for 6 residents. See its state license, what it costs and similar places nearby, ...",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-12611",
+  "name": "Odalys Home",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "4342 SW 129th Ave",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33175",
+  "phone": "(786) 295-6933",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.eldercaredata.com/florida/miami/odalys-home-miami-fl-11964795",
+    "title": "Odalys Home - Miami, FL | Florida Eldercare Hub",
+    "snippet": "Odalys Home is an assisted living facility in Miami, FL, licensed for 6 residents ... Odalys Home. 4342 Sw 129Th Ave, Miami, FL 33175 \u00b7 (786) 295-6933. Assisted ...",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://bestcarematch.com/browse-care-providers/?provider=fl-ahca-alf-12611",
+    "title": "Odalys Home \u2013 Assisted Living in Miami, FL - BestCareMatch",
+    "snippet": "Odalys Home is an assisted living community at 4342 SW 129th Ave, Miami, FL 33175. Source-listed phone: +17862956933 \u2026 not currently available.",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://senioridy.com/senior-communities/florida/miami/assisted-living/odalys-home/",
+    "title": "Odalys Home | Senioridy Senior Living Directory",
+    "snippet": "Odalys Home 4342 Sw 129Th Ave, Miami, Florida 33175-4020. Senior Care Levels Available Here: Assisted Living. There will be staff on site 24 hours a day, ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-8884",
+  "name": "Bird Lakes Facility Care INC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "14279 SW 52nd St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33175",
+  "phone": "(305) 553-0192",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://my24care.com/directory?stateAbbr=FL&city=Miami+Lakes&location=Miami+Lakes%2C+FL&locationType=city&facilityTypes=skilled-nursing-facility%2Crehab-facility&view=list",
+    "title": "Senior Living Directory - My 24 Care",
+    "snippet": "Find the perfect senior living community with My 24 Care. Browse assisted living, nursing homes, memory care, and more in our comprehensive senior care",
+    "signals": [
+     "partial name in title/url (50%)",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://aldoraliving.com/facility/37625",
+    "title": "Sunflower ALF LLC \u2014 Assisted Living Home in Miami Lakes, FL - Aldora",
+    "snippet": "Sunflower ALF LLC is an assisted living home in Miami Lakes, FL, licensed for 6 residents. Find assisted living, memory care and senior living near you.",
+    "signals": [
+     "partial name in title/url (50%)",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://goldencompassconcierge.com/provider/4113",
+    "title": "FAIRLAWNS ALF LLC | Assisted Living in MIAMI GARDENS, Florida",
+    "snippet": "View services, contact information, and provider details for FAIRLAWNS ALF LLC, serving seniors and families in MIAMI GARDENS, Florida.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.npiviewer.com/provider/1255257929",
+    "title": "NPIViewer - Provider NPI 1255257929",
+    "snippet": "Phone: 561-469-9479. Phone: 561-469-9479. Nursing & Custodial Care Facilities Assisted Living Facility",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-10875",
+  "name": "My Sweet Home II, INC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "214 NW 120th Ave",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33182",
+  "phone": "(786) 412-1110",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://dreamhomemiami.us/about/",
+    "title": "TOTO MAXWIN Slot Resmi RTP Gacor Angka Langsung Game Daring ...",
+    "snippet": "TOTO MAXWIN menyorot Slot Resmi. Receive up to 5% of your purchase back in points. Sorry, this product is not currently available in selected city.",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-12445",
+  "name": "Davisito'S 2 INC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "13701 SW 71st Ln",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33183",
+  "phone": "(305) 388-6879",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://provider.ingeniocare.ai/provider/nursing-homes/assisted-living-facility/miami-fl/dadi-corp/1225249360",
+    "title": "Ai Enabled Patient-Centric Digital Health Network - Ingenio Care",
+    "snippet": "You need to enable JavaScript to run this app.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://ingeniocare.ai/provider/nursing-homes/assisted-living-facility/miami-fl/life-time-alf-co/1225292022",
+    "title": "Ai Enabled Patient-Centric Digital Health Network - Ingenio Care",
+    "snippet": "You need to enable JavaScript to run this app.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.assistedlivingmapper.com/claim/FL_11967458",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities across multiple states. Filter by city, county, service type, capacity, and more. Free directory with maps and ...",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-10058",
+  "name": "Martin Residences, INC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "19940 SW 124th Ct",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33177",
+  "phone": "(786) 457-0743",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://astonmartinresidencesmiamicondos.com/aston-martin-residences-rentals-tailored-to-fit-your-lifestyle/",
+    "title": "Rent Aston Martin Residences: Experience Miami Luxury",
+    "snippet": "Aston Martin Residences offers an unparalleled rental experience, combining ultra-luxury living with the flexibility modern renters demand.",
+    "signals": [
+     "full name in title/url",
+     "name token in domain: martin",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.miamiventarenta.com/Aston-Martin-Residences/condo-A12098844.htm",
+    "title": "Alquile A12098844 Aston Martin Residences, Condo #804W Listado ...",
+    "snippet": "La unidad #804W en el edificio Aston Martin Residences en Downtown Miami, Miami, est\u00e1 listada en alquiler por US$15,500. 2 dormitorios, 2 ba\u00f1os + 1 medio ba\u00f1o.",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://christavivolo.com/contact12088706.html",
+    "title": "Request Information",
+    "snippet": "This luxurious 5 bedroom, 5.5 bathroom apartment in the iconic Aston Martin Residences in Miami offers an unparalleled living experience.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.cardosorealty.com/info/property/residential/A12088706/",
+    "title": "Undisclosed Address, Miami, FL 33131, MLS A12088706",
+    "snippet": "This luxurious 5-bedroom, 5.5 bathroom apartment in the iconic Aston Martin Residences in Miami offers an unparalleled living experience.",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-11324",
+  "name": "St. Jude Home Care, INC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "13711 SW 105 Street",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33186",
+  "phone": "(305) 380-6852",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.nationalseniorcareregistry.us/united-states/miami/senior-living/st-jude-home-care-inc",
+    "title": "ST. JUDE HOME CARE, INC - Assisted Living",
+    "snippet": "ST. JUDE HOME CARE, INC, Assisted Living in MIAMI, Florida. 1-855-260-2203. Phone Number (305) 380-6852 \u2026 13711 SW 105 STREET MIAMI, Florida, 33186 United ...",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://my24care.com/senior-living/assisted-living/florida/miami/13711-sw-105-street-33186-facility-2422",
+    "title": "St. Jude Home Care, Inc - Miami, FL - My 24 Care - Senior Living Directory",
+    "snippet": "Care, Inc 13711 Sw 105 Street, Miami, FL 33186 (305) 380-6852 6 licensed beds. Detailed pricing, full amenities, photos, and verified ratings are available on ...",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://floridacareguide.com/facility/st-jude-home-care-inc/",
+    "title": "St. Jude Home Care, Inc \u2013 Assisted Living in Miami, FL - Florida ...",
+    "snippet": "Place Title: St. Jude Home Care, Inc ; Category: Assisted Living ; Address: 13711 SW 105 STREET Miami Florida 33186. United States ; Nurse Availability (Level):.",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://seniorplacer.com/fl/miami/assisted-living/st-jude-home-care-inc",
+    "title": "ST. JUDE HOME CARE, INC",
+    "snippet": "ST. JUDE HOME CARE, INC. 13711 SW 105 STREET MIAMI, FL 33186. 6. Licensed Beds. 0. Amenities. 0. Room Types. 4. Payment Options. Facility Information ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-13774",
+  "name": "Omi Management Miami LLC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "9025 SW 166 Ave",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33196",
+  "phone": "(305) 408-0943",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://floridacareguide.com/facility/omi-management-miami-llc/",
+    "title": "Omi Management Miami LLC \u2013 Assisted Living in Miami, FL - Florida ...",
+    "snippet": "Place Title: Omi Management Miami LLC ; Category: Assisted Living ; Address: 9025 SW 166 AVE Miami Florida 33196. United States ; Phone: (305) 408-0943 ; Nurse ...",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.nationalseniorcareregistry.us/united-states/miami/senior-living/omi-management-miami-llc",
+    "title": "OMI MANAGEMENT MIAMI LLC - Assisted Living",
+    "snippet": "Contact Information. Company Name. OMI MANAGEMENT MIAMI LLC. Phone Number. See Phone Number (305) 408-0943. Location. 9025 SW 166 AVE MIAMI, Florida, 33196",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.seniorplaces.org/florida/miami/omi-management-miami",
+    "title": "Omi Management Miami | Assisted Living, Residential Care in Miami, FL",
+    "snippet": "assisted living and residential care services. Miami 9025 Southwest 166th Avenue, Miami, FL 33196. LivingStarting at$3,600 / mo Shared Rooms $3,600 / mo ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-10616",
+  "name": "La Casita Nuestra Home II",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "14909 SW 22 Street",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33185",
+  "phone": "(786) 546-2787",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://gomontivo.com/property/family-home-for-sale-9/",
+    "title": "Family home for sale",
+    "snippet": "Sale Family home for sale 3606 NW 5 Ave, Miami, FL 33127, USA $758,000 $3,690/sq. Beds: 4 Baths: 2 Garage: 1 1200 Sq Ft Single Family Home. For Sale $870,000 $ ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://aldoraliving.com/facility/36735",
+    "title": "Living Care Facility Inc \u2014 Assisted Living Home in Miami, FL - Aldora",
+    "snippet": "Living Care Facility Inc is an assisted living home in Miami, FL, licensed for 6 residents. See its state license, what it costs and similar places nearby,\u2026",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.lacasaavila.com/about",
+    "title": "https://www.lacasaavila.com/about",
+    "snippet": "No information is available for this page.",
+    "signals": []
+   },
+   {
+    "url": "https://hospitablemanagement.com/property/luxury-home-for-sale/",
+    "title": "New home for sale - Hospitable Management",
+    "snippet": "Details \u00b7 Property ID HZ34 \u00b7 Price $459,000 \u00b7 Property Size 1200 Sq Ft \u00b7 Bedrooms 4 \u00b7 Bathrooms 2 \u00b7 Garage 1 \u00b7 Garage Size 200 SqFt \u00b7 Year Built 2016.",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-8655",
+  "name": "Sweet Care Corp",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "634 SW 96 Court",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33174",
+  "phone": "(786) 558-4619",
+  "search_credits": 1.8,
+  "candidates": []
+ },
+ {
+  "id": "fl-alf-13420",
+  "name": "Tu Hogar ALF LLC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "8810 SW 21st Terr",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33165",
+  "phone": "(305) 877-8110",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://tfgfamilyhomecare.com/assisted-living/",
+    "title": "Assisted Living - TFG FAMILY HOMECARE AGENCY",
+    "snippet": "Location 500 NW 165th St 203 Miami, FL. Phone: 954-279-9387 Email: tfg@tfgfamilyhomecare.com (+91) 333 666 0021 Assisted Living \u2026 current caregiver, nurse, and ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.assistedlivingmapper.com/claim/FL_11967369",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities across multiple states. Miami, FL 33142 (305) 635-9881 \u2026 services, amenities, and pricing",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://my24care.com/directory?city=Hialeah&state=FL",
+    "title": "Senior Living Directory - My 24 Care",
+    "snippet": "Find the perfect senior living community with My 24 Care. Browse assisted living, nursing homes, memory care, and more in our comprehensive senior care ...",
+    "signals": []
+   },
+   {
+    "url": "https://hopeflorida.resources.uniteus.io/program/b173fa42-6537-471e-a30c-b0f8d1914d2e/b4bca388-ca70-49f0-ba72-7b732d9e1330?backToResults=true&locale=en",
+    "title": "Getting ready... - Hope Florida",
+    "snippet": "Get help finding housing assistance, food, and other free or reduced-cost resources in your community.",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-12534",
+  "name": "Rocios Home Forever, INC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "11751 SW 172 St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33177",
+  "phone": "(786) 209-4975",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.eldercaredata.com/florida/miami/rocios-home-forever-inc-miami",
+    "title": "Rocios Home Forever, Inc - Miami, FL | Florida Eldercare Hub",
+    "snippet": "Inc is an assisted living facility in Miami, FL, 11751 SW 172 ST, Miami, FL 33177 \u00b7 (786) 209-4975 Assisted is a for-profit assisted living ...",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.seniorcare.com/assisted-living/fl/miami/rocios-home-forever/50611/",
+    "title": "Rocios Home Forever Assisted Living in Miami, FL",
+    "snippet": "Miami-Dade. Street, 11751 Sw 172 St. City, Miami. State, FL. Zip, 33177. Phone, (305) 972-0375. Owner, Rocio's Home Forever Inc. Ownership Type, Not-For-Profit.",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://senioridy.com/senior-communities/florida/miami/assisted-living/rocios-home-forever/",
+    "title": "Rocios Home Forever | Senioridy Senior Living Directory",
+    "snippet": "Rocios Home Forever 11751 Sw 172 St, Miami, Florida 33177. Senior Care Levels Available Here: Assisted Living \u2026 site 24 hours a day, Memory Care, Independent ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-8174",
+  "name": "Finisterre ALF LLC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "4124 SW 97 Court",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33165",
+  "phone": "(305) 229-8907",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://floridacareguide.com/facility/finisterre-alf-llc/",
+    "title": "Finisterre ALF LLC \u2013 Assisted Living in Miami, FL - Florida Care Guide",
+    "snippet": "Place Title: Finisterre ALF LLC ; Category: Assisted Living ; Address: 4124 SW 97 COURT Miami Florida 33165. United States ; Phone: (305) 229-8907 ; Nurse ...",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://seniorplacer.com/fl/miami/assisted-living/finisterre-alf-llc",
+    "title": "FINISTERRE ALF LLC",
+    "snippet": "FINISTERRE ALF LLC. 4124 SW 97 COURT MIAMI, FL 33165. 6. Licensed Beds. 0. Amenities. 0. Room Types. 4. Payment Options. Facility Information. Facility Type.",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-13529",
+  "name": "Bethel ALF LLC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "15302 SW 142 Terr",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33196",
+  "phone": "(305) 964-5143",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.whereassistedliving.com/facility/ecdc797f-cc06-44a8-a101-195d2bade80d/",
+    "title": "Bethel Alf LLC \u2014 Assisted Living in Miami, FL",
+    "snippet": "License: 13529 6 beds 15302 SW 142 TERR MIAMI, FL 33196 (305) 964-5143. Premium options start at $99/mo",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-12401",
+  "name": "Villasol Group INC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "14300 SW 36th St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33175",
+  "phone": "(786) 313-3542",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.seniorcare.com/assisted-living/fl/miami/villasol-group/50710/",
+    "title": "Villasol Group Assisted Living in Miami, FL",
+    "snippet": "Miami-Dade. Street, 14300 Sw 36th St. City, Miami. State, FL. Zip, 33175. Phone, (786) 313-3542. Owner, Villasol Group Inc. Ownership Type, For-Profit. Facility ...",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://capacitytrack.com/providers/villasol-group-inc-fl",
+    "title": "Villasol Group \u2014 Assisted Living Facility in Miami-Dade County, FL",
+    "snippet": "Villasol Group. Assisted Living Facility \u00b7 Miami-Dade County. 14300 Sw 36Th St, Miami, FL 33175. (786) 313-3542. This Location. Full. Bed 1: Occupied. Bed 2: ...",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://bestcarematch.com/browse-care-providers/?provider=fl-ahca-alf-12401",
+    "title": "Villasol Group \u2013 Assisted Living in Miami, FL - BestCareMatch",
+    "snippet": "Villasol Group is an assisted living community at 14300 SW 36th St, Miami, FL. homeCall +17863133542View \u2026 is not currently available.",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://senioridy.com/senior-communities/florida/miami/assisted-living/villasol-group/",
+    "title": "Villasol Group | Senioridy Senior Living Directory",
+    "snippet": "Villasol Group 14300 Sw 36Th St, Miami, Florida 33175. Senior Care Levels Available Here: Assisted Living \u2026 staff on site 24 hours a day,",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-8549",
+  "name": "Alborada Family Home ALF LLC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "5524 SW 5 Street",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33134",
+  "phone": "(305) 261-4976",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://npidb.org/organizations/nursing_and_custodial_care/assisted-living-facility_310400000x/1053548966.aspx",
+    "title": "ALBORADA ASSISTED LIVING FACILITY; NPI #1053548966",
+    "snippet": "ALBORADA ASSISTED LIVING FACILITY in TAMPA, FL. 6006 N COOLIDGE AVENUE TAMPA, FL 33614-5502 Phone: 813-882-0098 Fax: 813-882 Entity ...",
+    "signals": [
+     "partial name in title/url (50%)"
+    ]
+   },
+   {
+    "url": "https://aldoraliving.com/facility/37452",
+    "title": "Tu Hogar ALF LLC \u2014 Assisted Living Home in Miami, FL - Aldora",
+    "snippet": "Tu Hogar ALF LLC is an assisted living home in Miami, FL, licensed for 6 residents. Find assisted living, memory care and senior living near you.",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-10018",
+  "name": "Residential Home for Adult Care I, INC.",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 14,
+  "address": "1535 NW 25 Ave",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33125",
+  "phone": "(305) 633-9106",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.assistedlivingmapper.com/claim/FL_11967753",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Home Ii Inc 2535 Nw North River Drive Miami, FL 33125 (305) 400-8572. Senior Housing Facility",
+    "signals": [
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://npino.com/home-health/1932397262-brewster-group-inc/",
+    "title": "Mgn Healthcare Services in Miami Lakes - Home Health Agency",
+    "snippet": "Mgn Healthcare Services is a home health agency in Miami Lakes, Florida. contact number is 305-770-4650. Phone (305) 770-4650 Services Offered Nursing Care, ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://npidb.org/organizations/agencies/in-home-supportive-care_253z00000x/1215398177.aspx",
+    "title": "SENIOR NANNIES HOME CARE SERVICES, LLC",
+    "snippet": "The services provided may include personal care services such as hands-on assistance with activities of daily living (ADLs), e.g., eating, bathing, dressing, ...",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-9623",
+  "name": "Isa Adult Home Care INC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "4363 SW 146th Ave",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33175",
+  "phone": "(305) 392-0354",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://floridacareguide.com/facility/isa-adult-home-care-inc/",
+    "title": "Isa Adult Home Care Inc \u2013 Assisted Living in Miami, FL",
+    "snippet": "Address: 4363 SW 146TH AVE Miami Florida 33175-6862 United States Phone: (305) 392-0354 Nurse Availability (Level): None Adult Day Care: Yes Bed",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.eldercaredata.com/florida/miami/isa-adult-home-care-inc-miami-fl-11965168",
+    "title": "Isa Adult Home Care Inc - Miami, FL | Florida Eldercare Hub",
+    "snippet": "Isa Adult Home Care Inc 4363 Sw 146Th Ave, Miami, FL 33175 \u00b7 (305) 392-0354 Assisted living Isa Adult Home Care Inc is a for-profit assisted ...",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://southern.fl.networkofcare.org/mh/services/agency.aspx?print=1&pid=isaadulthomecareinc_2_1630_1",
+    "title": "ISA ADULT HOME CARE INC - MIAMI",
+    "snippet": "A For-Profit Assisted Living Facility with 6 beds. Adult. Address 4363 SW 146TH AVE MIAMI, FL 33175-6862 Get Directions Phone (305) 392-0354",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.agingchoices.com/provider/isa-adult-home-care-inc-miami-fl/c0433aaa-dd8a-4372-93d7-e69948a4fce9",
+    "title": "Isa Adult Home Care Inc, Miami FL",
+    "snippet": "Isa Adult Home Care Inc is a home care provider in Miami, Fl that offers residents assisted living. (855) 490-0180 \u2026 4363 sw 146th Ave Miami, FL, 33175",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-13544",
+  "name": "Jnk Home Care Corp",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "3320 S.w. 88 Pl",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33165",
+  "phone": "(305) 222-8908",
+  "search_credits": 1.8,
+  "candidates": []
+ },
+ {
+  "id": "fl-alf-7956",
+  "name": "Angeles ALF INC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 12,
+  "address": "10923 SW 5th St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33174",
+  "phone": "(305) 559-7130",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://ingeniocare.ai/provider/nursing-homes/assisted-living-facility/miami-fl/life-time-alf-co/1225292022",
+    "title": "Ai Enabled Patient-Centric Digital Health Network - Ingenio Care",
+    "snippet": "Ingenio Care - Ai Enabled Patient-Centric Digital Health Network You need to enable",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.assistedlivingmapper.com/claim/FL_11969812",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities. Miami, FL 33155 (786) 353-2739 \u2026 services, amenities, and pricing \u2713Update contact info and hours of operation",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://aldoraliving.com/facility/36735",
+    "title": "Living Care Facility Inc \u2014 Assisted Living Home in Miami, FL - Aldora",
+    "snippet": "Care Facility Inc is an assisted living home in Miami, FL, licensed for 6 residents. Find assisted living, memory care and senior living near you.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://carereliability.com/facilities/provider-intelligence/?provider=64397c77-34ab-46a3-8946-9453ff6f8e2e",
+    "title": "Provider intelligence - Care Reliability Partners",
+    "snippet": "Serving Southwest Florida (866) 995-3326contact@carereliability.com",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-10378",
+  "name": "Angels Forever, INC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "7201 SW 142nd Ave",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33183",
+  "phone": "(786) 615-3530",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://southern.fl.networkofcare.org/mh/services/agency.aspx?pid=angelsforeverinc_2_1630_1",
+    "title": "ANGELS FOREVER INC - MIAMI - Southern Region, Florida",
+    "snippet": "ANGELS FOREVER INC \u00b7 Address 7201 SW 142ND AVE MIAMI, FL 33183-3157. Get Directions \u00b7 Phone (786) 615-3530.",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://seniorliving.watch/facility/FL-11966115",
+    "title": "Angels Forever, Inc in Miami, FL Inspection Reports",
+    "snippet": "Angels Forever, Inc. Assisted Living. 7201 SW 142nd Ave, Miami, FL 33183-3157. (786) 615-3530. Miami-Dade County.",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.seniorcare.com/assisted-living/fl/miami/angels-forever/11731/",
+    "title": "Angels Forever Assisted Living in Miami, FL",
+    "snippet": "Contact Information. 7201 Sw 142 Avenue Miami, FL 33183. Phone: (305) 387-3686. County: Miami-Dade. Get Pricing Information | Payment Options | Detailed ...",
+    "signals": [
+     "full name in title/url",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-9518",
+  "name": "East Gables Retirement Center",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 14,
+  "address": "3590-92 SW 16th St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33145",
+  "phone": "(305) 443-1985",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.seniorcare.com/assisted-living/fl/miami/east-gables-retirement-center/12290/",
+    "title": "East Gables Retirement Center Assisted Living in Miami, FL",
+    "snippet": "3590 Sw 16th St # 92 Miami, FL 33145-1036 Phone: (305) 443-1985 County: Miami-Dade. Phone (305) 443-1985",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://seniorsplaces.com/community/east-gables-retirement-center-miami-fl",
+    "title": "East Gables Retirement Center, Assisted Living in Miami, FL",
+    "snippet": "East Gables Retirement Center is a licensed assisted living community in Miami, Florida with 14 licensed units. 3590-92 SW 16th St, Miami, FL 33145 \u2026 is a ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-12397",
+  "name": "Am Sweet Home ALF, Corp",
+  "care_types": [
+   "Assisted living",
+   "Memory care"
+  ],
+  "capacity": 6,
+  "address": "13066 SW 187th St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33177",
+  "phone": "(305) 224-0860",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.elderlifefinancial.com/elderlife-communities/florida/miami/am-sweet-home",
+    "title": "AM Sweet Home - ElderLife Financial",
+    "snippet": "AM Sweet Home 13066 SW 187th Street, Miami , Florida (844) 302-3730 \u2026 an assisted living facility located in Miami, Florida. at a monthly rate of $2,500 to $4, ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-9607",
+  "name": "N Dream ALF LLC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "7200 SW 131 Ave",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33183",
+  "phone": "(305) 385-8380",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://provider.ingeniocare.ai/provider/nursing-homes/assisted-living-facility/miami-fl/dadi-corp/1225249360",
+    "title": "Ai Enabled Patient-Centric Digital Health Network - Ingenio Care",
+    "snippet": "Ingenio Care - Ai Enabled Patient-Centric Digital Health Network",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://ingeniocare.ai/provider/nursing-homes/assisted-living-facility/miami-fl/life-time-alf-co/1225292022",
+    "title": "Ai Enabled Patient-Centric Digital Health Network - Ingenio Care",
+    "snippet": "Ingenio Care - Ai Enabled Patient-Centric Digital Health Network",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.findabatherapy.org/provider/p/p-aba-friends-inc-miami-florida",
+    "title": "https://www.findabatherapy.org/provider/p/p-aba-fr...",
+    "snippet": "",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-11134",
+  "name": "Garden Hills Retirement Center, INC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "10337 SW 159th Ct",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33196",
+  "phone": "(786) 218-6803",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://provider.ingeniocare.ai/provider/nursing-homes/assisted-living-facility/hialeah-fl/garden-s-elderly-care/1174882641",
+    "title": "Ai Enabled Patient-Centric Digital Health Network - Ingenio Care",
+    "snippet": "Ingenio Care - Ai Enabled Patient-Centric Digital Health Network",
+    "signals": [
+     "partial name in title/url (50%)"
+    ]
+   },
+   {
+    "url": "https://www.bpublic.com/florida/miami/medical-services/retirement-homes",
+    "title": "Medical Services in Miami, Florida Specializing in Retirement Homes",
+    "snippet": "Florida Medical Services specializing in Retirement Homes \u2026 offers luxury independent living, assisted living, and memory care in the heart of South Miami. ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://assistedlivingmapper.com/claim/FL_11970090",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities across multiple states. Ct Miami, FL 33177 (786) 299-3761 \u2026 amenities, and pricing. Senior Housing Facility",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://seniorlivingselections.com/locations/",
+    "title": "Senior Living Locations | Find Care Communities Near You",
+    "snippet": "Find senior living communities in locations near you. Explore assisted living, memory care, and senior care options with expert guidance today.",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-10555",
+  "name": "Sol Assisted Living Facility II INC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "5716 SW 149 Place",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33193",
+  "phone": "(786) 290-1032",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://nursinghomenearyou.com/state/florida/miami/new-life-luxury-senior-living",
+    "title": "Application error: a client-side exception has occurred (see the ...",
+    "snippet": "Application error: a client-side exception has occurred (see the browser console for more information).",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://aldoraliving.com/facility/36308",
+    "title": "Assisted Living Community in North Miami, FL | Aldora",
+    "snippet": "First Choice Comfort Care 2 LLC is an assisted living community in North Miami, FL, licensed for 14 residents. by real bed availability, insurance and location ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://is.toponavi.com/top/assisted-living-facility/68283",
+    "title": "TOPP-100 Assisted living facility \u00e1 korti, North Miami Beach, United ...",
+    "snippet": "TOPP-100 Assisted living facility \u00e1 korti, North Miami Beach, Assisted living facility, Nursing home, Occupational therapist, Physical therapy clinic, ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://hopeflorida.resources.uniteus.io/browse-resources/assisted-living--broward-county-fl?locale=en&inputValue=assisted-living&services=03714cdb-af24-499e-afd3-e981927ee34d&addressDisplayTerm=Broward%20County",
+    "title": "Getting ready... - Hope Florida",
+    "snippet": "Get help finding housing assistance, food, and other free or reduced-cost resources in your community.",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-14125",
+  "name": "Country Walk Care, LLC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "14621 SW 143rd Place Cir",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33186",
+  "phone": null,
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://go.wellnxt.net/miami/Listing/7838",
+    "title": "WellNXT - Wellness Marketplace",
+    "snippet": "Through personalized coaching sessions, the service focuses on building unshakable confidence, enabling clients to lead effectively and live authentically. Coco ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://movementsportsmedicine.com/library_md_72/",
+    "title": "Medical Library Md 72",
+    "snippet": "Medical Library Md 72. Useful information to help you learn more about why physical therapy is a great first choice.",
+    "signals": []
+   },
+   {
+    "url": "https://www.assistedlivingmapper.com/claim/FL_11967486",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities across multiple states. Filter by city, county, service type, capacity, and more. Free directory with maps and ...",
+    "signals": []
+   },
+   {
+    "url": "https://npidb.org/organizations/nursing_and_custodial_care/assisted-living-facility_310400000x/1043667421.aspx",
+    "title": "CONTINUAL CARE FACILITY; NPI #1043667421",
+    "snippet": "A facility providing supportive services to individuals who can function independently in most areas of activity, but need assistance and/or ...",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-11020",
+  "name": "Jorge'S Home INC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "15172 SW 13th Ter",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33194",
+  "phone": "(305) 559-5369",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://on.miami/health/senior-living/jorges-home-inc/",
+    "title": "Jorge's Home Inc \u2013 15172 SW 13th Ter - On Miami",
+    "snippet": "Home \u00b7 Health \u00b7 Senior Living; Jorge's Home Inc. Senior Living. Jorge's Home Inc. 15172 SW 13th Ter, Miami, FL 33194-2570. (305) 559-5369 Directions. We do not ...",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-10840",
+  "name": "Infinity Paradise LLC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 9,
+  "address": "745 NW 102 St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33150",
+  "phone": "(305) 758-1629",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://npidb.org/organizations/nursing_and_custodial_care/assisted-living-facility_310400000x/1356936355.aspx",
+    "title": "INFINITY PARADISE LLC; NPI #1356936355",
+    "snippet": "Contact Information. INFINITY PARADISE LLC. 745 NW 102ND ST MIAMI, FL 33150-1338. Phone: 305-758-1629. Fax: 305-758-1958",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://bestcarematch.com/browse-care-providers/?provider=fl-ahca-alf-10840",
+    "title": "Infinity Paradise \u2013 Assisted Living in Miami, FL - BestCareMatch",
+    "snippet": "Infinity Paradise is an assisted living community at 745 NW 102 St, Miami, FL. See the phone and map, and join BestCareMatch free to save ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-10054",
+  "name": "Bella Luna Retirement Home II INC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "11511 SW 128th St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33176",
+  "phone": "(786) 525-7466",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.bpublic.com/miami/medical-services/retirement-homes",
+    "title": "Medical Services in Miami Specializing in Retirement Homes",
+    "snippet": "Miami Medical Services specializing in Retirement Homes \u2026 offers luxury independent living, assisted living, and memory care in the heart of South Miami. Call: ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.assistedlivingmapper.com/claim/FL_11967485",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities across multiple states. Miami, FL 33126 (786) 534-7845 \u2026 amenities, and pricing",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://my24care.com/senior-living/assisted-living/fl/miami-lakes/14158-nw-88th-pl-330187358-facility-1668",
+    "title": "Senior Living Directory - My 24 Care",
+    "snippet": "Find the perfect senior living community with My 24 Care. Browse assisted living, nursing homes, memory care, and more in our comprehensive senior care",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-10462",
+  "name": "Katia'S Loving Home INC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "5130 SW 96th Ave",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33165",
+  "phone": "(305) 598-6632",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://provider.ingeniocare.ai/provider/nursing-homes/assisted-living-facility/miami-fl/a-loving-home-enterprises-inc/1023214079",
+    "title": "Ai Enabled Patient-Centric Digital Health Network - Ingenio Care",
+    "snippet": "You need to enable JavaScript to run this app.",
+    "signals": [
+     "partial name in title/url (50%)",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://aldoraliving.com/facility/36695",
+    "title": "Lili's Home Care Corp \u2014 Assisted Living Home in Miami, FL - Aldora",
+    "snippet": "Lili's Home Care Corp is an assisted living home in Miami, FL, licensed for 6 residents. See its state license, what it costs and similar places nearby, free\u2026",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.assistedlivingmapper.com/claim/FL_11965359",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities across multiple states. Filter by city, county, service type, capacity, and more. Free directory with maps and ...",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-13209",
+  "name": "Blessing Time ALF, INC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "11461 SW 214 St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33189",
+  "phone": "(786) 728-3122",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.assistedlivingcenter.com/facilities/fl/miami/blessing-time-alf-33189/",
+    "title": "Blessing Time ALF - Miami",
+    "snippet": "Blessing Time ALF offers senior living & care in Miami, FL. Compare ... 11461 SW 214th St, Miami, FL 33189. Pricing & Availability. (800) 755-1458 ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://senioridy.com/senior-communities/florida/miami/assisted-living/blessing-time-assisted-living/",
+    "title": "Blessing Time Assisted Living - Senior Communities",
+    "snippet": "Blessing Time Assisted Living. 11461 Sw 214 St, Miami, Florida 33189. Compare ... Candidates for Assisted Living usually need assistance in performing one or more ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.eldercaredata.com/florida/miami/blessing-time-alf-inc-miami",
+    "title": "Blessing Time ALF, Inc - Miami, FL | Florida Eldercare Hub",
+    "snippet": "Blessing Time ALF, Inc is a for-profit assisted living facility in Miami, FL, licensed for 6 residents. Florida AHCA records show 3 substantiated complaints ...",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-11097",
+  "name": "The Place ALF LLC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "2291 SW 100th Ave",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33165",
+  "phone": "(305) 613-3625",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.nationalseniorcareregistry.us/united-states/miami/senior-living/the-place-alf-llc",
+    "title": "The Place ALF LLC - Assisted Living - Senior Care",
+    "snippet": "ALF LLC, Assisted Living in Miami, Florida. See Phone Number (305) 613-3625 \u2026 2291 SW 100th Ave Miami, Florida, 33165 United States. We connect families with ...",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.eldercaredata.com/florida/miami/the-place-alf-llc-miami-fl-11967004",
+    "title": "The Place ALF LLC - Miami, FL | Florida Eldercare Hub",
+    "snippet": "The Place ALF LLC is an assisted living facility in Miami, FL, 2291 Sw 100Th Ave, Miami, FL 33165 \u00b7 (305) 613-3625 Assisted living is a for- ...",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://ourseniors.net/services/united-states/florida/miami/assisted-living/the-place-alf-llc/",
+    "title": "THE PLACE ALF LLC MIAMI - Florida",
+    "snippet": "Phone (786) 542-5317 Address 2291 SW 100TH AVE, MIAMI, Florida 33165 \u2026 personalized assistance for seniors needing support with daily activities. (386) 516-3969",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://bestcarematch.com/browse-care-providers/?provider=fl-ahca-alf-11097",
+    "title": "The Place ALF \u2013 Assisted Living in Miami, FL - BestCareMatch",
+    "snippet": "The Place ALF is an assisted living community at 2291 SW 100th Ave, Miami, FL. See the phone and map, and join BestCareMatch free to save ...",
+    "signals": [
+     "full name in title/url",
+     "address match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-10910",
+  "name": "Brightview Residence, LLC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "13801 SW 46th Ln",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33175",
+  "phone": "(305) 225-8841",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.carexroads.com/florida/north-miami",
+    "title": "Senior Care Providers in North Miami, Florida",
+    "snippet": "Compare senior care providers in North Miami, Florida: in-home care, medical transportation, assisted living and more.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.bpublic.com/florida/miami/retirement-homes",
+    "title": "Find & Compare Retirement Homes Professionals in Miami, Florida",
+    "snippet": "Search our Miami, Florida Retirement Homes database and connect with the best Retirement Homes Professionals and other Professional Professionals in Miami, ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://assistedlivingmapper.com/claim/FL_11967798",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities across multiple states. Miami, FL 33144 (786) 747-4937 \u2026 amenities, and pricing. Senior Housing Facility",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://npidb.org/organizations/agencies/home-health_251e00000x/1265123681.aspx",
+    "title": "BRIGHT SKIES LLC; NPI #1265123681",
+    "snippet": "BRIGHT SKIES LLC. 9010 SW 137TH AVE STE 211. MIAMI, FL 33186-1438. Phone: 305-735-2659. Fax: 305-254-4157. Website: ...",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-8807",
+  "name": "Legacy ALF LLC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "13232 NW 9 Lane",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33182",
+  "phone": "(786) 558-4513",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://ingeniocare.ai/provider/nursing-homes/assisted-living-facility/miami-fl/life-time-alf-co/1225292022",
+    "title": "Ai Enabled Patient-Centric Digital Health Network - Ingenio Care",
+    "snippet": "Ingenio Care - Ai Enabled Patient-Centric Digital Health Network",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://socalseniorcare.com/florida/assisted-living/1226",
+    "title": "Find Residential Care Facilities in California - SoCal Senior Care",
+    "snippet": "Browse licensed Residential Care Facilities for the Elderly (RCFE) across Southern California. MIAMI, FL, 33173-4012 Florida. Phone (305) 596-3824",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://assistedlivingmapper.com/claim/FL_11970090",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities across multiple states. Filter by city, county, service type, capacity, and more. Miami, FL 33177 (786) 299-3761",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://is.toponavi.com/top/assisted-living-facility/68283",
+    "title": "TOPP-100 Assisted living facility \u00e1 korti, North Miami Beach, United ...",
+    "snippet": "122nd Terrace \ud83d\udccd 17 km Adult day care center, Assisted living facility, Elder law attorney, Home health care service, Hospice, Retirement community, Retirement ...",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-11695",
+  "name": "Mi Casa ALF 1, LLC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "8610 SW 97 Road",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33173",
+  "phone": "(786) 615-9435",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://ingeniocare.ai/provider/nursing-homes/assisted-living-facility/miami-fl/life-time-alf-co/1225292022",
+    "title": "Ai Enabled Patient-Centric Digital Health Network - Ingenio Care",
+    "snippet": "Ingenio Care - Ai Enabled Patient-Centric Digital Health Network",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.assistedlivingmapper.com/claim/FL_11967096",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities across multiple states. Miami, FL 33185 (305) 922-8625 \u2026 services, amenities, and pricing",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-5165",
+  "name": "Primavera ALF LLC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 12,
+  "address": "5301 SW 116 Avenue",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33165",
+  "phone": "(786) 558-4619",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.assistedlivingmapper.com/claim/FL_11965865",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities \u30fb 5925 Sw 117 Avenue Miami, FL 33183 (305) 761-2194 \u30fb services, amenities, and pricing. Senior Housing Facility",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-13405",
+  "name": "Clarys #2 Corp",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "7760 SW 29 St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33155",
+  "phone": "(786) 502-2102",
+  "search_credits": 1.8,
+  "candidates": []
+ },
+ {
+  "id": "fl-alf-11907",
+  "name": "Mgr Home #2 INC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "13620 SW 119th St",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33186",
+  "phone": "(786) 502-3152",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.assistedlivingmapper.com/claim/FL_11966237",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities across multiple states. Miami, FL 33183 (786) 315-7320 \u2026 services, amenities, and pricing \u2713Update contact info ...",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://ingeniocare.ai/provider/nursing-homes/assisted-living-facility/miami-fl/jr-family-care-inc/1104022052",
+    "title": "Ai Enabled Patient-Centric Digital Health Network - Ingenio Care",
+    "snippet": "Ingenio Care - Ai Enabled Patient-Centric Digital Health Network You need to enable",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://aldoraliving.com/facility/35941",
+    "title": "Assisted Living Retirement Home II - Miami - Aldora",
+    "snippet": "Home II is an assisted living community in Miami, FL, licensed for 14 residents. Find assisted living, memory care and senior living near you.",
+    "signals": [
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-13532",
+  "name": "Lazos De Amor LLC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "17810 SW 137 Court",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33177",
+  "phone": "(786) 227-6963",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www.nationalseniorcareregistry.us/united-states/miami/senior-living/lazos-de-amor-llc",
+    "title": "LAZOS DE AMOR LLC - Assisted Living - Senior Care",
+    "snippet": "DE AMOR LLC, Assisted Living in MIAMI, Florida. Phone Number (786) 227-6963 \u2026 17810 SW 137 COURT MIAMI, Florida, 33177 United States. Contact Us 855.260.2203",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.eldercaredata.com/florida/miami/lazos-de-amor-llc-miami",
+    "title": "Lazos De Amor LLC - Miami, FL | Florida Eldercare Hub",
+    "snippet": "Lazos De Amor LLC is an assisted living facility in Miami, FL, 17810 SW 137 COURT, Miami, FL 33177 \u00b7 (786) 227-6963 Assisted a for-profit assisted living ...",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://npidb.org/organizations/nursing_and_custodial_care/assisted-living-facility_310400000x/1346844057.aspx",
+    "title": "LAZOS DE AMOR LLC; NPI #1346844057",
+    "snippet": "LAZOS DE AMOR LLC 17810 SW 137TH CT MIAMI, FL 33177-6400 Phone: 786-227-6963 Fax: 786-227-6963. Type Assisted Living Facility 310400000X",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://npino.com/assisted-living/1346844057-lazos-de-amor-llc/",
+    "title": "Lazos De Amor Llc in Miami - Assisted Living Facility - NPINo.com",
+    "snippet": "The current location address for Lazos De Amor Llc is 17810 Sw 137th Ct, , Miami, Florida and the contact number is 786-227-6963 and fax number is 786-227-6963.",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-14136",
+  "name": "Aurora Palace ALF Corp.",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "873 NW 136 Ave",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33182",
+  "phone": "(786) 254-7246",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://ingeniocare.ai/provider/nursing-homes/assisted-living-facility/miami-fl/life-time-alf-co/1225292022",
+    "title": "Ai Enabled Patient-Centric Digital Health Network - Ingenio Care",
+    "snippet": "Ingenio Care - Ai Enabled Patient-Centric Digital Health Network",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://aldoraliving.com/facility/36940",
+    "title": "ALF Sweet Home, LLC \u2014 Assisted Living Home in Miami, FL - Aldora",
+    "snippet": "ALF Sweet Home, LLC is an assisted living home in Miami, FL, licensed for 6 residents. living, memory care and senior living near you.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.assistedlivingmapper.com/claim/FL_11968821",
+    "title": "Senior Housing Facility Directory",
+    "snippet": "Search and compare assisted living facilities across multiple states. Filter by city, county, service type, capacity, and more. Free directory with maps and ...",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-10120",
+  "name": "M.d. Retirement Home INC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "13920 SW 71st Ln",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33183",
+  "phone": "(305) 386-4259",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://goldencompassconcierge.com/provider/3298",
+    "title": "Assisted Living in MIAMI, Florida - Golden Compass Concierge",
+    "snippet": "Golden Compass Concierge helps Florida families compare assisted living communities, understand Medicaid eligibility, and make informed senior care decisions.",
+    "signals": [
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://careeven.com/single-location/md/",
+    "title": "MD",
+    "snippet": "(301) 644-5600 Popular. Call (866) 346 2290 CareEven CareEven helps families find senior care across all 50 states, 346 2290 Altamonte Springs, FL",
+    "signals": []
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-10954",
+  "name": "Margreg Facilities, Corp",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "12412 SW 213 Terrace",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33177",
+  "phone": "(305) 259-8756",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://www3.propertyshark.com/mason/Property/27699889/12412-SW-213-Ter-Miami-FL-33177/",
+    "title": "12412 SW 213th Ter, Miami, FL 33177 - Owner, Sales, Taxes",
+    "snippet": "Single Family at 12412 Southwest 213th Terrace, South Gate - Jesslyn, built in 2006, market value $458K. View owner info, title documents, sales history, ...",
+    "signals": [
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-11935",
+  "name": "Machin 2 ALF, INC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "15863 SW 150th Ter",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33196",
+  "phone": "(786) 732-0523",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://assistedlivingmapper.com/florida/miami/machin-2-alf-inc",
+    "title": "Machin 2 Alf, Inc | Assisted Living Facility in Miami, FL",
+    "snippet": "Location. 15863 Sw 150th Ter. Miami, FL 33196. Miami-dade County. Get Directions. Contact. Phone(786) 732-0523. Capacity. Total Licensed ...",
+    "signals": [
+     "full name in title/url",
+     "phone match",
+     "address match",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://www.seniorcare.com/assisted-living/fl/miami/machin-ii-alf/50467/",
+    "title": "Machin II Alf - Miami Assisted Living Facilities",
+    "snippet": "Assisted Living Facility. County, Miami-Dade. Street, 15863 Sw 150 Terrace. City, Miami. State, FL. Zip, 33196. Phone, (305) 235-6694. Owner, Machin II Alf Inc.",
+    "signals": [
+     "full name in title/url",
+     "zip match",
+     "city in snippet"
+    ]
+   },
+   {
+    "url": "https://senioridy.com/senior-communities/florida/miami/assisted-living/machin-2-assisted-living/",
+    "title": "Machin 2 Assisted Living - Senior Communities",
+    "snippet": "Assisted Living facilities will provide a number of services including help with bathing and dressing, meal preparation, housekeeping and laundry, and ...",
+    "signals": [
+     "full name in title/url",
+     "city in snippet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-5235",
+  "name": "Sunset Loving Care, INC.",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "9740 SW 77 Terrace",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33173",
+  "phone": "(305) 279-7421",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://inlovingcare.com/",
+    "title": "InLovingCare.com is for sale - Premium Domain",
+    "snippet": "InLovingCare.com is more than just a domain name; it's an assurance of compassionate care and attention. The emotional connection this domain creates sets it ...",
+    "signals": [
+     "name token in domain: loving"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fl-alf-13872",
+  "name": "Julie Home Care, LLC",
+  "care_types": [
+   "Assisted living"
+  ],
+  "capacity": 6,
+  "address": "3435 SW 108th Ct",
+  "city": "Miami",
+  "state": "FL",
+  "zip": "33165",
+  "phone": "(786) 277-4481",
+  "search_credits": 1.8,
+  "candidates": [
+   {
+    "url": "https://npidb.org/doctors/physician_assistants/family_363lf0000x/1811265788.aspx",
+    "title": "JULIE IGILAR, ARNP, Family TAMPA, FL - NPI 1811265788",
+    "snippet": "Family Physician Assistants. JULIE IGILAR, ARNP, Family TAMPA, FL. PARK DR STE 120 TAMPA, FL 33647-3083 Phone: 813-528-8241. Nurse Practitioner ...",
+    "signals": [
+     "full name in title/url"
+    ]
+   },
+   {
+    "url": "https://www.fastbackgroundcheck.com/people/julie-kociuba/id/f3181776260849792806",
+    "title": "Julie Martinez in North Bay Village, FL (age 74) 305-528-3116 | FREE Public ...",
+    "snippet": "Julie B Martinez lives in North Bay Village FL and is 74 years old. We found 6 addresses, 13 phones and 6 emails associated with Julie Martinez.",
+    "signals": [
+     "full name in title/url"
+    ]
+   }
+  ]
+ }
+]

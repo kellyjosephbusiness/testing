@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="700" viewBox="0 0 880 700">
+  <rect width="880" height="700" fill="#e8f3ff"/>
+  <g fill="none" stroke="#0a3866" stroke-width="10.888888888888891" stroke-linejoin="round" stroke-linecap="round" opacity=".55">
+    <path d="M342 324.15999999999997 L440 253.59999999999997 L538 324.15999999999997"/>
+    <path d="M369.44 310.048 V410.4 H510.56000000000006 V310.048"/>
+    <path d="M416.48 410.4 V357.08799999999997 H463.52 V410.4"/>
+  </g>
+  <text x="440" y="474.8" text-anchor="middle" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="18" fill="#0a3866" opacity=".75">Illustration · 440×350</text>
+</svg>
