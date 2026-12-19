@@ -1,15 +1,32 @@
 import Image from "next/image";
 import { ArrowRight, BadgeCheck, CalendarCheck, Check, ClipboardList, Database, HandHeart, Heart, Info, MessageSquare, Scale, Search } from "lucide-react";
 import { guideBySlug } from "@/content/guides";
-import { careSummary, searchNear, STATES, stateSlug } from "@/lib/listings";
+import type { Metadata } from "next";
+import { careSummary, citiesInState, citySlug, searchNear, STATES } from "@/lib/listings";
+import { breadcrumbLd, faqLd, itemListLd, pageMetadata } from "@/lib/seo";
 import { careTypeBySlug, type CareTypeInfo } from "./care-types";
-import { articleHref, careIllustration, cities, cityPath, DEFAULT_ZIP, images, routes, stock } from "./data";
+import { articleHref, careIllustration, cities, DEFAULT_ZIP, images, routes, stock } from "./data";
 import { LinkGrid } from "./directory";
 import { FaqSection } from "./faq";
-import { Breadcrumb, Footer } from "./footer";
-import { Header } from "./header";
+import { Breadcrumb } from "./footer";
 import { ProvidersSection } from "./providers";
 import { HeroSearchForm } from "./search-form";
+import { AdviceCta, CarePills, PageShell } from "./templates/blocks";
+import { placePath } from "./templates/urls";
+
+/** Metadata for a care-type route file: `export const metadata = careTypeMetadata("memory-care")`. */
+export function careTypeMetadata(slug: string): Metadata {
+  const info = careTypeBySlug.get(slug);
+  if (!info) throw new Error(`Unknown care type: ${slug}`);
+  return pageMetadata({ title: info.metaTitle ?? `Find ${info.title.toLowerCase()}`, description: info.lede, path: `/${info.slug}`, image: careHeroPhoto[info.care] });
+}
+
+/** "Denver, CO" → /colorado/denver (with the care type), when we have listings there. */
+function cityLink(cityState: string, care: CareTypeInfo) {
+  const [city, code] = cityState.split(",").map((x) => x.trim());
+  const c = citiesInState(code).find((x) => x.slug === citySlug(city));
+  return c ? placePath({ state: code, city: c.slug, care: c.care.get(care.care) ? care.slug : undefined }) : null;
+}
 
 const relatedLink = (slug: string) => {
   const c = careTypeBySlug.get(slug);
@@ -56,7 +73,10 @@ const steps = [
   { icon: CalendarCheck, title: "Tour and ask questions", text: "Request a tour or pricing, and bring our checklist of questions." },
 ];
 
-export function CareTypePage({ info }: { info: CareTypeInfo }) {
+/** The care-type template. Content comes from care-types.ts; route files only pick the slug. */
+export function CareTypePage({ slug }: { slug: string }) {
+  const info: CareTypeInfo | undefined = careTypeBySlug.get(slug);
+  if (!info) throw new Error(`Unknown care type: ${slug}`);
   const { total, rated, byState } = careSummary(info.care);
   const nearby = total ? searchNear({ zip: DEFAULT_ZIP, care: info.care, limit: 9, radiusMi: 50 }).listings : [];
   const careQ = `care=${encodeURIComponent(info.care).replace(/%20/g, "+")}`;
@@ -66,11 +86,20 @@ export function CareTypePage({ info }: { info: CareTypeInfo }) {
   const stateLinks = Object.entries(STATES)
     .filter(([code]) => byState.get(code))
     .sort((a, b) => a[1].localeCompare(b[1]))
-    .map(([code, name]) => ({ label: `${name} (${byState.get(code)!.toLocaleString()})`, href: `/${stateSlug(code)}?${careQ}` }));
+    .map(([code, name]) => ({ label: `${name} (${byState.get(code)!.toLocaleString()})`, href: placePath({ state: code, care: info.slug }) }));
+  const cityLinks = cities.flatMap((c) => {
+    const href = cityLink(c, info);
+    return href ? [{ label: c, href }] : [];
+  });
+  const crumbs = [{ label: "Home", href: routes.home }, { label: "Care types", href: routes.allCareTypes }, { label: info.title }];
+  const jsonLd = [
+    breadcrumbLd([...crumbs.slice(0, -1), { label: info.title, href: `/${info.slug}` }]),
+    ...(nearby.length ? [itemListLd({ name: `${info.title} near Santa Monica, CA`, items: nearby.map((l) => ({ name: l.name, href: `${routes.communities}/${l.slug}` })) })] : []),
+    faqLd(info.faqs),
+  ];
 
   return (
-    <div className="bg-white font-body text-bs-text">
-      <Header cta={{ label: "Find care", href: routes.search }} />
+    <PageShell jsonLd={jsonLd}>
       <main>
         {/* Hero: full-bleed photo when we have one, otherwise the soft brand background with the illustration. */}
         <section className="relative overflow-hidden bg-bs-hero">
@@ -82,7 +111,7 @@ export function CareTypePage({ info }: { info: CareTypeInfo }) {
           )}
           <div className={`${container} relative flex min-h-[440px] items-center justify-between gap-12 py-12 desktop:min-h-[520px] desktop:py-16`}>
             <div className="flex w-full max-w-[640px] flex-col gap-6">
-              <Breadcrumb items={[{ label: "Home", href: routes.home }, { label: "Care types", href: routes.allCareTypes }, { label: info.title }]} />
+              <Breadcrumb items={crumbs} />
               <div className="flex flex-col gap-3">
                 <h1 className="font-display text-[38px] leading-[46px] tracking-[-0.02em] tablet:text-[52px] tablet:leading-[60px]">{total > 0 ? `${info.title} near you` : info.title}</h1>
                 <p className="text-[18px] leading-7 text-bs-muted">{info.lede}</p>
@@ -128,19 +157,7 @@ export function CareTypePage({ info }: { info: CareTypeInfo }) {
           />
         )}
 
-        {/* Fit CTA band */}
-        <div className={`${container} pt-12`}>
-          <div className="flex flex-col items-start justify-between gap-4 overflow-hidden rounded-[16px] bg-bs-accent-bg p-6 tablet:flex-row tablet:items-center tablet:p-8">
-            <Image src={stock("section-advisor-call")} alt="" width={120} height={120} className="hidden size-[96px] shrink-0 rounded-full object-cover tablet:block" />
-            <div className="flex flex-1 flex-col gap-1">
-              <h2 className="font-display text-[22px] leading-7 tracking-[-0.02em]">Get help finding the right fit</h2>
-              <p className="text-[16px] leading-6 text-bs-muted">Tell us what matters most and a care advisor will suggest places to start. Free for families.</p>
-            </div>
-            <a href={`${routes.request}?type=advice`} className="shrink-0 rounded-full bg-bs-dark px-5 py-3 text-[15px] font-medium text-white hover:bg-black">
-              Get free advice
-            </a>
-          </div>
-        </div>
+        <AdviceCta className={`${container} pt-12`} />
 
         <div className={`${container} flex flex-col gap-20 pb-20 pt-16`}>
           {/* What is + how families pay */}
@@ -307,31 +324,13 @@ export function CareTypePage({ info }: { info: CareTypeInfo }) {
           </section>
 
           {stateLinks.length > 0 && <LinkGrid title={`Browse ${lower} by state`} sub="Counts come from state licensing and Medicare records." links={stateLinks} />}
-          {total > 0 && <LinkGrid title={`Browse ${lower} by city`} sub="The cities families search for most." links={cities.map((c) => ({ label: c, href: cityPath(c, info.care) }))} />}
+          {total > 0 && <LinkGrid title={`Browse ${lower} by city`} sub="The cities families search for most." links={cityLinks} />}
 
-          <section className="flex flex-col gap-4">
-            <h2 className="font-display text-[24px] leading-7 tracking-[-0.02em]">Compare other types of care</h2>
-            <ul className="flex flex-wrap gap-2">
-              {info.related.map(relatedLink).filter((r) => r !== undefined).map((r) => (
-                <li key={r.href}>
-                  <a href={r.href} className="flex items-center gap-2 rounded-full border border-bs-card-border py-1.5 pl-1.5 pr-4 text-[15px] font-medium hover:bg-bs-subtle">
-                    {careIllustration[r.care] && <Image src={careIllustration[r.care]} alt="" width={32} height={32} className="size-8 rounded-full object-cover" />}
-                    {r.title}
-                  </a>
-                </li>
-              ))}
-              <li>
-                <a href={routes.allCareTypes} className="flex h-11 items-center rounded-full px-4 text-[15px] underline">
-                  All care types
-                </a>
-              </li>
-            </ul>
-          </section>
+          <CarePills title="Compare other types of care" links={info.related.map(relatedLink).filter((r) => r !== undefined)} allHref={routes.allCareTypes} />
 
           <FaqSection faqs={info.faqs} image={images.faq} />
         </div>
       </main>
-      <Footer />
-    </div>
+    </PageShell>
   );
 }

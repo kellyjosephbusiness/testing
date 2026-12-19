@@ -425,3 +425,107 @@ export function searchByName({ q, state, limit = 20, offset = 0 }: { q: string; 
   scored.sort((a, b) => a.s - b.s || (b.r.r ?? -1) - (a.r.r ?? -1) || a.r.n.localeCompare(b.r.n));
   return { listings: scored.slice(offset, offset + limit).map(({ r }) => toListing(r)), total: scored.length };
 }
+
+// ---------------------------------------------------------------- places (page templates, sitemap)
+
+/** Every listing slug, for the XML sitemap. */
+export function listingSlugs(): string[] {
+  return load().list.map((r) => r.s);
+}
+
+/** URL slug for a city. Spelling variants in the records ("St. Augustine", "Saint Augustine") share one slug. */
+export const citySlug = (city: string) =>
+  city
+    .toLowerCase()
+    .replace(/^st\.?\s+/, "saint ")
+    .replace(/['’.,]/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+
+export type PlaceCity = {
+  slug: string;
+  /** The most common spelling in the records. */
+  name: string;
+  /** Every spelling that maps to this slug. */
+  names: string[];
+  total: number;
+  rated: number;
+  /** Listings per care type. */
+  care: Map<string, number>;
+  /** The most common ZIP code, used to find nearby options when a city has few listings. */
+  zip: string;
+};
+
+let places: { list: Raw[]; byState: Map<string, PlaceCity[]> } | null = null;
+
+/** Cities in every state, grouped by URL slug, most listings first. Built once per index load. */
+function placeIndex() {
+  const { list } = load();
+  if (places && places.list === list) return places.byState;
+  type Acc = { names: Map<string, number>; zips: Map<string, number>; total: number; rated: number; care: Map<string, number> };
+  const acc = new Map<string, Map<string, Acc>>();
+  for (const r of list) {
+    const slug = citySlug(r.ci);
+    if (!slug) continue;
+    let state = acc.get(r.st);
+    if (!state) acc.set(r.st, (state = new Map()));
+    let a = state.get(slug);
+    if (!a) state.set(slug, (a = { names: new Map(), zips: new Map(), total: 0, rated: 0, care: new Map() }));
+    a.total++;
+    if (r.r !== null) a.rated++;
+    a.names.set(r.ci, (a.names.get(r.ci) ?? 0) + 1);
+    a.zips.set(r.z, (a.zips.get(r.z) ?? 0) + 1);
+    for (const c of r.c) a.care.set(c, (a.care.get(c) ?? 0) + 1);
+  }
+  const top = (m: Map<string, number>) => [...m.entries()].sort((x, y) => y[1] - x[1])[0][0];
+  const byState = new Map<string, PlaceCity[]>();
+  for (const [st, cities] of acc) {
+    byState.set(
+      st,
+      [...cities.entries()]
+        .map(([slug, a]) => ({ slug, name: top(a.names), names: [...a.names.keys()], total: a.total, rated: a.rated, care: a.care, zip: top(a.zips) }))
+        .sort((x, y) => y.total - x.total || x.name.localeCompare(y.name)),
+    );
+  }
+  places = { list, byState };
+  return byState;
+}
+
+/** Cities in one state (by state code), most listings first. */
+export function citiesInState(state: string): PlaceCity[] {
+  return placeIndex().get(state) ?? [];
+}
+
+/** Like listingsInState, but a city can match several spellings, and the result also counts rated listings. */
+export function listingsInPlace({
+  state,
+  cities,
+  care,
+  sort = "relevance",
+  limit = 20,
+  offset = 0,
+}: {
+  state: string;
+  cities?: string[];
+  care?: string;
+  sort?: StateSort;
+  limit?: number;
+  offset?: number;
+}) {
+  const { list } = load();
+  const names = cities?.length ? new Set(cities) : null;
+  const pool = list.filter((r) => r.st === state && (!care || r.c.includes(care)) && (!names || names.has(r.ci)));
+  const score = (r: Raw) => (r.x ? 10 : 0) + (r.r ?? 2.5) + Math.min(r.cap ?? 0, 200) / 100 + (r.w ? 1 : 0);
+  const by: Record<StateSort, (a: Raw, b: Raw) => number> = {
+    relevance: (a, b) => score(b) - score(a),
+    rating: (a, b) => (b.r ?? -1) - (a.r ?? -1),
+    name: (a, b) => a.n.localeCompare(b.n),
+    size: (a, b) => (b.cap ?? -1) - (a.cap ?? -1),
+  };
+  const sorted = [...pool].sort(by[sort]);
+  return {
+    listings: sorted.slice(offset, offset + limit).map((r) => toListing(r)),
+    total: pool.length,
+    rated: pool.filter((r) => r.r !== null).length,
+  };
+}

@@ -2,6 +2,7 @@
 
 import { redirect } from "next/navigation";
 import { getListing } from "@/lib/listings";
+import { checkSlot, longDay, visitLabel } from "@/components/sites/best-senior-living/listing/booking-rules";
 
 export type LeadKind = "tour" | "info" | "advice" | "claim" | "contact";
 export type LeadState = { errors: Partial<Record<string, string>>; values: Record<string, string> };
@@ -24,7 +25,7 @@ const str = (f: FormData, k: string) => String(f.get(k) ?? "").trim().slice(0, 2
 export async function submitLead(_prev: LeadState, form: FormData): Promise<LeadState> {
   const kind = (KINDS.includes(str(form, "kind") as LeadKind) ? str(form, "kind") : "contact") as LeadKind;
   const values: Record<string, string> = {};
-  for (const k of ["name", "email", "phone", "relationship", "timing", "care", "date", "message", "role", "community", "listing"]) {
+  for (const k of ["name", "email", "phone", "relationship", "timing", "care", "date", "message", "role", "community", "listing", "visit", "slot"]) {
     values[k] = str(form, k);
   }
   // Bots fill the hidden field; pretend it worked.
@@ -38,6 +39,13 @@ export async function submitLead(_prev: LeadState, form: FormData): Promise<Lead
   if ((kind === "tour" || kind === "advice" || kind === "claim") && !values.phone) errors.phone = "Enter a phone number so we can reach you.";
   if (kind === "claim" && !values.community) errors.community = "Enter the community’s name.";
   if (kind === "contact" && values.message.length < 5) errors.message = "Tell us how we can help.";
+  // Visit requests from the listing page's booking widget carry a visit type, a day and a time window.
+  const booked = kind === "tour" && Boolean(values.visit || values.slot);
+  if (booked) {
+    if (!visitLabel(values.visit)) errors.visit = "Choose how you’d like to visit.";
+    const slotError = checkSlot(values.date, values.slot, new Date());
+    if (slotError) errors.slot = slotError;
+  }
   if (form.get("consent") !== "on") errors.consent = "Please agree so we can contact you.";
   if (Object.keys(errors).length) return { errors, values };
 
@@ -46,6 +54,11 @@ export async function submitLead(_prev: LeadState, form: FormData): Promise<Lead
 
   const q = new URLSearchParams({ kind, d: delivered ? "1" : "0" });
   if (listing) q.set("listing", listing.slug);
+  if (booked) {
+    q.set("visit", values.visit);
+    q.set("date", values.date);
+    q.set("slot", values.slot);
+  }
   redirect(`/request/sent?${q}`);
 }
 
@@ -57,10 +70,12 @@ async function deliver(kind: LeadKind, v: Record<string, string>, listingName: s
     if (process.env.NODE_ENV !== "production") console.info(`[lead not delivered: no email settings] ${SUBJECT[kind]}`, { ...v, listingName });
     return false;
   }
+  const visit = visitLabel(v.visit);
   const lines = [
     listingName && `Community: ${listingName} (/communities/${v.listing})`,
+    visit && `Requested visit: ${visit}, ${longDay(v.date)}, ${v.slot} (family's preferred time, not yet confirmed)`,
     ...Object.entries(v)
-      .filter(([k, val]) => val && k !== "listing")
+      .filter(([k, val]) => val && k !== "listing" && !(visit && (k === "visit" || k === "date" || k === "slot")))
       .map(([k, val]) => `${k}: ${val}`),
   ].filter(Boolean);
   try {
@@ -71,7 +86,7 @@ async function deliver(kind: LeadKind, v: Record<string, string>, listingName: s
         from,
         to: to.split(",").map((s) => s.trim()),
         reply_to: v.email,
-        subject: `${SUBJECT[kind]}${listingName ? `: ${listingName}` : ""}`,
+        subject: `${visit ? `${visit} request` : SUBJECT[kind]}${listingName ? `: ${listingName}` : ""}`,
         text: lines.join("\n"),
       }),
     });

@@ -1,4 +1,4 @@
-import { careTypeHref } from "./care-types";
+import { careTypeHref, careTypePages } from "./care-types";
 
 // Best Senior Living Homes — site content.
 // PLACEHOLDER CONTENT: every community, review, statistic, price and article below is sample copy
@@ -444,13 +444,18 @@ const STATE_NAMES: Record<string, string> = {
   PA: "Pennsylvania", RI: "Rhode Island", SC: "South Carolina", SD: "South Dakota", TN: "Tennessee", TX: "Texas", UT: "Utah",
   VT: "Vermont", VA: "Virginia", WA: "Washington", WV: "West Virginia", WI: "Wisconsin", WY: "Wyoming",
 };
-/** "Denver, CO" → the Colorado state page filtered to Denver. */
+/** "Denver, CO" → /colorado/denver; with a care label → /colorado/denver/assisted-living.
+ *  The city slug must match citySlug() in src/lib/listings.ts and src/proxy.ts. */
 export const cityPath = (cityState: string, care?: string) => {
   const [city, code] = cityState.split(",").map((x) => x.trim());
-  // Public records spell some city names out, e.g. "Saint Louis".
-  const q = new URLSearchParams({ city: city.replace(/^St\. /, "Saint ") });
-  if (care) q.set("care", care);
-  return `${statePath(STATE_NAMES[code] ?? code)}?${q}`;
+  const slug = city
+    .toLowerCase()
+    .replace(/^st\.?\s+/, "saint ")
+    .replace(/['’.,]/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+  const careSlug = care ? careTypePages.find((c) => c.care === care)?.slug : undefined;
+  return [statePath(STATE_NAMES[code] ?? code), slug, careSlug].filter(Boolean).join("/");
 };
 export const states = [
   "Alabama", "Alaska", "Arizona", "Arkansas", "California", "Colorado", "Connecticut", "Delaware",

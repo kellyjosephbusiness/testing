@@ -5,6 +5,8 @@ export type CareTypeInfo = {
   slug: string;
   care: string;
   title: string;
+  /** Page title for search results. Defaults to "Find {title}". */
+  metaTitle?: string;
   /** Plural noun for counts, e.g. "assisted living communities". */
   noun: string;
   lede: string;
@@ -320,6 +322,7 @@ export const careTypePages: CareTypeInfo[] = [
     slug: "memory-care",
     care: "Memory care",
     title: "Memory care",
+    metaTitle: "Find memory care",
     noun: "memory care communities",
     lede: "Secure, structured care for people living with Alzheimer’s or another dementia, with staff trained to help them feel safe and calm.",
     what: [
@@ -391,6 +394,7 @@ export const careTypePages: CareTypeInfo[] = [
     slug: "in-home-care",
     care: "In-home care",
     title: "In-home care",
+    metaTitle: "In-home care near you",
     noun: "home health agencies",
     lede: "Caregivers and nurses who come to your loved one’s home, so they can stay safe and comfortable where they already live.",
     what: [
