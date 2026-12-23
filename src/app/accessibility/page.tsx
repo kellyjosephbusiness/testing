@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { brand, company } from "@/components/sites/best-senior-living/data";
-import { ContentPage, Email, Fill, Prose } from "@/components/sites/best-senior-living/content-page";
+import { brand } from "@/components/sites/best-senior-living/data";
+import { ContentPage, Prose, ReachUs } from "@/components/sites/best-senior-living/content-page";
 
 export const metadata: Metadata = { title: "Accessibility" };
 
@@ -24,7 +24,7 @@ export default function AccessibilityPage() {
         </ul>
         <h2>Tell us about a problem</h2>
         <p>
-          If something on the site is hard to use, email <Email value={company.email} /> or call <Fill value={company.phone} />. Tell us the page and what
+          If something on the site is hard to use, <ReachUs />. Tell us the page and what
           happened, and we’ll help you get the information you need and work on a fix.
         </p>
       </Prose>

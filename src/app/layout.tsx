@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     template: "%s | Best Senior Living Homes",
   },
   description:
-    "Compare assisted living, memory care and independent living communities near you, with pricing and tours in one place.",
+    "Compare licensed assisted living, memory care, nursing homes and home care near you, using public records. Free for families.",
 };
 
 export default function RootLayout({

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import { brand, communityFaqs, company, illus, routes, type Faq } from "@/components/sites/best-senior-living/data";
+import { brand, communityFaqs, illus, routes, type Faq } from "@/components/sites/best-senior-living/data";
 import { careTypeBySlug } from "@/components/sites/best-senior-living/care-types";
-import { Card, ContentPage, Email, Fill } from "@/components/sites/best-senior-living/content-page";
+import { Card, ContentPage, ReachUs } from "@/components/sites/best-senior-living/content-page";
 import { FaqSection } from "@/components/sites/best-senior-living/faq";
 
 export const metadata: Metadata = { title: "Help center" };
@@ -56,7 +56,7 @@ export default function HelpPage() {
         </Card>
         <Card title="Talk to someone">
           <p>
-            Call <Fill value={company.phone} /> or email <Email value={company.email} />.
+            <ReachUs capital />, or <a href={`${routes.request}?type=advice`}>ask for a call back</a>.
           </p>
         </Card>
       </div>

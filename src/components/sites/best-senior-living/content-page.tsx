@@ -1,22 +1,21 @@
 import Image from "next/image";
 import { cn } from "@/lib/utils";
-import { company, routes } from "./data";
+import { company, filled, routes } from "./data";
 import { Breadcrumb, Footer } from "./footer";
 import { Header } from "./header";
 
-/** A business detail from `company`. Values still in [brackets] render as a highlighted blank to fill in. */
-export function Fill({ value }: { value: string }) {
-  if (!/^\[.*\]$/.test(value)) return <>{value}</>;
-  return <mark className="rounded-[3px] bg-[#fff1b8] px-1 text-bs-text">{value}</mark>;
-}
-
-/** Email that becomes a mailto link once it's filled in. */
-export function Email({ value }: { value: string }) {
-  if (/^\[.*\]$/.test(value)) return <Fill value={value} />;
+/** "call (800)… or email hello@…", using only the details that are filled in; otherwise a link to the contact form. */
+export function ReachUs({ email = company.email, capital }: { email?: string; capital?: boolean }) {
+  const phone = filled(company.phone);
+  const mail = filled(email);
+  const first = (w: string) => (capital ? w[0].toUpperCase() + w.slice(1) : w);
+  if (!phone && !mail) return <a href={`${routes.contact}#message`}>{first("send us a message")}</a>;
   return (
-    <a href={`mailto:${value}`} className="underline">
-      {value}
-    </a>
+    <>
+      {phone && <>{first("call")} <a href={`tel:${phone.replace(/\D/g, "")}`}>{phone}</a></>}
+      {phone && mail && " or "}
+      {mail && <>{phone ? "email" : first("email")} <a href={`mailto:${mail}`}>{mail}</a></>}
+    </>
   );
 }
 
@@ -24,8 +23,7 @@ export function DraftNotice() {
   if (company.legalReviewed) return null;
   return (
     <p className="rounded-[8px] border border-[#f0d58a] bg-[#fffaeb] p-4 text-[14px] leading-5">
-      <strong className="font-medium">Draft.</strong> This page is a starting point written for {company.legalName.startsWith("[") ? "this site" : company.legalName} and
-      has not yet been reviewed by a lawyer. Highlighted text still needs to be filled in.
+      <strong className="font-medium">Draft.</strong> This page has not yet been reviewed by a lawyer and may change.
     </p>
   );
 }

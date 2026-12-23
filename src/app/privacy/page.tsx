@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { brand, company, routes } from "@/components/sites/best-senior-living/data";
-import { ContentPage, DraftNotice, Email, Fill, Prose, Toc } from "@/components/sites/best-senior-living/content-page";
+import { brand, company, filled, routes } from "@/components/sites/best-senior-living/data";
+import { ContentPage, DraftNotice, Prose, ReachUs, Toc } from "@/components/sites/best-senior-living/content-page";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
@@ -28,7 +28,7 @@ export default function PrivacyPage() {
       title="Privacy Policy"
       eyebrow="Legal"
       intro={<>We help families find senior living and care. This policy explains what personal information we collect when you use {brand.name}, why, and the choices you have.</>}
-      updated={<>Effective <Fill value={company.effectiveDate} /></>}
+      updated={filled(company.effectiveDate) ? `Effective ${company.effectiveDate}` : undefined}
     >
       <DraftNotice />
       <div className="mt-8">
@@ -37,7 +37,7 @@ export default function PrivacyPage() {
       <Prose>
         <h2 id="who-we-are">1. Who we are</h2>
         <p>
-          {brand.name} is operated by <Fill value={company.legalName} />, <Fill value={company.address} /> (“we”, “us”). This policy applies to
+          {brand.name} {filled(company.legalName) ? ` is operated by ${[company.legalName, filled(company.address)].filter(Boolean).join(", ")} (“we”, “us”)` : " (“we”, “us”) runs this website"}. This policy applies to
           our website and to calls and messages with our care advisors.
         </p>
 
@@ -62,7 +62,7 @@ export default function PrivacyPage() {
 
         <h2 id="how-we-use">3. How we use information</h2>
         <ul>
-          <li>To show communities and care providers near you and answer your questions.</li>
+          <li>To show communities and care providers near you, using the ZIP code you search or an approximate location based on your IP address, and to answer your questions.</li>
           <li>To connect you with communities or providers when you ask us to.</li>
           <li>To follow up about your search by phone, text or email. You can tell us to stop at any time.</li>
           <li>To run, secure, fix and improve the site.</li>
@@ -74,8 +74,7 @@ export default function PrivacyPage() {
         <ul>
           <li>
             <strong className="font-medium">With communities and providers you ask us to contact.</strong> When you request information, a tour or a
-            callback, we share your contact details and the care needs you gave us with those communities so they can reach you.{" "}
-            <Fill value="[Explain whether communities pay you for referrals, e.g. “Some communities pay us a fee if a family we referred moves in. This never affects which listings appear or their ratings.”]" />
+            callback, we share your contact details and the care needs you gave us with those communities so they can reach you.
           </li>
           <li>
             <strong className="font-medium">With service providers</strong> who help us run the site, such as hosting, analytics, phone and email
@@ -121,7 +120,7 @@ export default function PrivacyPage() {
           <li>Not be treated differently for using these rights.</li>
         </ul>
         <p>
-          To make a request, email <Email value={company.privacyEmail} /> or call <Fill value={company.phone} />. We’ll confirm your request and may need to
+          To make a request, <ReachUs email={company.privacyEmail} />. We’ll confirm your request and may need to
           check your identity first. You can use an authorized agent. If we deny a request, you can appeal by replying to our answer. To stop marketing
           emails, use the unsubscribe link in any email. To stop texts, reply STOP.
         </p>
@@ -146,13 +145,10 @@ export default function PrivacyPage() {
 
         <h2 id="contact">12. Contact us</h2>
         <p>
-          <Fill value={company.legalName} />
+          {filled(company.legalName) ?? brand.name}
           <br />
-          <Fill value={company.address} />
-          <br />
-          Email: <Email value={company.privacyEmail} />
-          <br />
-          Phone: <Fill value={company.phone} />
+          {filled(company.address) && <>{company.address}<br /></>}
+          <ReachUs email={company.privacyEmail} capital />
         </p>
       </Prose>
     </ContentPage>

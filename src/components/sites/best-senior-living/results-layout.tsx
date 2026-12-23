@@ -104,11 +104,8 @@ export function ResultsSidebar() {
         <Image src={illus("spot-advisor")} alt="" width={240} height={180} className="h-auto w-[200px] mix-blend-multiply" />
         <p className="font-display text-[18px] font-semibold leading-6">Not sure where to start?</p>
         <p className="text-[14px] leading-5 text-bs-muted">Talk with a care advisor about what your family needs. Free, with no obligation.</p>
-        <a href={`tel:${brand.phone.replace(/\D/g, "")}`} className="rounded-full bg-bs-green px-5 py-2 text-[14px] font-medium text-white hover:bg-bs-green-dark">
-          Call {brand.phone}
-        </a>
-        <a href={`${routes.request}?type=advice`} className="text-[14px] font-medium underline">
-          Or request a call back
+        <a href={`${routes.request}?type=advice`} className="rounded-full bg-bs-green px-5 py-2 text-[14px] font-medium text-white hover:bg-bs-green-dark">
+          Request a call back
         </a>
       </div>
     </aside>

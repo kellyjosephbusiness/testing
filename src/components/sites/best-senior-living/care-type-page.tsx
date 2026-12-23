@@ -150,10 +150,10 @@ export function CareTypePage({ slug }: { slug: string }) {
 
         {nearby.length > 0 && (
           <ProvidersSection
-            title={`${info.title} near Santa Monica, CA`}
+            label={info.title}
+            care={info.care}
             className="desktop:max-w-[1280px] desktop:px-[60px]"
             listings={nearby}
-            moreHref={`${routes.searchResults}?zip=${DEFAULT_ZIP}&${careQ}`}
           />
         )}
 
@@ -164,7 +164,7 @@ export function CareTypePage({ slug }: { slug: string }) {
           <section className="grid gap-12 desktop:grid-cols-[1fr_380px]">
             <div className="flex flex-col gap-10">
               <div className="flex flex-col gap-3">
-                <h2 className={h2}>What is {lower}?</h2>
+                <h2 className={h2}>What {/s$/.test(lower) ? "are" : "is"} {lower}?</h2>
                 {info.what.map((p) => (
                   <p key={p} className="text-[17px] leading-7">{p}</p>
                 ))}

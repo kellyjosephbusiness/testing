@@ -1,10 +1,8 @@
 import { careTypeHref, careTypePages } from "./care-types";
 
 // Best Senior Living Homes — site content.
-// PLACEHOLDER CONTENT: every community, review, statistic, price and article below is sample copy
-// written to fill the layout. Replace it with real, verified information before launch.
+// Business details still to fill in are in `company` below. Care costs live in src/lib/care-costs.ts.
 const asset = (path: string) => `/sites/best-senior-living/${path}`;
-const ph = (name: string) => asset(`ph/${name}.svg`);
 // Real photos (Unsplash License) — see scripts/download-senior-living-photos.sh
 const photo = (name: string) => asset(`images/${name}.jpg`);
 // Watercolor spot illustrations in the style of Headway's (generated with Higgsfield for this site).
@@ -37,12 +35,12 @@ export const amenityIllustrations = [
 
 export const brand = {
   name: "Best Senior Living Homes",
-  phone: "(800) 555-0123",
 };
 
 /**
  * Business details used on the legal, contact and about pages.
- * FILL THESE IN: any value still wrapped in [brackets] shows on the site as a highlighted blank.
+ * FILL THESE IN: while a value is still wrapped in [brackets], pages leave it out and point visitors to
+ * the contact form instead (see filled() below).
  * Set legalReviewed to true once a lawyer has approved the Privacy Policy and Terms; until then
  * those pages show a "draft" notice.
  */
@@ -55,9 +53,14 @@ export const company = {
   governingState: "[State whose law governs the Terms]",
   effectiveDate: "[Effective date]",
   legalReviewed: false,
+  // Before launch a lawyer also needs to add to the Privacy Policy whether communities pay referral fees,
+  // and to the Terms how disputes are resolved.
   /** Social profile URLs. Icons stay hidden in the footer until a URL is filled in. */
   social: { instagram: "", x: "", linkedin: "" },
 };
+
+/** A business detail, or null while it is still a [bracketed] blank. */
+export const filled = (value: string) => (!value || /^\[.*\]$/.test(value) ? null : value);
 
 export const routes = {
   home: "/",
@@ -93,133 +96,6 @@ export const articleHref = (title: string) => `/resources/${articleSlug(title)}`
 /** ZIP used for "near you" sections until we detect the visitor's location (Santa Monica, CA). */
 export const DEFAULT_ZIP = "90404";
 
-export type Community = {
-  name: string;
-  title: string;
-  state: string;
-  location: string;
-  photo: string;
-  href: string;
-  specialties: string;
-  specialtiesShort: string;
-  quote: string;
-  traits: string;
-  availability: string;
-  careTypes: string[];
-  freeConsult?: boolean;
-};
-
-export const communities: Community[] = [
-  {
-    name: "Willow Creek Residence",
-    title: "Assisted living · Memory care",
-    state: "California",
-    location: "Santa Monica, CA",
-    photo: photo("community-1"),
-    href: routes.search,
-    specialties: "Assisted living, Memory care, Respite stays, Medication management",
-    specialtiesShort: "Assisted living, Memory care",
-    quote:
-      "“A warm, home-like community with private suites, chef-prepared meals and a care team available around the clock.”",
-    traits: "Pet-friendly, Garden courtyard, On-site nurse",
-    availability: "Tours available Sat, Dec 19",
-    careTypes: ["Assisted living", "Memory care", "Respite care"],
-  },
-  {
-    name: "Harborline Gardens",
-    title: "Independent living",
-    state: "California",
-    location: "Long Beach, CA",
-    photo: photo("community-2"),
-    href: routes.search,
-    specialties: "Independent living, Wellness programs, Transportation, Housekeeping",
-    specialtiesShort: "Independent living, Wellness",
-    quote:
-      "“Active retirement by the water, with fitness classes, social clubs and scheduled transportation to shops and appointments.”",
-    traits: "Ocean views, Fitness center, Social calendar",
-    availability: "Tours available Fri, Dec 18",
-    careTypes: ["Independent living"],
-  },
-  {
-    name: "Oak Terrace Cottages",
-    title: "Memory care",
-    state: "California",
-    location: "Pasadena, CA",
-    photo: photo("community-3"),
-    href: routes.search,
-    specialties: "Memory care, Dementia support, Secured walking paths, Family coaching",
-    specialtiesShort: "Memory care, Dementia support",
-    quote:
-      "“Small households designed for people living with dementia, with familiar daily routines and staff trained in memory care.”",
-    traits: "Secured campus, Small households, Family coaching",
-    availability: "Tours available Fri, Dec 18",
-    careTypes: ["Memory care"],
-    freeConsult: true,
-  },
-  {
-    name: "Golden Meadow Homes",
-    title: "Assisted living",
-    state: "California",
-    location: "Sacramento, CA",
-    photo: photo("community-4"),
-    href: routes.search,
-    specialties: "Assisted living, Mobility support, Diabetes care, Respite stays",
-    specialtiesShort: "Assisted living, Mobility support",
-    quote:
-      "“Help with daily activities in a bright, single-story community, so residents keep their independence with support nearby.”",
-    traits: "Single-story, Physical therapy, Chapel",
-    availability: "Tours available Sat, Dec 19",
-    careTypes: ["Assisted living", "Respite care"],
-  },
-  {
-    name: "Bayleaf Manor",
-    title: "Skilled nursing",
-    state: "California",
-    location: "San Diego, CA",
-    photo: photo("community-5"),
-    href: routes.search,
-    specialties: "Skilled nursing, Rehabilitation, Post-hospital care, Hospice support",
-    specialtiesShort: "Skilled nursing, Rehabilitation",
-    quote:
-      "“Short-term rehabilitation and long-term nursing care with licensed nurses on every shift and therapy gyms on site.”",
-    traits: "24/7 nursing, Rehab gym, Dietitian",
-    availability: "Tours available Fri, Dec 18",
-    careTypes: ["Skilled nursing", "Hospice care"],
-  },
-  {
-    name: "Maple Grove Village",
-    title: "Assisted living · Independent living",
-    state: "California",
-    location: "Fresno, CA",
-    photo: photo("community-6"),
-    href: routes.search,
-    specialties: "Assisted living, Independent living, Couples suites, Transportation",
-    specialtiesShort: "Assisted living, Independent living",
-    quote:
-      "“A campus where couples can stay together even when their care needs differ, with apartments and assisted suites side by side.”",
-    traits: "Couples welcome, Walking trails, Library",
-    availability: "Tours available Fri, Dec 18",
-    careTypes: ["Assisted living", "Independent living"],
-    freeConsult: true,
-  },
-  {
-    name: "Pinecrest Commons",
-    title: "Respite care · Assisted living",
-    state: "California",
-    location: "San Jose, CA",
-    photo: photo("community-7"),
-    href: routes.search,
-    specialties: "Respite care, Assisted living, Day programs, Caregiver support",
-    specialtiesShort: "Respite care, Assisted living",
-    quote:
-      "“Furnished short stays that give family caregivers a break, with the same activities and care as our long-term residents.”",
-    traits: "Furnished suites, Day program, Caregiver support",
-    availability: "Tours available Sat, Dec 19",
-    careTypes: ["Respite care", "Assisted living"],
-  },
-];
-
-// Placeholder figures — replace with your own verified numbers.
 // Real figures from data/listings/stats.json (rounded down). Update them when the data is refreshed.
 export const listingCounts = { total: "45,000+", nursingRated: "14,500+" };
 
@@ -241,39 +117,6 @@ export const stats = [
   },
 ];
 
-// Sample reviews — replace with real, permissioned reviews before launch.
-export const testimonials = [
-  {
-    quote:
-      "\"Sample review: We were overwhelmed trying to find a place for my mom. The advisor walked us through costs and set up three tours in one week.\"",
-    name: "Sample review",
-    photo: ph("avatar-1"),
-  },
-  {
-    quote:
-      "\"Sample review: Being able to compare memory care communities side by side, with real pricing, saved our family a lot of stress.\"",
-    name: "Sample review",
-    photo: ph("avatar-2"),
-  },
-  {
-    quote: "\"Sample review: Easy to use and the team actually listened to what Dad needed.\"",
-    name: "Sample review",
-    photo: ph("avatar-3"),
-  },
-  {
-    quote: "\"Sample review: We found a respite stay in two days while I recovered from surgery.\"",
-    name: "Sample review",
-    photo: ph("avatar-4"),
-  },
-  {
-    quote: "\"Sample review: Friendly, patient and no pressure at all.\"",
-    name: "Sample review",
-    photo: ph("avatar-5"),
-  },
-];
-
-const avatars = [1, 2, 3, 4].map((i) => ph(`avatar-${i}`));
-
 export const topics = [
   { title: "Help with daily activities", text: "Bathing, dressing, meals and medication reminders", type: "Assisted living" },
   { title: "Memory loss or dementia", text: "Safe, structured support for Alzheimer’s and other dementias", type: "Memory care" },
@@ -289,7 +132,6 @@ export const topics = [
 ].map((t, i) => ({
   ...t,
   image: illus(`topic-${i + 1}`),
-  avatars,
   href:
     careTypeHref[t.type] ??
     (t.type === "Paying for care" ? `${routes.resources}/topic/paying-for-care` : t.type === "Veterans benefits" ? articleHref("Using VA benefits for assisted living") : routes.search),
@@ -309,10 +151,10 @@ export const steps = [
     title: "Tell us what you need",
     text: "Share your loved one’s care needs, budget and location, and we’ll narrow down communities that fit.",
   },
-  { title: "Compare homes and pricing", text: "See care types, amenities and estimated monthly costs side by side." },
+  { title: "Compare your shortlist", text: "Save the places you like and compare ratings, care types and size side by side." },
   {
-    title: "Tour and move in",
-    text: "Book tours in person or by video. Our advisors help with every step, at no cost to your family.",
+    title: "Visit and decide",
+    text: "Request a visit in person, by video or by phone, and bring our checklist of questions.",
   },
 ];
 
@@ -343,10 +185,9 @@ export const footerColumns = [
     title: "Communities",
     links: [
       ["List your community", routes.claim],
-      ["Partner portal", `${routes.forCommunities}#partner-portal`],
-      ["Refer a family", `${routes.forCommunities}#refer-a-family`],
-      ["Community resources", `${routes.forCommunities}#resources`],
-      ["Partner features", `${routes.forCommunities}#features`],
+      ["What’s included", `${routes.forCommunities}#features`],
+      ["How it works", `${routes.forCommunities}#how-it-works`],
+      ["Questions and answers", `${routes.forCommunities}#faqs`],
     ],
   },
   {
@@ -387,6 +228,7 @@ export const menuGroups = [
       ["Memory care", routes.memoryCare],
       ["By care type", routes.allCareTypes],
       ["In-home care", routes.inHomeCare],
+      ["Cost estimator", routes.costEstimator],
       ["Senior living resources", routes.resources],
     ],
   },
@@ -395,9 +237,8 @@ export const menuGroups = [
     links: [
       ["Learn more", routes.forCommunities],
       ["List your community", routes.claim],
-      ["Refer a family", `${routes.forCommunities}#refer-a-family`],
-      ["Partner portal", `${routes.forCommunities}#partner-portal`],
-      ["Community resource center", `${routes.forCommunities}#resources`],
+      ["How it works", `${routes.forCommunities}#how-it-works`],
+      ["Questions and answers", `${routes.forCommunities}#faqs`],
     ],
   },
   {
@@ -476,8 +317,6 @@ export const cities = [
   "San Diego, CA", "San Francisco, CA", "San Jose, CA", "Seattle, WA", "St. Louis, MO", "Tucson, AZ",
 ];
 
-export const popular = ["Santa Monica, CA", "California", "In-home care"];
-
 export type Faq = { q: string; a: string[] };
 
 export const communityFaqs: Faq[] = [
@@ -490,7 +329,7 @@ export const communityFaqs: Faq[] = [
   {
     q: "How much does senior living cost?",
     a: [
-      "Costs vary widely by location, care type and apartment size. Use our cost estimator to see a sample range for your area, then confirm pricing directly with each community.",
+      "Costs vary widely by location, care type and apartment size. Use our cost estimator to see a typical range for your state, then confirm pricing directly with each community.",
     ],
   },
   {

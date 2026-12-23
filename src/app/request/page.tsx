@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { CalendarCheck, Clock, MapPin, MessageSquare, ShieldCheck } from "lucide-react";
 import { careNoun } from "@/lib/listing-text";
 import { getListing } from "@/lib/listings";
-import { brand, routes } from "@/components/sites/best-senior-living/data";
+import { routes } from "@/components/sites/best-senior-living/data";
 import { Breadcrumb, Footer } from "@/components/sites/best-senior-living/footer";
 import { Header } from "@/components/sites/best-senior-living/header";
 import { LeadForm } from "@/components/sites/best-senior-living/lead-form";
@@ -93,9 +93,9 @@ export default async function RequestPage({ searchParams }: { searchParams: Prom
               </ol>
             </div>
             <p className="px-1 text-[13px] leading-5 text-bs-muted">
-              We never sell your information. Prefer to talk now? Call{" "}
-              <a href={`tel:${brand.phone.replace(/\D/g, "")}`} className="underline">
-                {brand.phone}
+              We never sell your information. See our{" "}
+              <a href={routes.privacy} className="underline">
+                privacy policy
               </a>
               .
             </p>

@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { cn } from "@/lib/utils";
 import { searchNear } from "@/lib/listings";
-import { careTypes, cities, DEFAULT_ZIP, communityFaqs, images, popular, routes, cityPath, statePath, states, type Faq } from "./data";
+import { careTypes, cities, DEFAULT_ZIP, communityFaqs, images, routes, cityPath, statePath, states, type Faq } from "./data";
 import { careTypeHref } from "./care-types";
 import { FaqSection } from "./faq";
 import { Footer } from "./footer";
@@ -92,15 +92,11 @@ export function DirectoryPage({ kind, anchor }: { kind: DirectoryKind; anchor?: 
         <ProvidersSection
           className="desktop:px-[60px] desktop:max-w-[1280px]"
           listings={searchNear({ zip: DEFAULT_ZIP, care: "Assisted living", limit: 9 }).listings}
-          moreHref={`${routes.searchResults}?zip=${DEFAULT_ZIP}&care=Assisted+living`}
+          care="Assisted living"
+            anyCare
         />
 
         <div className={cn(container, "flex flex-col gap-12 pb-20 pt-20")}>
-          <LinkGrid
-            title="Popular in Santa Monica, CA"
-            sub="Based on where you’re connecting from. Not right? Browse by state or city below."
-            links={popular.map((p) => ({ label: p, href: p === "In-home care" ? routes.inHomeCare : `${routes.search}?location=${encodeURIComponent(p)}` }))}
-          />
           <LinkGrid
             title="Browse by state"
             sub={`Explore ${c.careLabel} in another state.`}

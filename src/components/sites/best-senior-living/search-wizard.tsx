@@ -160,7 +160,7 @@ export function SearchWizard({
                   {step === 3 ? "See my matches" : "Next"}
                 </button>
                 <p className="text-[16px] leading-6">
-                  Need help? <a href={`tel:${brand.phone.replace(/\D/g, "")}`} className="underline">{brand.phone}</a>
+                  Not sure what you need? <a href={`${routes.request}?type=advice`} className="underline">Ask for help</a>
                 </p>
               </div>
             </div>

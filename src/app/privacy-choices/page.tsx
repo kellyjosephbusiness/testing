@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { company, routes } from "@/components/sites/best-senior-living/data";
-import { Card, ContentPage, Email, Fill } from "@/components/sites/best-senior-living/content-page";
+import { Card, ContentPage, ReachUs } from "@/components/sites/best-senior-living/content-page";
 
 export const metadata: Metadata = { title: "Do Not Sell or Share My Personal Information" };
 
@@ -13,9 +13,9 @@ export default function PrivacyChoicesPage() {
       intro="You can ask us not to sell or share your personal information, including sharing it with communities for a referral fee or for advertising."
     >
       <div className="flex flex-col gap-5">
-        <Card title="Opt out by email or phone">
+        <Card title="Send us an opt-out request">
           <p>
-            Email <Email value={company.privacyEmail} /> with the subject “Do not sell or share”, or call <Fill value={company.phone} />. Include the name,
+            <ReachUs email={company.privacyEmail} capital /> and write “Do not sell or share” at the top. Include the name,
             email and phone number you used with us so we can find your information. You don’t need an account.
           </p>
         </Card>

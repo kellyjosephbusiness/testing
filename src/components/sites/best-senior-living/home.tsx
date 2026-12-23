@@ -1,7 +1,8 @@
 import Image from "next/image";
 import { searchNear } from "@/lib/listings";
-import { Testimonials, Topics } from "./carousels";
-import { DEFAULT_ZIP, images, paymentOptions, routes, stats, steps } from "./data";
+import { guideBySlug } from "@/content/guides";
+import { Topics } from "./carousels";
+import { articleHref, articleSlug, DEFAULT_ZIP, images, paymentOptions, routes, stats, steps, stock } from "./data";
 import { Footer } from "./footer";
 import { Header } from "./header";
 import { NumberBullet } from "./icons";
@@ -23,8 +24,8 @@ function Hero() {
                 Care that fits.
               </h1>
               <p className="font-body text-[18px] leading-6 text-bs-text">
-                The easiest way to find senior living for someone you love. Compare communities, care and pricing
-                near you, with an advisor by your side.
+                The easiest way to find senior living for someone you love. Compare licensed care near you, with
+                ratings and inspections from public records.
               </p>
             </div>
             <HeroSearchForm />
@@ -72,9 +73,6 @@ function StatsSection() {
           ))}
         </dl>
       </div>
-      <div className="mx-auto mt-12 max-w-[1072px]">
-        <Testimonials />
-      </div>
       <div className="mt-12 flex justify-center">
         <a href={routes.search} className={btn.primary}>
           Find a community
@@ -105,6 +103,42 @@ function ImageSplit({
   );
 }
 
+const homeGuides: [title: string, photo: string][] = [
+  ["Signs it may be time for more support at home", stock("section-family-talk")],
+  ["Questions to ask on a senior living tour", stock("section-tour-visit")],
+  ["Understanding the costs of senior living", stock("section-paying-for-care")],
+];
+
+function Guides() {
+  return (
+    <section className="flex flex-col gap-8">
+      <div className="flex flex-wrap items-end justify-between gap-4">
+        <div className="flex flex-col gap-2">
+          <Eyebrow>For families</Eyebrow>
+          <Heading>Guides for the decisions ahead</Heading>
+        </div>
+        <a href={routes.resources} className={btn.secondary}>
+          See all guides
+        </a>
+      </div>
+      <ul className="grid gap-6 tablet:grid-cols-3">
+        {homeGuides.map(([title, photo]) => {
+          const g = guideBySlug.get(articleSlug(title));
+          return (
+            <li key={title}>
+              <a href={articleHref(title)} className="group flex h-full flex-col gap-4">
+                <Image src={photo} alt="" width={384} height={240} className="h-[220px] w-full rounded-[8px] object-cover" />
+                <span className="font-display text-[22px] leading-7 tracking-[-0.02em] group-hover:underline">{title}</span>
+                {g && <span className="text-[14px] leading-5 text-bs-muted">{g.readMinutes} min read</span>}
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  );
+}
+
 function InfoSections() {
   return (
     <div className="mx-auto flex w-full max-w-[1200px] flex-col gap-32 px-4 pb-16 pt-8">
@@ -112,8 +146,8 @@ function InfoSections() {
         <Eyebrow>Plan your budget</Eyebrow>
         <Heading>See what care could cost</Heading>
         <p className="font-body text-[18px] leading-6 text-bs-text">
-          Compare monthly costs for independent living, assisted living and memory care near you, and learn which
-          benefits may help your family pay for care.
+          See a typical price range for assisted living, memory care, nursing homes and in-home care in your state,
+          and learn which benefits may help your family pay.
         </p>
         <div className="mt-4">
           <a href={routes.costEstimator} className={btn.secondary}>
@@ -126,7 +160,7 @@ function InfoSections() {
         <Eyebrow>Ways to pay</Eyebrow>
         <Heading>Senior living options for every budget</Heading>
         <p className="font-body text-[18px] leading-6 text-bs-text">
-          Our partner communities work with many ways to pay, so your family can find care that fits your budget.
+          Most families combine a few of these. What each one covers depends on the care type and your state.
           Prefer to stay at home? Explore{" "}
           <a href={routes.inHomeCare} className="underline">
             in-home care
@@ -159,12 +193,14 @@ function InfoSections() {
         <ZipSearch className="mt-4" />
       </ImageSplit>
 
+      <Guides />
+
       <section className="relative overflow-hidden rounded-[4px] bg-bs-accent-bg px-6 py-12 text-center desktop:px-[329px]">
         <h2 className="font-display text-[32px] leading-9 tracking-[-0.02em] text-bs-green-dark">
           Are you a senior living community or care provider?
         </h2>
         <p className="mt-4 font-body text-[18px] leading-6 text-bs-green-dark">
-          Reach families searching for care near you. List your community and get qualified tour requests.
+          Your licensed community probably has a page already. Claim it for free and show families who you are.
         </p>
         <a href={routes.forCommunities} className={`${btn.secondary} mt-6`}>
           Learn more
@@ -174,14 +210,10 @@ function InfoSections() {
       <section className="flex flex-col items-center gap-4 text-center">
         <Heading>Find senior living without the guesswork</Heading>
         <p className="font-body text-[18px] leading-6 text-bs-text">
-          Search by care type, location and budget — all in one place.
+          Search every licensed option near you by care type and location.
         </p>
         <ZipSearch centered className="mt-4" />
       </section>
-
-      <p className="-mt-16 font-body text-[14px] leading-[18px] text-bs-text">
-        <sup>1</sup> Costs vary by location, care needs and apartment size. Figures shown are placeholders.
-      </p>
     </div>
   );
 }
@@ -195,7 +227,8 @@ export function SeniorLivingHome() {
         <div className="bg-[linear-gradient(#f0f9f5_29px,#f8f8f8_727px)] pb-16">
           <ProvidersSection
             listings={searchNear({ zip: DEFAULT_ZIP, care: "Assisted living", limit: 9 }).listings}
-            moreHref={`${routes.searchResults}?zip=${DEFAULT_ZIP}&care=Assisted+living`}
+            care="Assisted living"
+            anyCare
           />
         </div>
         <StatsSection />

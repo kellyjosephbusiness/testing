@@ -378,7 +378,7 @@ export const careTypePages: CareTypeInfo[] = [
       },
       {
         q: "How much does memory care cost?",
-        a: ["Memory care usually costs more than assisted living because of extra staffing and security. Use our cost estimator for a sample range."],
+        a: ["Memory care usually costs more than assisted living because of extra staffing and security. Use our cost estimator for a typical range in your state."],
       },
       {
         q: "Can I look up a specific community by name?",

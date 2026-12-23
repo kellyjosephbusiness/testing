@@ -139,10 +139,10 @@ function Includes() {
     { title: "Pricing", text: "Publish starting rates and what they include, so families arrive with the right expectations." },
     { title: "Care and services", text: "List the care levels you offer, from assisted living and memory care to respite stays." },
     { title: "Amenities and daily life", text: "Show activities, meals, transportation and the things residents love." },
-    { title: "Tour requests", text: "Families can ask for a tour or more information from your page. We forward those requests to the contact you verify." },
+    { title: "Tour requests", text: "Families can ask for a tour or more information from your page. You choose who at your community should get them." },
   ];
   return (
-    <section className={`${wrap} grid items-center gap-10 py-16 tablet:py-24 desktop:grid-cols-[1fr_360px] desktop:gap-20`}>
+    <section id="features" className={`${wrap} grid scroll-mt-16 items-center gap-10 py-16 tablet:py-24 desktop:grid-cols-[1fr_360px] desktop:gap-20`}>
       <div className="flex flex-col gap-4">
         <Eyebrow>What you get</Eyebrow>
         <Heading>What a claimed listing includes</Heading>
@@ -240,7 +240,7 @@ function HowItWorks() {
     { title: "Add your details", text: "Send photos, pricing and services. Your updated page goes live after a quick review." },
   ];
   return (
-    <section id="how-it-works" className="border-t border-bs-card-border">
+    <section id="how-it-works" className="scroll-mt-16 border-t border-bs-card-border">
       <div className={`${wrap} grid gap-10 py-16 tablet:py-24 desktop:grid-cols-[1fr_640px] desktop:gap-20`}>
         <div className="flex flex-col items-start gap-6">
           <Heading>How it works</Heading>
@@ -277,7 +277,7 @@ function Plans() {
               <span className="rounded-full bg-bs-accent-bg px-3 py-1 text-[13px] font-bold text-bs-green">Free</span>
             </div>
             <ul className="flex flex-col gap-3 text-[16px] leading-6">
-              {["Photos, pricing and services", "Tour and information requests forwarded to you", "Updates whenever you need them"].map((t) => (
+              {["Photos, pricing and services", "A contact of your choice for tour and information requests", "Updates whenever you need them"].map((t) => (
                 <li key={t} className="flex items-start gap-3">
                   <BadgeCheck size={20} className="mt-0.5 shrink-0 text-bs-green" aria-hidden="true" />
                   {t}
@@ -384,7 +384,7 @@ export function ForCommunitiesPage({ total, stateCount, states }: { total: numbe
         <PublicRecords />
         <HowItWorks />
         <Plans />
-        <section className={`${wrap} py-16 tablet:py-24`}>
+        <section id="faqs" className={`${wrap} scroll-mt-16 py-16 tablet:py-24`}>
           <FaqSection faqs={faqs} image={illus("spot-faq")} />
         </section>
         <ClosingCta />

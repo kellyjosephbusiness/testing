@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { brand, company, routes } from "@/components/sites/best-senior-living/data";
-import { ContentPage, DraftNotice, Email, Fill, Prose, Toc } from "@/components/sites/best-senior-living/content-page";
+import { brand, company, filled, routes } from "@/components/sites/best-senior-living/data";
+import { ContentPage, DraftNotice, Prose, ReachUs, Toc } from "@/components/sites/best-senior-living/content-page";
 
 export const metadata: Metadata = {
   title: "Terms of Service",
@@ -30,7 +30,7 @@ export default function TermsPage() {
       title="Terms of Service"
       eyebrow="Legal"
       intro={<>Please read these terms before using {brand.name}. They explain what our service is, what it isn’t, and the rules for using it.</>}
-      updated={<>Effective <Fill value={company.effectiveDate} /></>}
+      updated={filled(company.effectiveDate) ? `Effective ${company.effectiveDate}` : undefined}
     >
       <DraftNotice />
       <div className="mt-8">
@@ -39,7 +39,7 @@ export default function TermsPage() {
       <Prose>
         <h2 id="agreement">1. Agreeing to these terms</h2>
         <p>
-          These terms are an agreement between you and <Fill value={company.legalName} /> (“we”, “us”), which operates {brand.name}. By using the site or
+          These terms are an agreement between you and {filled(company.legalName) ? `${company.legalName} (“we”, “us”), which operates ${brand.name}` : `${brand.name} (“we”, “us”)`}. By using the site or
           talking with our advisors, you agree to these terms and to our <a href={routes.privacy}>Privacy Policy</a>. If you don’t agree, please don’t use
           the site. You must be at least 18 to use it.
         </p>
@@ -112,9 +112,8 @@ export default function TermsPage() {
 
         <h2 id="disputes">12. Governing law and disputes</h2>
         <p>
-          These terms are governed by the laws of <Fill value={company.governingState} />, without regard to conflict-of-law rules. Before filing a claim,
-          please contact us so we can try to resolve it informally.{" "}
-          <Fill value="[Choose how disputes are resolved, e.g. courts in a named county, or arbitration. Have a lawyer write this part.]" />
+          {filled(company.governingState) && `These terms are governed by the laws of ${company.governingState}, without regard to conflict-of-law rules. `}Before filing a claim,
+          please contact us so we can try to resolve it informally.
         </p>
 
         <h2 id="changes">13. Changes</h2>
@@ -125,13 +124,10 @@ export default function TermsPage() {
 
         <h2 id="contact">14. Contact</h2>
         <p>
-          <Fill value={company.legalName} />
+          {filled(company.legalName) ?? brand.name}
           <br />
-          <Fill value={company.address} />
-          <br />
-          Email: <Email value={company.email} />
-          <br />
-          Phone: <Fill value={company.phone} />
+          {filled(company.address) && <>{company.address}<br /></>}
+          <ReachUs email={company.email} capital />
         </p>
       </Prose>
     </ContentPage>
