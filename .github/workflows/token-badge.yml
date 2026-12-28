@@ -12,6 +12,8 @@ concurrency:
 
 jobs:
   count:
+    # Only for the original template: in this copy it triggers failed Vercel builds.
+    if: github.repository == 'JCodesMore/ai-website-cloner-template'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:

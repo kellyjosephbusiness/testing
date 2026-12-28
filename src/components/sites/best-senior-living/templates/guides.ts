@@ -1,6 +1,7 @@
 import { allGuideContent, guideBySlug } from "@/content/guides";
 import { pageMetadata } from "@/lib/seo";
-import { articleSlug, illus, recentArticles, resourceSections, routes } from "../data";
+import { guidePhoto } from "../photos";
+import { articleSlug, recentArticles, resourceSections, routes } from "../data";
 
 /**
  * Guide catalogue. A guide URL exists for every title in data.ts (resourceSections, recentArticles)
@@ -23,7 +24,6 @@ export function guideIndex(): Map<string, GuideEntry> {
 
 export const guidePath = (slug: string) => `${routes.resources}/${slug}`;
 export const topicPath = (id: string) => `${routes.resources}/topic/${id}`;
-export const guideImage = illus("spot-faq");
 
 /** "2026-12" → "2026-12-01" for Article dateModified. */
 export const checkedDate = (checked?: string) => (checked && /^\d{4}-\d{2}$/.test(checked) ? `${checked}-01` : undefined);
@@ -37,7 +37,7 @@ export function guideMetadata(slug: string) {
     description: content?.summary ?? g.text ?? `${g.title}: a guide for families from Best Senior Living Homes.`,
     path: guidePath(slug),
     noindex: !g.written,
-    image: guideImage,
+    image: guidePhoto(slug),
     type: "article",
     modifiedTime: checkedDate(content?.checked),
   });

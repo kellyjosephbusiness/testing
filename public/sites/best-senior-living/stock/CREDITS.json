@@ -288,5 +288,155 @@
     "license": "Unsplash License (free commercial use, no attribution required)",
     "people": "yes",
     "alt": "Woman with a headset smiling during a call at her laptop"
+  },
+  {
+    "file": "section-couple-laptop.jpg",
+    "slot": "Home page: ways to pay",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/elderly-couple-smiling-while-looking-at-laptop-together-XIdcEnBVHfI",
+    "photographer": "Vitaly Gariev",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "yes",
+    "alt": "Older couple smiling at a laptop at home"
+  },
+  {
+    "file": "section-carer-chair.jpg",
+    "slot": "Guides: in-home help",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/woman-in-scrubs-talking-to-senior-qW3DLnehg9w",
+    "photographer": "Age Cymru",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "yes",
+    "alt": "Smiling care worker leaning in to talk with an older person"
+  },
+  {
+    "file": "section-table-together.jpg",
+    "slot": "Guides: budgeting",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/older-couple-playing-cards-at-table-QRsqo5U-AWQ",
+    "photographer": "Jelly Marketing",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "yes",
+    "alt": "Older couple sitting together at a dining table"
+  },
+  {
+    "file": "section-kitchen.jpg",
+    "slot": "Guides: support at home",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/woman-wearing-yellow-and-pink-floral-dress-wahing-carrots-F98Mv9O6LfI",
+    "photographer": "CDC",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "yes",
+    "alt": "Older woman washing vegetables at her kitchen sink"
+  },
+  {
+    "file": "section-home-hero.jpg",
+    "slot": "Home page: main photo",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/a-man-and-woman-sitting-on-a-couch-looking-at-a-tablet-UWZNnNQjraI",
+    "photographer": "Centre for Ageing Better",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "yes",
+    "alt": "Two women looking at a tablet together on a sofa"
+  },
+  {
+    "file": "section-couple-planning.jpg",
+    "slot": "Guides: insurance",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/elderly-couple-using-a-laptop-in-a-living-room-WpiWnDCu82Q",
+    "photographer": "Vitaly Gariev",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "yes",
+    "alt": "Older couple using a laptop in their living room"
+  },
+  {
+    "file": "section-boxes-plants.jpg",
+    "slot": "Guides: downsizing",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/a-room-filled-with-lots-of-boxes-and-plants-j7vbBmTHmjY",
+    "photographer": "Dina Badamshina",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "no",
+    "alt": "Packed moving boxes and houseplants in a warm room"
+  },
+  {
+    "file": "section-couple-view.jpg",
+    "slot": "Guides: VA benefits",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/couple-sitting-on-pathway-Cc10IJDoj78",
+    "photographer": "Christian Bowen",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "yes",
+    "alt": "Older couple sitting side by side, looking out over a vineyard"
+  },
+  {
+    "file": "section-couple-walking.jpg",
+    "slot": "Home page: how it works",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/older-couple-walking-on-quiet-street-zliGM31IbSM",
+    "photographer": "Yasima Matsaeva",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "yes",
+    "alt": "Older couple walking arm in arm down a quiet street"
+  },
+  {
+    "file": "section-health-check.jpg",
+    "slot": "Guides: Medicare",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/a-man-showing-a-man-something-on-the-tablet-PSHCnGmOeUo",
+    "photographer": "Nappy",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "yes",
+    "alt": "Care worker checking an older man’s blood pressure at a table"
+  },
+  {
+    "file": "section-holding-hands.jpg",
+    "slot": "Guides: visiting a loved one",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/a-close-up-of-a-foot-XsYJ1KueUUY",
+    "photographer": "Nappy",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "yes",
+    "alt": "Close-up of two people holding hands"
+  },
+  {
+    "file": "section-gardening.jpg",
+    "slot": "Home page: public records",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/a-woman-kneeling-down-in-a-garden-holding-an-apple--4lNMuL4qJ4",
+    "photographer": "Hasan Hasanzadeh",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "yes",
+    "alt": "Older woman tending plants in a sunny garden"
+  },
+  {
+    "file": "section-autumn-path.jpg",
+    "slot": "Guides: early signs of dementia",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/a-couple-of-people-walking-on-a-path-with-trees-on-either-side-l-bzN5Pxhxg",
+    "photographer": "Anthony",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "yes",
+    "alt": "Two people walking down a tree-lined path in autumn"
+  },
+  {
+    "file": "section-library.jpg",
+    "slot": "Resources: main photo",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/two-women-looking-at-a-book-in-library-xlG0HM4RG6I",
+    "photographer": "Centre for Ageing Better",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "yes",
+    "alt": "Two women looking at a book together in a library"
+  },
+  {
+    "file": "section-quiet-moment.jpg",
+    "slot": "Guides: respite care",
+    "source": "Unsplash",
+    "pageUrl": "https://unsplash.com/photos/a-woman-sitting-on-the-floor-looking-at-a-tablet-i6fcRZ1Mr7g",
+    "photographer": "Centre for Ageing Better",
+    "license": "Unsplash License (free commercial use, no attribution required)",
+    "people": "yes",
+    "alt": "Woman relaxing at home with a tablet"
   }
 ]

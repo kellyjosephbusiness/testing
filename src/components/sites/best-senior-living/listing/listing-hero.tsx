@@ -7,6 +7,10 @@ import { Breadcrumb } from "../footer";
 import { galleryFor } from "../listing-card";
 import { highlights, type ListingView } from "./view";
 
+/** Fills the right half of the gallery when a community has shared fewer than five photos. */
+const smallTile = (i: number, total: number) =>
+  total === 2 ? "col-span-2 row-span-2" : total === 3 || (total === 4 && i === 1) ? "col-span-2" : "";
+
 export const claimHref = (slug: string) => `${routes.claim}?listing=${slug}`;
 
 export function ListingBreadcrumb({ v }: { v: ListingView }) {
@@ -55,15 +59,15 @@ export function ListingHero({ v }: { v: ListingView }) {
       <div className="mt-6">
         <div className="grid h-[260px] grid-cols-4 grid-rows-2 gap-2 overflow-hidden rounded-[20px] tablet:h-[400px]">
           {gallery.map((g, i) => (
-            <div key={g.src + i} className={cn("relative bg-bs-subtle", i === 0 ? "col-span-4 row-span-2 tablet:col-span-2" : "hidden tablet:block")}>
+            <div key={g.src + i} className={cn("relative bg-bs-subtle", i === 0 ? cn("col-span-4 row-span-2", gallery.length > 1 && "tablet:col-span-2") : cn("hidden tablet:block", smallTile(i, gallery.length)))}>
               <Image src={g.src} alt={g.label} fill sizes={i === 0 ? "(min-width: 768px) 600px, 100vw" : "300px"} className="object-cover" priority={i === 0} />
             </div>
           ))}
         </div>
         <p className="mt-2 text-[13px] leading-5 text-bs-muted">
-          Illustrations. {l.name} hasn’t shared photos with us yet.{" "}
+          {l.photos.length > 0 ? <>Photos shared by {l.name}. </> : <>Illustrations. {l.name} hasn’t shared photos with us yet. </>}
           <a href={claimHref(l.slug)} className="underline">
-            Run this community? Add your photos.
+            {l.photos.length > 0 ? "Run this community? Update your photos." : "Run this community? Add your photos."}
           </a>
         </p>
       </div>

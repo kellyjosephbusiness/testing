@@ -28,6 +28,8 @@
   },
   "scripts": {
     "dev": "next dev",
+    "photos": "node scripts/check-photos.mjs",
+    "prebuild": "npm run photos",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",

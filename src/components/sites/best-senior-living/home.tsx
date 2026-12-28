@@ -2,7 +2,8 @@ import Image from "next/image";
 import { searchNear } from "@/lib/listings";
 import { guideBySlug } from "@/content/guides";
 import { Topics } from "./carousels";
-import { articleHref, articleSlug, DEFAULT_ZIP, images, paymentOptions, routes, stats, steps, stock } from "./data";
+import { pagePhotos } from "./photos";
+import { articleHref, articlePhoto, articleSlug, DEFAULT_ZIP, paymentOptions, routes, stats, steps } from "./data";
 import { Footer } from "./footer";
 import { Header } from "./header";
 import { NumberBullet } from "./icons";
@@ -32,8 +33,8 @@ function Hero() {
           </div>
           <div className="hidden desktop:block">
             <Image
-              src={images.hero}
-              alt="A caregiver and an older woman looking through a photo album together"
+              src={pagePhotos.homeHero}
+              alt="Two women looking at a tablet together on a sofa"
               width={456}
               height={400}
               priority
@@ -55,7 +56,7 @@ function StatsSection() {
       </div>
       <div className="mx-auto mt-12 grid max-w-[896px] items-center gap-12 tablet:grid-cols-2">
         <Image
-          src={images.watering}
+          src={pagePhotos.homeRecords}
           alt=""
           width={360}
           height={360}
@@ -64,8 +65,8 @@ function StatsSection() {
         <dl className="flex flex-col">
           {stats.map((s, i) => (
             <div key={s.label} className={`flex items-center gap-6 py-6 ${i > 0 ? "border-t border-bs-card-border" : "pt-0"}`}>
-              <div className="w-[148px] shrink-0">
-                <dt className="font-display text-[48px] leading-[48px] tracking-[-0.02em] text-bs-text">{s.value}</dt>
+              <div className="w-[164px] shrink-0">
+                <dt className="font-display text-[42px] leading-[48px] tracking-[-0.02em] text-bs-text">{s.value}</dt>
                 <dd className="mt-1 font-body text-[16px] font-medium leading-[22px] text-bs-text">{s.label}</dd>
               </div>
               <dd className="font-body text-[16px] leading-[22px] text-bs-text">{s.text}</dd>
@@ -97,17 +98,13 @@ function ImageSplit({
 }) {
   return (
     <div className="grid w-full grid-cols-1 items-center gap-8 tablet:grid-cols-2 tablet:gap-12">
-      <Image src={image} alt={alt} width={width} height={height} className="h-auto w-full rounded-[8px]" />
+      <Image src={image} alt={alt} width={width} height={height} className="w-full rounded-[8px] object-cover" style={{ aspectRatio: `${width} / ${height}` }} />
       <section className="flex flex-col gap-4">{children}</section>
     </div>
   );
 }
 
-const homeGuides: [title: string, photo: string][] = [
-  ["Signs it may be time for more support at home", stock("section-family-talk")],
-  ["Questions to ask on a senior living tour", stock("section-tour-visit")],
-  ["Understanding the costs of senior living", stock("section-paying-for-care")],
-];
+const homeGuides = ["How to talk with a parent about senior living", "Questions to ask on a senior living tour", "Understanding the costs of senior living"];
 
 function Guides() {
   return (
@@ -122,12 +119,12 @@ function Guides() {
         </a>
       </div>
       <ul className="grid gap-6 tablet:grid-cols-3">
-        {homeGuides.map(([title, photo]) => {
+        {homeGuides.map((title) => {
           const g = guideBySlug.get(articleSlug(title));
           return (
             <li key={title}>
               <a href={articleHref(title)} className="group flex h-full flex-col gap-4">
-                <Image src={photo} alt="" width={384} height={240} className="h-[220px] w-full rounded-[8px] object-cover" />
+                <Image src={articlePhoto(title)} alt="" width={384} height={240} className="h-[220px] w-full rounded-[8px] object-cover" />
                 <span className="font-display text-[22px] leading-7 tracking-[-0.02em] group-hover:underline">{title}</span>
                 {g && <span className="text-[14px] leading-5 text-bs-muted">{g.readMinutes} min read</span>}
               </a>
@@ -142,7 +139,7 @@ function Guides() {
 function InfoSections() {
   return (
     <div className="mx-auto flex w-full max-w-[1200px] flex-col gap-32 px-4 pb-16 pt-8">
-      <ImageSplit image={images.tea} alt="" width={472} height={418}>
+      <ImageSplit image={pagePhotos.homePaying} alt="" width={472} height={418}>
         <Eyebrow>Plan your budget</Eyebrow>
         <Heading>See what care could cost</Heading>
         <p className="font-body text-[18px] leading-6 text-bs-text">
@@ -176,7 +173,7 @@ function InfoSections() {
         </div>
       </section>
 
-      <ImageSplit image={images.hiking} alt="" width={472} height={384}>
+      <ImageSplit image={pagePhotos.homeSteps} alt="" width={472} height={384}>
         <Eyebrow>Getting started</Eyebrow>
         <Heading>How it works</Heading>
         <ol className="mt-4 flex flex-col gap-4">

@@ -28,7 +28,8 @@ function hash(s: string) {
 }
 
 /** Pictures for a listing: one per care type, then a few scenes. Illustrations until the community adds photos. */
-export function galleryFor(l: Pick<Listing, "slug" | "careTypes">, count = 4): GalleryImage[] {
+export function galleryFor(l: Pick<Listing, "slug" | "careTypes" | "photos">, count = 4): GalleryImage[] {
+  if (l.photos.length) return l.photos.slice(0, count).map((p) => ({ src: p.src, label: p.alt }));
   const out: GalleryImage[] = l.careTypes
     .filter((c) => careIllustration[c])
     .map((c) => ({ src: careIllustration[c], label: `Illustration: ${c.toLowerCase()}` }));

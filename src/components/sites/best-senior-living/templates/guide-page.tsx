@@ -1,11 +1,13 @@
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import { guideBySlug } from "@/content/guides";
 import { articleLd, breadcrumbLd } from "@/lib/seo";
-import { articleHref, resourceSections, routes } from "../data";
+import { articleHref, articlePhoto, resourceSections, routes } from "../data";
 import { Card, ContentPage } from "../content-page";
+import { guidePhoto } from "../photos";
 import { GuideBody } from "../guide-body";
 import { JsonLd } from "./blocks";
-import { checkedDate, guideImage, guideIndex, guidePath, topicPath } from "./guides";
+import { checkedDate, guideIndex, guidePath, topicPath } from "./guides";
 
 /** Guide (blog) template. Content lives in src/content/guides; titles and topics in data.ts. */
 export function GuidePage({ slug }: { slug: string }) {
@@ -16,11 +18,11 @@ export function GuidePage({ slug }: { slug: string }) {
   const crumb = [{ label: "Resources", href: routes.resources }, ...(g.topic ? [{ label: g.topic.title, href: topicPath(g.topic.id) }] : [])];
   const intro = content?.summary ?? g.text;
   return (
-    <ContentPage title={g.title} eyebrow={g.topic?.title ?? "Family guide"} crumb={crumb} image={guideImage} intro={intro} wide>
+    <ContentPage title={g.title} eyebrow={g.topic?.title ?? "Family guide"} crumb={crumb} image={guidePhoto(slug)} intro={intro} wide>
       <JsonLd
         data={[
           breadcrumbLd([{ label: "Home", href: routes.home }, ...crumb, { label: g.title, href: guidePath(slug) }]),
-          ...(content ? [articleLd({ title: g.title, description: content.summary, path: guidePath(slug), modified: checkedDate(content.checked), image: guideImage })] : []),
+          ...(content ? [articleLd({ title: g.title, description: content.summary, path: guidePath(slug), modified: checkedDate(content.checked), image: guidePhoto(slug) })] : []),
         ]}
       />
       <div className="grid gap-8 desktop:grid-cols-[1fr_340px]">
@@ -92,11 +94,14 @@ export function TopicPage({ id }: { id: string }) {
       />
       <ul className="flex flex-col">
         {section.articles.map((a) => (
-          <li key={a.title} className="border-b border-bs-card-border py-5 first:pt-0">
-            <a href={articleHref(a.title)} className="font-display text-[22px] font-semibold leading-7 hover:underline">
-              {a.title}
+          <li key={a.title} className="border-b border-bs-card-border py-6 first:pt-0">
+            <a href={articleHref(a.title)} className="group flex flex-col gap-4 tablet:flex-row tablet:items-center tablet:gap-6">
+              <Image src={articlePhoto(a.title)} alt="" width={240} height={150} className="aspect-[8/5] w-full shrink-0 rounded-[12px] object-cover tablet:w-[240px]" />
+              <span className="flex flex-col gap-1">
+                <span className="font-display text-[22px] font-semibold leading-7 group-hover:underline">{a.title}</span>
+                <span className="text-[16px] leading-6 text-bs-muted">{a.text}</span>
+              </span>
             </a>
-            <p className="mt-1 text-[16px] leading-6 text-bs-muted">{a.text}</p>
           </li>
         ))}
       </ul>

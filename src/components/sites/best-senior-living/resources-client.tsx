@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 import { cn } from "@/lib/utils";
 import { ArrowButton, useScroller } from "./carousel";
-import { articleHref, images, recentArticles } from "./data";
+import { articleHref, articlePhoto, recentArticles } from "./data";
 
 export function RecentCarousel() {
   const { ref, atStart, atEnd, prev, next } = useScroller();
@@ -20,9 +20,9 @@ export function RecentCarousel() {
         </div>
       </div>
       <div ref={ref} className="bs-scroller flex snap-x snap-mandatory gap-[15px] overflow-x-auto">
-        {recentArticles.map((title, i) => (
+        {recentArticles.map((title) => (
           <a key={title} href={articleHref(title)} className="group flex w-[280px] shrink-0 snap-start flex-col gap-4 tablet:w-[350px]">
-            <Image src={images.card(i)} alt="" width={350} height={182} className="h-auto w-full rounded-[4px]" />
+            <Image src={articlePhoto(title)} alt="" width={350} height={182} className="aspect-[25/13] w-full rounded-[4px] object-cover" />
             <h3 className="font-display text-[20px] leading-6 tracking-[-0.02em] text-bs-text group-hover:underline">
               {title}
             </h3>

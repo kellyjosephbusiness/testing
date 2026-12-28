@@ -5,7 +5,8 @@ import type { Metadata } from "next";
 import { careSummary, citiesInState, citySlug, searchNear, STATES } from "@/lib/listings";
 import { breadcrumbLd, faqLd, itemListLd, pageMetadata } from "@/lib/seo";
 import { careTypeBySlug, type CareTypeInfo } from "./care-types";
-import { articleHref, careIllustration, cities, DEFAULT_ZIP, images, routes, stock } from "./data";
+import { articleHref, careIllustration, cities, DEFAULT_ZIP, images, routes } from "./data";
+import { carePhotos } from "./photos";
 import { LinkGrid } from "./directory";
 import { FaqSection } from "./faq";
 import { Breadcrumb } from "./footer";
@@ -18,7 +19,7 @@ import { placePath } from "./templates/urls";
 export function careTypeMetadata(slug: string): Metadata {
   const info = careTypeBySlug.get(slug);
   if (!info) throw new Error(`Unknown care type: ${slug}`);
-  return pageMetadata({ title: info.metaTitle ?? `Find ${info.title.toLowerCase()}`, description: info.lede, path: `/${info.slug}`, image: careHeroPhoto[info.care] });
+  return pageMetadata({ title: info.metaTitle ?? `Find ${info.title.toLowerCase()}`, description: info.lede, path: `/${info.slug}`, image: carePhotos[info.care]?.hero });
 }
 
 /** "Denver, CO" → /colorado/denver (with the care type), when we have listings there. */
@@ -45,18 +46,6 @@ function List({ items }: { items: string[] }) {
   );
 }
 
-/** Optional full-bleed hero photos by care type (free-license stock, see public/images/.../stock/CREDITS.json). */
-export const careHeroPhoto: Record<string, string> = {
-  "Assisted living": stock("hero-assisted-living"),
-  "Skilled nursing": stock("hero-nursing-home"),
-  "Hospice care": stock("hero-hospice"),
-  "Continuing care (CCRC)": stock("hero-ccrc"),
-  "Respite care": stock("hero-respite-care"),
-  "Independent living": stock("hero-independent-living"),
-  "Memory care": stock("hero-memory-care"),
-  "In-home care": stock("hero-in-home-care"),
-};
-
 const container = "mx-auto w-full max-w-[1280px] px-4 tablet:px-10 desktop:px-[60px]";
 const h2 = "font-display text-[28px] leading-9 tracking-[-0.02em] tablet:text-[32px] tablet:leading-10";
 
@@ -81,7 +70,7 @@ export function CareTypePage({ slug }: { slug: string }) {
   const nearby = total ? searchNear({ zip: DEFAULT_ZIP, care: info.care, limit: 9, radiusMi: 50 }).listings : [];
   const careQ = `care=${encodeURIComponent(info.care).replace(/%20/g, "+")}`;
   const lower = info.title.toLowerCase();
-  const heroPhoto = careHeroPhoto[info.care];
+  const heroPhoto = carePhotos[info.care]?.hero;
   const guides = info.guides.map((g) => guideBySlug.get(g)).filter((g) => g !== undefined);
   const stateLinks = Object.entries(STATES)
     .filter(([code]) => byState.get(code))
@@ -169,6 +158,16 @@ export function CareTypePage({ slug }: { slug: string }) {
                   <p key={p} className="text-[17px] leading-7">{p}</p>
                 ))}
               </div>
+              {carePhotos[info.care] && (
+                <figure className="flex flex-col gap-2">
+                  <div className="grid grid-cols-2 gap-3">
+                    {carePhotos[info.care].scenes.map(([src, alt]) => (
+                      <Image key={src} src={src} alt={alt} width={420} height={280} className="aspect-[3/2] w-full rounded-[16px] object-cover" />
+                    ))}
+                  </div>
+                  <figcaption className="text-[13px] leading-5 text-bs-muted">Stock photos for illustration. They don’t show a community listed here.</figcaption>
+                </figure>
+              )}
               <div className="grid gap-8 tablet:grid-cols-2">
                 <div className="flex flex-col gap-3">
                   <h3 className="text-[18px] font-semibold">It may be a good fit if your loved one…</h3>

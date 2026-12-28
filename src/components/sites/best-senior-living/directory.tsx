@@ -3,6 +3,7 @@ import { cn } from "@/lib/utils";
 import { searchNear } from "@/lib/listings";
 import { careTypes, cities, DEFAULT_ZIP, communityFaqs, images, routes, cityPath, statePath, states, type Faq } from "./data";
 import { careTypeHref } from "./care-types";
+import { carePhotos } from "./photos";
 import { FaqSection } from "./faq";
 import { Footer } from "./footer";
 import { Header } from "./header";
@@ -108,12 +109,22 @@ export function DirectoryPage({ kind, anchor }: { kind: DirectoryKind; anchor?: 
             links={cities.map((s) => ({ label: s, href: cityPath(s) }))}
           />
           {c.showCareTypes && (
-            <LinkGrid
-              id="care-types"
-              title="Browse by care type"
-              sub="Find a community that offers the level of care your loved one needs."
-              links={careTypes.map((s) => ({ label: s, href: careTypeHref[s] ?? `${routes.search}?care=${encodeURIComponent(s)}` }))}
-            />
+            <section id="care-types" className="flex scroll-mt-24 flex-col gap-5">
+              <div className="flex flex-col gap-1">
+                <h2 className="font-display text-[24px] leading-7 tracking-[-0.02em] tablet:text-[28px] tablet:leading-8">Browse by care type</h2>
+                <p className="text-[14px] leading-[18px] text-bs-muted">Find the level of care your loved one needs.</p>
+              </div>
+              <ul className="grid grid-cols-2 gap-4 desktop:grid-cols-4 desktop:gap-6">
+                {careTypes.map((s) => (
+                  <li key={s}>
+                    <a href={careTypeHref[s] ?? `${routes.search}?care=${encodeURIComponent(s)}`} className="group flex flex-col gap-3">
+                      {carePhotos[s] && <Image src={carePhotos[s].hero} alt="" width={280} height={190} className="aspect-[3/2] w-full rounded-[12px] object-cover" />}
+                      <span className="text-[16px] font-medium leading-6 group-hover:underline">{s}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
           )}
           <FaqSection faqs={c.faqs} image={images.faq} className="mt-12" />
         </div>

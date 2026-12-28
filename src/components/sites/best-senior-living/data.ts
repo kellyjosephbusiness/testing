@@ -1,15 +1,12 @@
 import { careTypeHref, careTypePages } from "./care-types";
+import { carePhotos, guidePhoto, stock } from "./photos";
 
 // Best Senior Living Homes — site content.
 // Business details still to fill in are in `company` below. Care costs live in src/lib/care-costs.ts.
 const asset = (path: string) => `/sites/best-senior-living/${path}`;
-// Real photos (Unsplash License) — see scripts/download-senior-living-photos.sh
-const photo = (name: string) => asset(`images/${name}.jpg`);
 // Watercolor spot illustrations in the style of Headway's (generated with Higgsfield for this site).
 export const illus = (name: string) => asset(`illus/${name}.jpg`);
-// Free-license stock photos (Unsplash / Pexels). Credits: public/sites/best-senior-living/stock/CREDITS.json, shown at /photo-credits.
-// General scenes only: never present them as photos of a specific listing, or of a person giving a testimonial.
-export const stock = (name: string) => asset(`stock/${name}.jpg`);
+export { stock };
 
 /** Illustration for each care type, used on listing cards and profiles until a community adds photos. */
 export const careIllustration: Record<string, string> = {
@@ -91,6 +88,8 @@ export const routes = {
 
 export const articleSlug = (title: string) =>
   title.toLowerCase().replace(/[’']/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+/** Photo shown with a guide, by its title. */
+export const articlePhoto = (title: string) => guidePhoto(articleSlug(title));
 export const articleHref = (title: string) => `/resources/${articleSlug(title)}`;
 
 /** ZIP used for "near you" sections until we detect the visitor's location (Santa Monica, CA). */
@@ -118,20 +117,19 @@ export const stats = [
 ];
 
 export const topics = [
-  { title: "Help with daily activities", text: "Bathing, dressing, meals and medication reminders", type: "Assisted living" },
-  { title: "Memory loss or dementia", text: "Safe, structured support for Alzheimer’s and other dementias", type: "Memory care" },
-  { title: "Downsizing and moving", text: "Planning a move to a smaller, easier home", type: "Independent living" },
-  { title: "A break for caregivers", text: "Short stays while family caregivers rest or travel", type: "Respite care" },
-  { title: "Recovery after a hospital stay", text: "Rehabilitation and nursing care after surgery or illness", type: "Skilled nursing" },
-  { title: "Staying safe at home", text: "Visiting caregivers for help at home", type: "In-home care" },
-  { title: "End-of-life comfort", text: "Comfort-focused care for your loved one and family", type: "Hospice care" },
-  { title: "Paying for care", text: "Benefits, insurance and budgeting for senior living", type: "Paying for care" },
-  { title: "Veterans and spouses", text: "Communities that work with VA benefits", type: "Veterans benefits" },
-  { title: "Couples with different needs", text: "Keeping partners together as care needs change", type: "Assisted living" },
-  { title: "Planning ahead", text: "Comparing options before care is urgent", type: "Independent living" },
-].map((t, i) => ({
+  { image: stock("section-carer-chair"), title: "Help with daily activities", text: "Bathing, dressing, meals and medication reminders", type: "Assisted living" },
+  { image: carePhotos["Memory care"].scenes[0][0], title: "Memory loss or dementia", text: "Safe, structured support for Alzheimer’s and other dementias", type: "Memory care" },
+  { image: stock("section-boxes-plants"), title: "Downsizing and moving", text: "Planning a move to a smaller, easier home", type: "Independent living" },
+  { image: stock("section-quiet-moment"), title: "A break for caregivers", text: "Short stays while family caregivers rest or travel", type: "Respite care" },
+  { image: stock("section-health-check"), title: "Recovery after a hospital stay", text: "Rehabilitation and nursing care after surgery or illness", type: "Skilled nursing" },
+  { image: stock("section-kitchen"), title: "Staying safe at home", text: "Visiting caregivers for help at home", type: "In-home care" },
+  { image: carePhotos["Hospice care"].scenes[0][0], title: "End-of-life comfort", text: "Comfort-focused care for your loved one and family", type: "Hospice care" },
+  { image: stock("section-paying-for-care"), title: "Paying for care", text: "Benefits, insurance and budgeting for senior living", type: "Paying for care" },
+  { image: stock("section-couple-view"), title: "Veterans and spouses", text: "Communities that work with VA benefits", type: "Veterans benefits" },
+  { image: stock("section-table-together"), title: "Couples with different needs", text: "Keeping partners together as care needs change", type: "Assisted living" },
+  { image: stock("section-couple-planning"), title: "Planning ahead", text: "Comparing options before care is urgent", type: "Independent living" },
+].map((t) => ({
   ...t,
-  image: illus(`topic-${i + 1}`),
   href:
     careTypeHref[t.type] ??
     (t.type === "Paying for care" ? `${routes.resources}/topic/paying-for-care` : t.type === "Veterans benefits" ? articleHref("Using VA benefits for assisted living") : routes.search),
@@ -253,25 +251,12 @@ export const menuGroups = [
 ] as const;
 
 export const images = {
-  hero: photo("hero"),
   calculator: illus("spot-calculator"),
-  watering: photo("stats"),
-  tea: photo("savings"),
-  hiking: photo("how-it-works"),
   manOnChair: illus("spot-fit"),
   directoryHero: illus("spot-advisor"),
   faq: illus("spot-faq"),
   stateHero: illus("spot-state"),
-  inHomeHero: photo("inhome-hero"),
-  inHomeMedia: photo("inhome-media"),
-  inHomeCost: photo("inhome-cost"),
-  inHomeLookFor: photo("inhome-lookfor"),
-  inHomeCredential: photo("inhome-credential"),
-  inHomeSteps: [photo("inhome-step-1"), photo("inhome-step-2"), photo("inhome-step-3")],
-  inHomeCta: photo("inhome-cta"),
-  resourcesHero: photo("resources-hero"),
   estimator: illus("spot-calculator"),
-  card: (i: number) => photo(`card-${(i % 6) + 1}`),
 };
 
 // Directory lists

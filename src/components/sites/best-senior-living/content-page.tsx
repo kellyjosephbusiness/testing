@@ -60,7 +60,7 @@ export function ContentPage({
             {updated && <p className="text-[14px] text-bs-muted">{updated}</p>}
           </div>
           {image && (
-            <Image src={image} alt="" width={400} height={300} priority className="hidden h-[260px] w-[400px] rounded-[20px] object-cover desktop:block" />
+            <Image src={image} alt="" width={800} height={520} priority sizes="(min-width: 1044px) 400px, 100vw" className="aspect-[16/9] w-full rounded-[20px] object-cover desktop:h-[260px] desktop:w-[400px]" />
           )}
         </div>
       </section>

@@ -53,3 +53,6 @@ temp/
 data/listings/raw/
 data/listings/normalized/
 data/listings/listings.json
+
+# Private records (photo permissions). Back this folder up: git does not keep it.
+private/

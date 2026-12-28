@@ -16,6 +16,8 @@ concurrency:
 
 jobs:
   publish:
+    # Only for the original template: in this copy the job fails every day.
+    if: github.repository == 'JCodesMore/ai-website-cloner-template'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:

@@ -1,16 +1,14 @@
 import Image from "next/image";
 import { guideBySlug } from "@/content/guides";
-import { articleHref, articleSlug, images, resourceSections, routes } from "./data";
+import { articleHref, articlePhoto, articleSlug, resourceSections, routes } from "./data";
 import { Breadcrumb, Footer } from "./footer";
 import { Header } from "./header";
+import { pagePhotos } from "./photos";
 import { RecentCarousel, ResourcesNav } from "./resources-client";
 import { StickyFindCare } from "./sticky-bar";
 import { btn } from "./ui";
 
 export function ResourcesPage() {
-  const offsets = resourceSections.map((_, i) =>
-    resourceSections.slice(0, i).reduce((n, sec) => n + sec.articles.length, 0),
-  );
   return (
     <div className="bg-white font-body text-bs-text">
       <Header cta={{ label: "Find a community", href: routes.search }} />
@@ -26,12 +24,12 @@ export function ResourcesPage() {
               </h1>
             </div>
             <Image
-              src={images.resourcesHero}
+              src={pagePhotos.resourcesHero}
               alt=""
               width={704}
               height={397}
               priority
-              className="h-auto w-full rounded-[4px]"
+              className="aspect-[16/9] w-full rounded-[4px] object-cover"
             />
           </section>
 
@@ -44,18 +42,18 @@ export function ResourcesPage() {
               </div>
             </div>
             <div className="flex flex-col gap-20">
-              {resourceSections.map((section, si) => (
+              {resourceSections.map((section) => (
                 <section key={section.id} id={section.id} className="flex scroll-mt-28 flex-col gap-6">
                   <h3 className="border-b border-bs-btn-border pb-6 font-display text-[24px] leading-7 tracking-[-0.02em] tablet:text-[28px] tablet:leading-8">
                     {section.title}
                   </h3>
                   <ul className="flex flex-col">
-                    {section.articles.map((a, ai) => {
-                      const img = images.card(offsets[si] + ai);
+                    {section.articles.map((a) => {
+                      const img = articlePhoto(a.title);
                       return (
                         <li key={a.title} className="border-b border-bs-btn-border py-6 first:pt-0">
                           <a href={articleHref(a.title)} className="group flex flex-col gap-4 tablet:flex-row tablet:gap-4">
-                            <Image src={img} alt="" width={211} height={118} className="h-auto w-full rounded-[4px] tablet:w-[211px] tablet:shrink-0" />
+                            <Image src={img} alt="" width={211} height={118} className="aspect-[16/9] w-full rounded-[4px] object-cover tablet:w-[211px] tablet:shrink-0 tablet:self-start" />
                             <div className="flex flex-col gap-4">
                               <h4 className="font-display text-[20px] leading-6 tracking-[-0.02em] text-bs-text group-hover:underline">
                                 {a.title}

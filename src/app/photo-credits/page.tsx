@@ -15,7 +15,7 @@ export default function PhotoCreditsPage() {
   return (
     <ContentPage
       title="Photo credits"
-      intro="The photos on our care pages are free-license stock photos of general scenes. They don’t show any community listed on this site."
+      intro="The photos on our pages are free-license stock photos of general scenes. They don’t show any community listed on this site."
       crumb={[{ label: "Photo credits" }]}
     >
       <ul className="flex flex-col divide-y divide-bs-card-border">

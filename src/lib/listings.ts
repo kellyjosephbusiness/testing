@@ -63,11 +63,16 @@ export type Listing = {
   county: string | null;
   ownership: string | null;
   highlights: string[];
+  /** The community's own photos, published only with its permission. */
+  photos: CommunityPhoto[];
   geo: [number, number] | null;
   distanceMi?: number;
 };
 
-type Store = { list: Raw[]; bySlug: Map<string, Raw>; zips: Record<string, [number, number]> };
+export type CommunityPhoto = { src: string; alt: string };
+type CommunityPhotos = Record<string, { photos: CommunityPhoto[] }>;
+
+type Store = { photos: CommunityPhotos; list: Raw[]; bySlug: Map<string, Raw>; zips: Record<string, [number, number]> };
 
 let store: Store | null = null;
 let loadedMtime = 0;
@@ -80,7 +85,9 @@ function load(): Store {
   loadedMtime = mtime;
   const list = JSON.parse(readFileSync(path.join(dir, "index.json"), "utf8")) as Raw[];
   const zips = JSON.parse(readFileSync(path.join(dir, "zips.json"), "utf8")) as Record<string, [number, number]>;
-  store = { list, bySlug: new Map(list.map((r) => [r.s, r])), zips };
+  const photoFile = path.join(dir, "community-photos.json");
+  const photos = existsSync(photoFile) ? (JSON.parse(readFileSync(photoFile, "utf8")) as CommunityPhotos) : {};
+  store = { list, bySlug: new Map(list.map((r) => [r.s, r])), zips, photos };
   return store;
 }
 
@@ -110,6 +117,7 @@ function toListing(r: Raw, distanceMi?: number): Listing {
     county: r.cn ?? null,
     ownership: r.own ?? null,
     highlights: r.hl ?? [],
+    photos: load().photos[r.s]?.photos ?? [],
     geo: r.g,
     distanceMi,
   };
