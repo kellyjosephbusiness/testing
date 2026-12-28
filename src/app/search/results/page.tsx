@@ -152,7 +152,7 @@ export default async function ResultsPage({
                 </div>
               </div>
             ) : (
-              <div className="mt-8 grid gap-8 desktop:grid-cols-[1fr_340px]">
+              <div className="mt-8 grid grid-cols-1 gap-8 desktop:grid-cols-[1fr_340px]">
                 <div className="flex min-w-0 flex-col gap-4">
                   {result.listings.map((l) => (
                     <ListingCard key={l.slug} l={l} chainSize={l.partOf ? chainCount(l.partOf) : undefined} />

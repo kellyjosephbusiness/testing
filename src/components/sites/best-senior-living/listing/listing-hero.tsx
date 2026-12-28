@@ -55,17 +55,22 @@ export function ListingHero({ v }: { v: ListingView }) {
         </div>
       </div>
 
-      {/* Gallery: one large picture and four small ones */}
+      {/* Gallery: swipe on phones; one large picture and up to four small ones on larger screens */}
       <div className="mt-6">
-        <div className="grid h-[260px] grid-cols-4 grid-rows-2 gap-2 overflow-hidden rounded-[20px] tablet:h-[400px]">
+        <div
+          role="group"
+          aria-label={l.photos.length > 0 ? `Photos of ${l.name}` : "Illustrations"}
+          tabIndex={0}
+          className="flex h-[260px] snap-x snap-mandatory gap-2 overflow-x-auto rounded-[20px] tablet:grid tablet:h-[400px] tablet:grid-cols-4 tablet:grid-rows-2 tablet:overflow-hidden"
+        >
           {gallery.map((g, i) => (
-            <div key={g.src + i} className={cn("relative bg-bs-subtle", i === 0 ? cn("col-span-4 row-span-2", gallery.length > 1 && "tablet:col-span-2") : cn("hidden tablet:block", smallTile(i, gallery.length)))}>
-              <Image src={g.src} alt={g.label} fill sizes={i === 0 ? "(min-width: 768px) 600px, 100vw" : "300px"} className="object-cover" priority={i === 0} />
+            <div key={g.src + i} className={cn("relative shrink-0 snap-start overflow-hidden rounded-[20px] bg-bs-subtle tablet:w-auto tablet:rounded-none", gallery.length > 1 ? "w-[88%]" : "w-full", i === 0 ? cn("col-span-4 row-span-2", gallery.length > 1 && "tablet:col-span-2") : smallTile(i, gallery.length))}>
+              <Image src={g.src} alt={g.label} fill sizes={i === 0 ? "(min-width: 768px) 600px, 100vw" : "(min-width: 768px) 300px, 100vw"} className="object-cover" priority={i === 0} />
             </div>
           ))}
         </div>
         <p className="mt-2 text-[13px] leading-5 text-bs-muted">
-          {l.photos.length > 0 ? <>Photos shared by {l.name}. </> : <>Illustrations. {l.name} hasn’t shared photos with us yet. </>}
+          {l.photos.length > 0 ? <>Photos courtesy of {l.name}. </> : <>Illustrations. {l.name} hasn’t shared photos with us yet. </>}
           <a href={claimHref(l.slug)} className="underline">
             {l.photos.length > 0 ? "Run this community? Update your photos." : "Run this community? Add your photos."}
           </a>

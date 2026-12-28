@@ -14,7 +14,7 @@ export function ResourcesPage() {
       <Header cta={{ label: "Find a community", href: routes.search }} />
       <main className="bg-bs-paper px-4 py-12 tablet:px-6">
         <div className="mx-auto flex max-w-[1152px] flex-col gap-16">
-          <section className="grid items-center gap-8 border-b border-bs-btn-border pb-16 desktop:grid-cols-[1fr_704px] desktop:gap-12">
+          <section className="grid grid-cols-1 items-center gap-8 border-b border-bs-btn-border pb-16 desktop:grid-cols-[1fr_704px] desktop:gap-12">
             <div className="flex flex-col gap-8 desktop:gap-[64px]">
               <h2 className="font-body text-[14px] font-bold uppercase leading-[18px] tracking-[0.08em] text-bs-green">
                 Senior Living Resource Center
@@ -35,7 +35,7 @@ export function ResourcesPage() {
 
           <RecentCarousel />
 
-          <div className="grid gap-12 border-t border-bs-btn-border pt-16 desktop:grid-cols-[437px_1fr] desktop:gap-4">
+          <div className="grid grid-cols-1 gap-12 border-t border-bs-btn-border pt-16 desktop:grid-cols-[437px_1fr] desktop:gap-4">
             <div className="hidden desktop:block">
               <div className="sticky top-[100px]">
                 <ResourcesNav sections={resourceSections.map(({ id, title }) => ({ id, title }))} />

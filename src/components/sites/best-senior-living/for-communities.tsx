@@ -124,7 +124,7 @@ function RowList({ rows }: { rows: { title: string; text: string }[] }) {
   return (
     <dl className="flex flex-col">
       {rows.map((r) => (
-        <div key={r.title} className="grid gap-1 border-t border-bs-card-border py-5 tablet:grid-cols-[200px_1fr] tablet:gap-6">
+        <div key={r.title} className="grid grid-cols-1 gap-1 border-t border-bs-card-border py-5 tablet:grid-cols-[200px_1fr] tablet:gap-6">
           <dt className="text-[16px] font-medium leading-6">{r.title}</dt>
           <dd className="text-[16px] leading-6 text-bs-muted">{r.text}</dd>
         </div>

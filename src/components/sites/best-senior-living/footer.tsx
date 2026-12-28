@@ -32,7 +32,7 @@ export function Footer() {
   return (
     <footer className="bg-bs-accent-bg pb-40">
       <div className="mx-auto max-w-[1200px] px-4 pt-16">
-        <div className="grid gap-10 tablet:grid-cols-[1fr_2fr]">
+        <div className="grid grid-cols-1 gap-10 tablet:grid-cols-[1fr_2fr]">
           <a href={routes.home} aria-label={`${brand.name} home`} className="self-start">
             <BrandLogo />
           </a>

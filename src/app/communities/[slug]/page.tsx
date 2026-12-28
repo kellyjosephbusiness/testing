@@ -57,7 +57,7 @@ export default async function ListingPage({ params }: Props) {
         <ListingBreadcrumb v={v} />
         <ListingHero v={v} />
 
-        <div className="mt-10 grid gap-10 desktop:grid-cols-[1fr_340px]">
+        <div className="mt-10 grid grid-cols-1 gap-10 desktop:grid-cols-[1fr_340px]">
           <div className="flex min-w-0 flex-col gap-10">
             <ListingAbout v={v} />
             <SectionNav v={v} />

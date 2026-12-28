@@ -54,7 +54,7 @@ export default async function RequestPage({ searchParams }: { searchParams: Prom
             { label: kind === "tour" ? "Request a tour" : kind === "info" ? "Request info" : "Free advice" },
           ]}
         />
-        <div className="mt-6 grid gap-10 desktop:grid-cols-[1fr_340px]">
+        <div className="mt-6 grid grid-cols-1 gap-10 desktop:grid-cols-[1fr_340px]">
           <div className="flex flex-col gap-6">
             <div className="flex flex-col gap-3">
               <p className="inline-flex items-center gap-2 text-[13px] font-semibold uppercase tracking-[0.08em] text-bs-green">

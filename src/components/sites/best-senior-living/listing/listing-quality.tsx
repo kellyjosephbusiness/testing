@@ -106,7 +106,7 @@ export function ListingRatings({ v }: { v: ListingView }) {
     <Section id="ratings">
       <SectionTitle eyebrow="Medicare Care Compare">Ratings</SectionTitle>
       {nh && (
-        <div className="grid gap-6 tablet:grid-cols-[220px_1fr]">
+        <div className="grid grid-cols-1 gap-6 tablet:grid-cols-[220px_1fr]">
           <div className="flex flex-col items-center justify-center gap-2 rounded-[16px] bg-bs-hero p-6 text-center">
             <span className="font-display text-[48px] font-semibold leading-none">{nh.overall ?? "–"}</span>
             {nh.overall ? <StarRow rating={nh.overall} className="text-[20px]" /> : null}

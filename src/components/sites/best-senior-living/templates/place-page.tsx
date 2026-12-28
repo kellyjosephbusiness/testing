@@ -74,7 +74,7 @@ export function PlacePage({ place: p }: { place: Place }) {
   return (
     <PageShell jsonLd={jsonLd}>
       <section className="bg-bs-hero">
-        <div className="mx-auto grid max-w-[1200px] items-center gap-8 px-4 py-10 desktop:grid-cols-[1fr_480px] desktop:py-14">
+        <div className="mx-auto grid grid-cols-1 max-w-[1200px] items-center gap-8 px-4 py-10 desktop:grid-cols-[1fr_480px] desktop:py-14">
           <div className="flex flex-col gap-5">
             <Breadcrumb items={crumbs} />
             <h1 className="font-display text-[36px] font-normal leading-[42px] tracking-[-0.02em] tablet:text-[48px] tablet:leading-[54px]">{placeTitle(p)}</h1>
@@ -106,7 +106,7 @@ export function PlacePage({ place: p }: { place: Place }) {
           <FilterChips chips={chips} filtersHref={routes.search} />
         </div>
 
-        <div className="grid gap-8 desktop:grid-cols-[1fr_340px]">
+        <div className="grid grid-cols-1 gap-8 desktop:grid-cols-[1fr_340px]">
           <div className="flex min-w-0 flex-col gap-8">
             <ListingGrid
               listings={listings}

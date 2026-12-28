@@ -54,7 +54,7 @@ export default function AboutPage() {
         </section>
 
         <div className={`${container} flex flex-col gap-20 py-16 tablet:py-20`}>
-          <section className="grid gap-10 desktop:grid-cols-[1fr_520px] desktop:gap-20">
+          <section className="grid grid-cols-1 gap-10 desktop:grid-cols-[1fr_520px] desktop:gap-20">
             <div className="flex flex-col gap-4">
               <Heading>What we list</Heading>
               <p className="text-[17px] leading-7">
@@ -89,7 +89,7 @@ export default function AboutPage() {
             </ol>
           </section>
 
-          <section className="grid gap-8 rounded-[20px] bg-bs-accent-bg p-6 tablet:p-10 desktop:grid-cols-[320px_1fr] desktop:gap-16">
+          <section className="grid grid-cols-1 gap-8 rounded-[20px] bg-bs-accent-bg p-6 tablet:p-10 desktop:grid-cols-[320px_1fr] desktop:gap-16">
             <Heading>What you can count on</Heading>
             <dl className="grid gap-x-10 gap-y-6 tablet:grid-cols-2">
               {promises.map((p) => (

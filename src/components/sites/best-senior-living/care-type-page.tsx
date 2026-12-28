@@ -150,7 +150,7 @@ export function CareTypePage({ slug }: { slug: string }) {
 
         <div className={`${container} flex flex-col gap-20 pb-20 pt-16`}>
           {/* What is + how families pay */}
-          <section className="grid gap-12 desktop:grid-cols-[1fr_380px]">
+          <section className="grid grid-cols-1 gap-12 desktop:grid-cols-[1fr_380px]">
             <div className="flex flex-col gap-10">
               <div className="flex flex-col gap-3">
                 <h2 className={h2}>What {/s$/.test(lower) ? "are" : "is"} {lower}?</h2>
@@ -282,7 +282,7 @@ export function CareTypePage({ slug }: { slug: string }) {
           </section>
 
           {/* Where our data comes from */}
-          <section className="grid items-center gap-8 rounded-[20px] bg-bs-hero p-6 tablet:p-10 desktop:grid-cols-[1fr_1fr]">
+          <section className="grid grid-cols-1 items-center gap-8 rounded-[20px] bg-bs-hero p-6 tablet:p-10 desktop:grid-cols-[1fr_1fr]">
             <div className="flex flex-col gap-3">
               <h2 className={h2}>Where our information comes from</h2>
               <p className="text-[16px] leading-7">

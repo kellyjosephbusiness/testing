@@ -25,7 +25,7 @@ export function GuidePage({ slug }: { slug: string }) {
           ...(content ? [articleLd({ title: g.title, description: content.summary, path: guidePath(slug), modified: checkedDate(content.checked), image: guidePhoto(slug) })] : []),
         ]}
       />
-      <div className="grid gap-8 desktop:grid-cols-[1fr_340px]">
+      <div className="grid grid-cols-1 gap-8 desktop:grid-cols-[1fr_340px]">
         {content ? (
           <div className="max-w-[720px]">
             <GuideBody guide={content} />

@@ -24,6 +24,10 @@ Each listing can show its community's own photos. They belong to the community o
 4. After a yes, run `scripts/community-photos/publish.mjs` (usage is at the top of the file). It copies the chosen photos onto the listing and records who agreed in `private/photo-permissions.json`. Back that folder up; git ignores it.
 5. Run `npm run photos`, then commit.
 
+The first photos were added on 2026-12-28 after the site owner said the communities had agreed. That is the date in `community-photos.json`. Add the name, date and written proof for each one to `private/photo-permissions.json`.
+
+Leave out photos where residents, visitors or staff can be recognized, unless those people have agreed too.
+
 To take photos down, delete the community's entry from `data/listings/site/community-photos.json` and its folder in `public/sites/best-senior-living/communities/`.
 
 ## Guide graphics
