@@ -16,8 +16,8 @@ function Hero() {
   return (
     <section className="relative bg-bs-hero">
       <div className="mx-auto w-full max-w-[1200px] px-4 pb-8 pt-2 tablet:pb-14 tablet:pt-6">
-        <div className="flex w-full flex-col tablet:flex-row tablet:items-stretch tablet:justify-between tablet:gap-8">
-          <div className="flex w-full shrink-0 grow-0 flex-col gap-8 tablet:basis-[600px] tablet:py-8">
+        <div className="flex w-full flex-col gap-8 desktop:flex-row desktop:items-stretch desktop:justify-between">
+          <div className="flex w-full shrink-0 grow-0 flex-col gap-8 tablet:pt-8 desktop:basis-[600px] desktop:pb-8">
             <div className="flex flex-col gap-4">
               <h1 className="font-display text-[40px] font-normal leading-[44px] tracking-[-0.02em] text-bs-text tablet:text-[64px] tablet:leading-[64px]">
                 Feel right at home.
@@ -31,14 +31,15 @@ function Hero() {
             </div>
             <HeroSearchForm />
           </div>
-          <div className="hidden desktop:block">
+          <div>
             <Image
               src={pagePhotos.homeHero}
               alt="Two women looking at a tablet together on a sofa"
-              width={456}
-              height={400}
+              width={960}
+              height={842}
+              sizes="(min-width: 1044px) 456px, 100vw"
               priority
-              className="h-[400px] w-[456px] rounded-[8px] object-cover"
+              className="h-[240px] w-full rounded-[8px] object-cover object-[50%_35%] tablet:h-[360px] desktop:h-[400px] desktop:w-[456px]"
             />
           </div>
         </div>
