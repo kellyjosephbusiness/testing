@@ -26,6 +26,8 @@ Each listing can show its community's own photos. They belong to the community o
 
 The first photos were added on 2026-12-28 after the site owner said the communities had agreed. That is the date in `community-photos.json`. Add the name, date and written proof for each one to `private/photo-permissions.json`.
 
+On 2026-12-28 a second batch was added from the chains' own websites (Brookdale, Life Care Centers, PruittHealth, Sunrise, Cogir, Belmont Village, The Bristal, Arden Courts, Aegis, Merrill Gardens and others) and from independent communities' sites. Each page was matched to a listing by street address and ZIP, or by name and city. Photos were screened for people, logos and graphics, then checked by eye. The site owner said everybody agreed; there is no written proof on file yet, and `private/photo-permissions.json` says so for each listing.
+
 Leave out photos where residents, visitors or staff can be recognized, unless those people have agreed too.
 
 To take photos down, delete the community's entry from `data/listings/site/community-photos.json` and its folder in `public/sites/best-senior-living/communities/`.
